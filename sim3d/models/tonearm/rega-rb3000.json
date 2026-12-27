@@ -1,0 +1,1592 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "tonearm",
+ "id": "rega-rb3000",
+ "name": "Rega RB3000",
+ "notes": "The mounting distance 222 mm, the effective length 236.5 mm, the offset 21.55°, the overhang 14.5 mm, the effective mass 11 g, the made pre-loaded bearings with zero play, a hand-polished tube, a low-mass bias block and a tungsten counterweight are from the Rega data. The axis height (≈ 14.1 mm above the record surface), the shape of the gimbal, the base and the bias housing, the counterweight mass (120 g) and the bias position are an estimate. The gimbal: the C-frame turns around the vertical axis, the tube housing tilts in it on horizontal pivots. The bias (a slider under the arm) is shown in the model as a rotary dial with a scale 0 - 3. The counterweight mass and its travel are an estimate; Rega sets it by turning the weight on a thread with a scale 0 - 3 g. The arm height on a Rega is changed by spacers under the base - in the model it is fixed. The tube is straight and conical (Ø ≈ 15 → 12 mm), the axis lies on the pivot - stylus line. The pivot is silver from cylindrical shapes: a thicker vertical column, the horizontal gimbal axis widens towards the edges into a knurled ring and the tube housing widens towards the counterweight from polished steel.",
+ "sources": [
+  "rega.co.uk - RB3000 (the technical data)",
+  "rega.co.uk - Planar 10 (the setup)",
+  "Stereophile - Rega Planar 10"
+ ],
+ "specs": {
+  "Type": "static balance, a straight conical polished tube with an integrated 3-point cartridge mounting",
+  "Bearing": "a gimbal, pre-loaded bearings with zero play (< 0.001 mm)",
+  "Effective length": "236,5 mm",
+  "Mounting distance": "222 mm",
+  "Overhang@@short": "14,5 mm",
+  "Offset": "21,55°",
+  "Effective mass": "11 g",
+  "Tracking force": "a rotary tungsten counterweight, a scale 0 - 3 g\n",
+  "Anti-skate (bias)": "a slider under the arm, 0 - 3 (set to the tracking force value)",
+  "Cartridge mounting torque": "0,4 Nm (M2,5)"
+ },
+ "physics": {
+  "effLength": 236.5,
+  "mountingDistance": 222.0,
+  "overhang": 14.5,
+  "offsetDeg": 21.55,
+  "effMass_g": 11.0,
+  "pivotHeight": 14.1,
+  "collarToTip": 33.5,
+  "collarZ": 14.1,
+  "kappa": 0.0,
+  "bearing": "gimbal",
+  "vtaAdjustable": false,
+  "manufacturer": {
+   "name": "Rega RB3000 (222 mm, overhang 14.5 mm, 21.55°)",
+   "d": 222.0,
+   "beta": 21.55
+  },
+  "counterweight": {
+   "mass_g": 120,
+   "xAtZeroVtf": -38.0
+  },
+  "liftLever": {
+   "pivot": [
+    -2.0,
+    -50.0,
+    -23.0
+   ],
+   "downDeg": 105
+  },
+  "liftPiston": {
+   "radius": 52.0,
+   "gap": 3.0
+  },
+  "tube": {
+   "radius": 7.6,
+   "taper": [
+    7.6,
+    5.9
+   ],
+   "mat": "polished",
+   "nodes": [
+    {
+     "ref": "pivot",
+     "p": [
+      14.0,
+      -0.036,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      70.0,
+      -0.18,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      130.0,
+      -0.335,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      168.0,
+      -0.432,
+      0.0
+     ]
+    },
+    {
+     "ref": "collar",
+     "p": [
+      -9.517,
+      -17.514,
+      0.0
+     ]
+    }
+   ]
+  },
+  "antiSkate": {
+   "mode": "dial",
+   "dial": {
+    "at": [
+     -22.0,
+     -24.0,
+     -20.9
+    ],
+    "zeroDeg": 215.0,
+    "sweepDeg": 110.0,
+    "max": 3,
+    "default": 1.9
+   },
+   "grooveLabels": "a bias slider 0 - 3 (set to the tracking force value)"
+  }
+ },
+ "materials": {
+  "black": {
+   "color": "#17181b",
+   "metalness": 0.4,
+   "roughness": 0.42
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "tungsten": {
+   "color": "#4c5058",
+   "metalness": 0.95,
+   "roughness": 0.33
+  },
+  "tungsten2": {
+   "color": "#5f636b",
+   "metalness": 0.95,
+   "roughness": 0.4
+  },
+  "white": {
+   "color": "#f2f2f2",
+   "roughness": 0.5
+  }
+ },
+ "groups": {
+  "base": [
+   {
+    "type": "ring",
+    "r1": 15.0,
+    "r2": 19.6,
+    "h": 1.8,
+    "segments": 96,
+    "mat": "brushed",
+    "at": [
+     0.0,
+     0.0,
+     -31.1
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 11.5,
+    "h": 25.1,
+    "segments": 96,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     -19.45
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 11.5,
+    "r2": 12.4,
+    "h": 1.0,
+    "segments": 96,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     -15.9
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 8.0,
+    "r2": 12.2,
+    "h": 0.8,
+    "segments": 96,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     -6.5
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     30.0,
+     17.0,
+     11.0
+    ],
+    "radius": 2.0,
+    "mat": "black",
+    "at": [
+     -20.0,
+     -24.0,
+     -26.5
+    ]
+   },
+   {
+    "type": "text",
+    "text": "RB3000",
+    "size": [
+     14.0,
+     3.2
+    ],
+    "color": "#c9cacd",
+    "weight": 600,
+    "at": [
+     -20.0,
+     -29.8,
+     -20.98
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.2,
+     0.5,
+     0.3
+    ],
+    "mat": "white",
+    "at": [
+     -28.553,
+     -28.589,
+     -20.9
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     215.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     0.5,
+     0.3
+    ],
+    "mat": "white",
+    "at": [
+     -29.664,
+     -26.294,
+     -20.9
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     196.667
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.2,
+     0.5,
+     0.3
+    ],
+    "mat": "white",
+    "at": [
+     -29.997,
+     -23.767,
+     -20.9
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     178.333
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     0.5,
+     0.3
+    ],
+    "mat": "white",
+    "at": [
+     -29.518,
+     -21.264,
+     -20.9
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     160.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.2,
+     0.5,
+     0.3
+    ],
+    "mat": "white",
+    "at": [
+     -28.275,
+     -19.038,
+     -20.9
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     141.667
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     0.5,
+     0.3
+    ],
+    "mat": "white",
+    "at": [
+     -26.396,
+     -17.316,
+     -20.9
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     123.333
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.2,
+     0.5,
+     0.3
+    ],
+    "mat": "white",
+    "at": [
+     -24.071,
+     -16.273,
+     -20.9
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     105.0
+    ]
+   }
+  ],
+  "lift": [
+   {
+    "type": "cylinder",
+    "r": 5.5,
+    "h": 29.067,
+    "mat": "brushed",
+    "at": [
+     -33.981,
+     -39.361,
+     -17.466
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.6,
+    "h": 24.867,
+    "mat": "matblack",
+    "at": [
+     -33.981,
+     -39.361,
+     -11.367
+    ],
+    "name": "cueBar"
+   },
+   {
+    "type": "extrude",
+    "plane": "xy",
+    "depth": 1.6,
+    "outline": [
+     [
+      -42.987,
+      -34.309
+     ],
+     [
+      -42.453,
+      -34.968
+     ],
+     [
+      -41.908,
+      -35.619
+     ],
+     [
+      -41.354,
+      -36.26
+     ],
+     [
+      -40.79,
+      -36.894
+     ],
+     [
+      -40.217,
+      -37.518
+     ],
+     [
+      -39.633,
+      -38.134
+     ],
+     [
+      -39.041,
+      -38.74
+     ],
+     [
+      -38.439,
+      -39.338
+     ],
+     [
+      -37.828,
+      -39.926
+     ],
+     [
+      -37.208,
+      -40.504
+     ],
+     [
+      -36.579,
+      -41.073
+     ],
+     [
+      -35.941,
+      -41.632
+     ],
+     [
+      -35.295,
+      -42.181
+     ],
+     [
+      -34.64,
+      -42.721
+     ],
+     [
+      -33.978,
+      -43.25
+     ],
+     [
+      -33.307,
+      -43.768
+     ],
+     [
+      -32.628,
+      -44.277
+     ],
+     [
+      -31.941,
+      -44.774
+     ],
+     [
+      -31.247,
+      -45.262
+     ],
+     [
+      -30.546,
+      -45.738
+     ],
+     [
+      -29.837,
+      -46.203
+     ],
+     [
+      -29.121,
+      -46.658
+     ],
+     [
+      -28.398,
+      -47.101
+     ],
+     [
+      -27.669,
+      -47.534
+     ],
+     [
+      -24.65,
+      -42.348
+     ],
+     [
+      -25.3,
+      -41.963
+     ],
+     [
+      -25.944,
+      -41.568
+     ],
+     [
+      -26.582,
+      -41.163
+     ],
+     [
+      -27.213,
+      -40.748
+     ],
+     [
+      -27.838,
+      -40.324
+     ],
+     [
+      -28.457,
+      -39.89
+     ],
+     [
+      -29.069,
+      -39.446
+     ],
+     [
+      -29.673,
+      -38.994
+     ],
+     [
+      -30.271,
+      -38.531
+     ],
+     [
+      -30.861,
+      -38.06
+     ],
+     [
+      -31.445,
+      -37.58
+     ],
+     [
+      -32.02,
+      -37.09
+     ],
+     [
+      -32.588,
+      -36.592
+     ],
+     [
+      -33.149,
+      -36.086
+     ],
+     [
+      -33.701,
+      -35.57
+     ],
+     [
+      -34.245,
+      -35.046
+     ],
+     [
+      -34.782,
+      -34.514
+     ],
+     [
+      -35.31,
+      -33.974
+     ],
+     [
+      -35.829,
+      -33.425
+     ],
+     [
+      -36.34,
+      -32.869
+     ],
+     [
+      -36.843,
+      -32.305
+     ],
+     [
+      -37.337,
+      -31.733
+     ],
+     [
+      -37.821,
+      -31.153
+     ],
+     [
+      -38.297,
+      -30.567
+     ]
+    ],
+    "bevel": 0.3,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     3.067
+    ],
+    "name": "cueBar"
+   },
+   {
+    "type": "cylinder",
+    "r": 3.6,
+    "h": 12.0,
+    "axis": "x",
+    "mat": "brushed",
+    "at": [
+     -2.0,
+     -50.0,
+     -23.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     14.0,
+     14.0,
+     11.0
+    ],
+    "radius": 1.5,
+    "mat": "brushed",
+    "at": [
+     -2.0,
+     -48.0,
+     -27.5
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -2.0,
+      -50.0,
+      -23.0
+     ],
+     [
+      -2.0,
+      -45.0,
+      -14.133
+     ]
+    ],
+    "r": 1.4,
+    "straight": true,
+    "mat": "chrome",
+    "name": "liftLever"
+   },
+   {
+    "type": "cylinder",
+    "r": 4.6,
+    "h": 7.0,
+    "axis": "x",
+    "mat": "matblack",
+    "at": [
+     -2.0,
+     -45.0,
+     -12.133
+    ],
+    "name": "liftLever"
+   }
+  ],
+  "yoke": [
+   {
+    "type": "cylinder",
+    "r": 8.4,
+    "h": 15.0,
+    "segments": 64,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     -13.5
+    ]
+   },
+   {
+    "type": "lathe",
+    "axis": "y",
+    "segments": 64,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "profile": [
+     [
+      0.0,
+      -15.0
+     ],
+     [
+      6.8,
+      -15.0
+     ],
+     [
+      7.6,
+      -14.4
+     ],
+     [
+      5.2,
+      -9.6
+     ],
+     [
+      5.2,
+      9.6
+     ],
+     [
+      7.6,
+      14.4
+     ],
+     [
+      6.8,
+      15.0
+     ],
+     [
+      0.0,
+      15.0
+     ]
+    ]
+   },
+   {
+    "type": "knurl",
+    "r": 8.2,
+    "h": 4.5,
+    "n": 56,
+    "depth": 0.5,
+    "axis": "y",
+    "mat": "brushed",
+    "at": [
+     0.0,
+     17.4,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.0,
+    "h": 1.4,
+    "axis": "y",
+    "segments": 32,
+    "mat": "chrome",
+    "at": [
+     0.0,
+     20.35,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.8,
+    "h": 3.2,
+    "axis": "y",
+    "segments": 6,
+    "mat": "chrome",
+    "at": [
+     0.0,
+     -16.6,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.2,
+    "h": 2.0,
+    "axis": "y",
+    "segments": 24,
+    "mat": "chrome",
+    "at": [
+     0.0,
+     -19.2,
+     0.0
+    ]
+   }
+  ],
+  "pivot": [
+   {
+    "type": "lathe",
+    "axis": "x",
+    "segments": 64,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "profile": [
+     [
+      0.0,
+      11.2
+     ],
+     [
+      7.6,
+      11.2
+     ],
+     [
+      8.4,
+      10.4
+     ],
+     [
+      8.8,
+      6.0
+     ],
+     [
+      9.6,
+      -10.0
+     ],
+     [
+      9.6,
+      -13.0
+     ],
+     [
+      6.2,
+      -15.5
+     ],
+     [
+      0.0,
+      -15.5
+     ]
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 7.0,
+    "r2": 8.9,
+    "h": 1.6,
+    "axis": "x",
+    "segments": 48,
+    "mat": "chrome",
+    "at": [
+     11.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "lathe",
+    "axis": "x",
+    "segments": 48,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "profile": [
+     [
+      0.0,
+      -14.0
+     ],
+     [
+      4.4,
+      -14.0
+     ],
+     [
+      4.6,
+      -20.0
+     ],
+     [
+      5.4,
+      -36.0
+     ],
+     [
+      6.2,
+      -50.0
+     ],
+     [
+      0.0,
+      -50.0
+     ]
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 6.0,
+    "r2": 7.0,
+    "h": 1.2,
+    "axis": "x",
+    "segments": 32,
+    "mat": "brushed",
+    "at": [
+     -48.5,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "counterweight": [
+   {
+    "type": "cylinder",
+    "r": 14.5,
+    "h": 22.0,
+    "axis": "x",
+    "segments": 72,
+    "mat": "brushed",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "knurl",
+    "r": 14.9,
+    "h": 7.0,
+    "n": 60,
+    "depth": 0.5,
+    "axis": "x",
+    "mat": "polished",
+    "at": [
+     -5.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 5.6,
+    "r2": 7.2,
+    "h": 1.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "black",
+    "at": [
+     -10.7,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     0.5,
+     0.6
+    ],
+    "mat": "white",
+    "at": [
+     9.0,
+     0.0,
+     14.65
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     0.5,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     8.5,
+     -14.7,
+     0.0
+    ],
+    "rot": [
+     90.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -14.619,
+     1.537
+    ],
+    "rot": [
+     84.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -14.379,
+     3.056
+    ],
+    "rot": [
+     78.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -13.981,
+     4.543
+    ],
+    "rot": [
+     72.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -13.429,
+     5.979
+    ],
+    "rot": [
+     66.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     0.5,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     8.5,
+     -12.731,
+     7.35
+    ],
+    "rot": [
+     60.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -11.893,
+     8.64
+    ],
+    "rot": [
+     54.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -10.924,
+     9.836
+    ],
+    "rot": [
+     48.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -9.836,
+     10.924
+    ],
+    "rot": [
+     42.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -8.64,
+     11.893
+    ],
+    "rot": [
+     36.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     0.5,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     8.5,
+     -7.35,
+     12.731
+    ],
+    "rot": [
+     30.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -5.979,
+     13.429
+    ],
+    "rot": [
+     24.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -4.543,
+     13.981
+    ],
+    "rot": [
+     18.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -3.056,
+     14.379
+    ],
+    "rot": [
+     12.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     -1.537,
+     14.619
+    ],
+    "rot": [
+     6.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     0.5,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     8.5,
+     0.0,
+     14.7
+    ],
+    "rot": [
+     -0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     1.537,
+     14.619
+    ],
+    "rot": [
+     -6.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     3.056,
+     14.379
+    ],
+    "rot": [
+     -12.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     4.543,
+     13.981
+    ],
+    "rot": [
+     -18.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     5.979,
+     13.429
+    ],
+    "rot": [
+     -24.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     0.5,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     8.5,
+     7.35,
+     12.731
+    ],
+    "rot": [
+     -30.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     8.64,
+     11.893
+    ],
+    "rot": [
+     -36.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     9.836,
+     10.924
+    ],
+    "rot": [
+     -42.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     10.924,
+     9.836
+    ],
+    "rot": [
+     -48.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     11.893,
+     8.64
+    ],
+    "rot": [
+     -54.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     0.5,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     8.5,
+     12.731,
+     7.35
+    ],
+    "rot": [
+     -60.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     13.429,
+     5.979
+    ],
+    "rot": [
+     -66.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     13.981,
+     4.543
+    ],
+    "rot": [
+     -72.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     14.379,
+     3.056
+    ],
+    "rot": [
+     -78.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.4,
+     0.35,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     9.8,
+     14.619,
+     1.537
+    ],
+    "rot": [
+     -84.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     0.5,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     8.5,
+     14.7,
+     0.0
+    ],
+    "rot": [
+     -90.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "asDial": [
+   {
+    "type": "knurl",
+    "r": 5.2,
+    "h": 3.0,
+    "n": 36,
+    "depth": 0.4,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     1.5
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.2,
+    "h": 0.6,
+    "segments": 32,
+    "mat": "brushed",
+    "at": [
+     0.0,
+     0.0,
+     3.2
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.6,
+     1.0,
+     0.7
+    ],
+    "mat": "white",
+    "at": [
+     3.0,
+     0.0,
+     3.6
+    ]
+   }
+  ]
+ }
+}

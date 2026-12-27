@@ -1,0 +1,1436 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "tonearm",
+ "id": "pro-ject-xpression-iii-arm",
+ "name": "Pro-Ject 8.6″ carbon arm (Xpression III)",
+ "notes": "The effective length 218.5 mm; the overhang 18.5 mm and the effective mass 8.7 g are from the retailers' data for the Carbon 8.6c arm (the manufacturer's 2018 brochure states 22.0 mm and 8.0 g - the data differ, in the app they can be changed). The offset (24.9°) is derived from the assumption of an inner null point ≈ 65 mm. The anti-skate (a weight on a rod with three positions) follows the design of the Pro-Ject arms, the forces and the position are an estimate. The bearing is a gimbal - a multi-bearing: according to the manufacturer an “inverted cardanic” ABEC 7 bearing with 4 stainless steel points in an open C-ring; in the model the ring turns only around the vertical axis and the tube tilts in it on horizontal pivots. The shape (a black disc sunk in the plate, a stepped column, a thick C-ring with a screw on top, the counterweight) follows the product photographs; the dimensions are an estimate from photographs. The tube axis is straight from the pivot to the center of the headshell screws (the axis height 14.4 mm above the record).",
+ "sources": [
+  "Pro-Ject 1Xpression III Carbon - Product Information (Pro-Ject, 2018)",
+  "retailers: Pro-Ject Carbon 8.6c (homecinesolutions.fr)",
+  "photographs of the product from the user (2026-12-06)"
+ ],
+ "specs": {
+  "Type": "an 8.6″ one-piece straight carbon tube (Ø ≈ 9.8 mm), a gimbal",
+  "Bearing": "a gimbal (inverted cardanic), ABEC 7, 4 stainless steel points, a C-ring",
+  "Effective length": "218,5 mm",
+  "Mounting distance": "200,0 mm",
+  "Overhang@@short": "18.5 mm (the brochure: 22.0 mm)",
+  "Offset": "24.9° (derived)",
+  "Effective mass": "8.7 g (the brochure: 8.0 g)",
+  "Anti-skate": "a weight on a rod (3 positions), nylon",
+  "VTA adjustment": "by the base height (a clamping pin)"
+ },
+ "physics": {
+  "effLength": 218.5,
+  "mountingDistance": 200.0,
+  "overhang": 18.5,
+  "offsetDeg": 24.9,
+  "effMass_g": 8.7,
+  "pivotHeight": 14.4,
+  "collarToTip": 31.0,
+  "collarZ": 14.4,
+  "kappa": 0.0,
+  "bearing": "gimbal",
+  "vtaAdjustable": true,
+  "manufacturer": {
+   "name": "Pro-Ject 8.6″ (null points 65.1 / 118.8 mm)",
+   "d": 200.0,
+   "beta": 24.9
+  },
+  "counterweight": {
+   "mass_g": 80,
+   "xAtZeroVtf": -52.0
+  },
+  "liftLever": {
+   "pivot": [
+    -1.346,
+    -41.828,
+    -25.0
+   ],
+   "downDeg": 105
+  },
+  "liftPiston": {
+   "radius": 40.0,
+   "gap": 3.0
+  },
+  "tube": {
+   "radius": 4.9,
+   "mat": "carbon",
+   "nodes": [
+    {
+     "ref": "pivot",
+     "p": [
+      18.0,
+      0.343,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      55.0,
+      1.048,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      100.0,
+      1.906,
+      0.0
+     ]
+    },
+    {
+     "ref": "collar",
+     "p": [
+      -25.241,
+      -22.789,
+      0.0
+     ]
+    }
+   ]
+  },
+  "antiSkate": {
+   "mode": "weight",
+   "axle": [
+    -40.0,
+    22.0,
+    8.4
+   ],
+   "discRadius": 6.2,
+   "grooves": [
+    10.0,
+    16.0,
+    22.0
+   ],
+   "attach": [
+    -28.0,
+    0.0,
+    -3.0
+   ],
+   "eq_mN": [
+    10.0,
+    15.0,
+    20.0
+   ],
+   "grooveLabels": "groove 1 = near the hub (the smallest), 2 = the middle, 3 = the end of the rod (the largest); the weight forces are an estimate"
+  }
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "rubber": {
+   "color": "#101012",
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "felt": {
+   "color": "#2b2b2e",
+   "metalness": 0.0,
+   "roughness": 1.0
+  },
+  "beltblack": {
+   "color": "#0c0c0d",
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "carbon": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#15161a",
+   "hi": "#5d616b",
+   "tile": 4.6,
+   "bump": 0.9,
+   "metalness": 0.25,
+   "roughness": 0.32,
+   "clearcoat": 1.0
+  },
+  "cwblack": {
+   "color": "#17171a",
+   "metalness": 0.55,
+   "roughness": 0.45
+  },
+  "thread": {
+   "color": "#e8e4d8",
+   "metalness": 0.0,
+   "roughness": 0.9
+  },
+  "white": {
+   "color": "#f2f2f2",
+   "roughness": 0.5
+  },
+  "blue": {
+   "color": "#1f4fd0",
+   "roughness": 0.5
+  },
+  "red": {
+   "color": "#c8231e",
+   "roughness": 0.5
+  },
+  "green": {
+   "color": "#1c8a3a",
+   "roughness": 0.5
+  },
+  "gold": {
+   "color": "#e0b24a",
+   "metalness": 1.0,
+   "roughness": 0.22
+  },
+  "bearing": {
+   "color": "#bfc3c8",
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "armblack": {
+   "color": "#1a1a1d",
+   "metalness": 0.45,
+   "roughness": 0.5
+  }
+ },
+ "groups": {
+  "base": [
+   {
+    "type": "cylinder",
+    "r": 38.5,
+    "h": 1.8,
+    "segments": 96,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -36.1
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 30.5,
+    "r2": 32.0,
+    "h": 0.6,
+    "segments": 96,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     -35.1
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 15.0,
+    "h": 4.0,
+    "segments": 64,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -33.2
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.8,
+    "h": 0.8,
+    "segments": 16,
+    "mat": "rubber",
+    "at": [
+     0.0,
+     35.0,
+     -34.8
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.8,
+    "h": 0.8,
+    "segments": 16,
+    "mat": "rubber",
+    "at": [
+     -30.311,
+     -17.5,
+     -34.8
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.8,
+    "h": 0.8,
+    "segments": 16,
+    "mat": "rubber",
+    "at": [
+     30.311,
+     -17.5,
+     -34.8
+    ]
+   }
+  ],
+  "pillar": [
+   {
+    "type": "cylinder",
+    "r": 14.8,
+    "h": 5.0,
+    "segments": 64,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -28.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 12.4,
+    "h": 9.8,
+    "segments": 64,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -21.5
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 14.3,
+    "h": 5.0,
+    "segments": 64,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -14.1
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 14.2,
+    "r2": 14.7,
+    "h": 0.8,
+    "segments": 64,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     -16.2
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.1,
+    "h": 1.6,
+    "axis": "y",
+    "segments": 16,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     14.8,
+     -28.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.1,
+    "h": 1.6,
+    "axis": "x",
+    "segments": 16,
+    "mat": "matblack",
+    "at": [
+     -14.8,
+     0.0,
+     -28.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.8,
+    "h": 14.0,
+    "axis": "x",
+    "mat": "matblack",
+    "at": [
+     18.5,
+     0.0,
+     -21.2
+    ]
+   },
+   {
+    "type": "knurl",
+    "r": 6.0,
+    "h": 7.0,
+    "n": 30,
+    "depth": 0.4,
+    "axis": "x",
+    "mat": "armblack",
+    "at": [
+     27.0,
+     0.0,
+     -21.2
+    ]
+   }
+  ],
+  "lift": [
+   {
+    "type": "cylinder",
+    "r": 5.2,
+    "h": 36.7,
+    "mat": "armblack",
+    "at": [
+     -21.346,
+     -33.828,
+     -18.649
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.6,
+    "h": 36.0,
+    "mat": "matblack",
+    "at": [
+     -21.346,
+     -33.828,
+     -14.3
+    ],
+    "name": "cueBar"
+   },
+   {
+    "type": "extrude",
+    "plane": "xy",
+    "depth": 1.6,
+    "outline": [
+     [
+      -31.081,
+      -29.715
+     ],
+     [
+      -30.468,
+      -30.343
+     ],
+     [
+      -29.842,
+      -30.959
+     ],
+     [
+      -29.204,
+      -31.562
+     ],
+     [
+      -28.554,
+      -32.151
+     ],
+     [
+      -27.891,
+      -32.727
+     ],
+     [
+      -27.218,
+      -33.29
+     ],
+     [
+      -26.533,
+      -33.838
+     ],
+     [
+      -25.836,
+      -34.373
+     ],
+     [
+      -25.13,
+      -34.893
+     ],
+     [
+      -24.412,
+      -35.398
+     ],
+     [
+      -23.685,
+      -35.889
+     ],
+     [
+      -22.947,
+      -36.365
+     ],
+     [
+      -22.2,
+      -36.826
+     ],
+     [
+      -21.444,
+      -37.271
+     ],
+     [
+      -20.679,
+      -37.701
+     ],
+     [
+      -19.905,
+      -38.115
+     ],
+     [
+      -19.123,
+      -38.514
+     ],
+     [
+      -18.333,
+      -38.896
+     ],
+     [
+      -17.535,
+      -39.262
+     ],
+     [
+      -16.73,
+      -39.612
+     ],
+     [
+      -15.918,
+      -39.945
+     ],
+     [
+      -15.1,
+      -40.262
+     ],
+     [
+      -14.275,
+      -40.561
+     ],
+     [
+      -13.444,
+      -40.844
+     ],
+     [
+      -11.568,
+      -35.145
+     ],
+     [
+      -12.283,
+      -34.902
+     ],
+     [
+      -12.993,
+      -34.644
+     ],
+     [
+      -13.697,
+      -34.371
+     ],
+     [
+      -14.396,
+      -34.085
+     ],
+     [
+      -15.088,
+      -33.784
+     ],
+     [
+      -15.775,
+      -33.469
+     ],
+     [
+      -16.455,
+      -33.14
+     ],
+     [
+      -17.128,
+      -32.797
+     ],
+     [
+      -17.793,
+      -32.441
+     ],
+     [
+      -18.452,
+      -32.071
+     ],
+     [
+      -19.102,
+      -31.687
+     ],
+     [
+      -19.745,
+      -31.291
+     ],
+     [
+      -20.38,
+      -30.881
+     ],
+     [
+      -21.006,
+      -30.459
+     ],
+     [
+      -21.623,
+      -30.024
+     ],
+     [
+      -22.231,
+      -29.576
+     ],
+     [
+      -22.83,
+      -29.117
+     ],
+     [
+      -23.42,
+      -28.645
+     ],
+     [
+      -24.0,
+      -28.161
+     ],
+     [
+      -24.569,
+      -27.665
+     ],
+     [
+      -25.129,
+      -27.158
+     ],
+     [
+      -25.678,
+      -26.639
+     ],
+     [
+      -26.216,
+      -26.109
+     ],
+     [
+      -26.744,
+      -25.569
+     ]
+    ],
+    "bevel": 0.3,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     5.7
+    ],
+    "name": "cueBar"
+   },
+   {
+    "type": "cylinder",
+    "r": 3.6,
+    "h": 12.0,
+    "axis": "x",
+    "mat": "armblack",
+    "at": [
+     -1.346,
+     -41.828,
+     -25.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     14.0,
+     14.0,
+     14.0
+    ],
+    "radius": 1.5,
+    "mat": "armblack",
+    "at": [
+     -1.346,
+     -39.828,
+     -31.0
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -1.346,
+      -41.828,
+      -25.0
+     ],
+     [
+      -1.346,
+      -36.828,
+      -4.769
+     ]
+    ],
+    "r": 1.4,
+    "straight": true,
+    "mat": "matblack",
+    "name": "liftLever"
+   },
+   {
+    "type": "cylinder",
+    "r": 4.6,
+    "h": 7.0,
+    "axis": "x",
+    "mat": "matblack",
+    "at": [
+     -1.346,
+     -36.828,
+     -2.769
+    ],
+    "name": "liftLever"
+   }
+  ],
+  "yoke": [
+   {
+    "type": "extrude",
+    "plane": "yz",
+    "depth": 15.0,
+    "outline": [
+     [
+      13.7,
+      -20.311
+     ],
+     [
+      16.17,
+      -18.406
+     ],
+     [
+      18.378,
+      -16.202
+     ],
+     [
+      20.287,
+      -13.736
+     ],
+     [
+      21.868,
+      -11.046
+     ],
+     [
+      23.095,
+      -8.178
+     ],
+     [
+      23.947,
+      -5.177
+     ],
+     [
+      24.41,
+      -2.093
+     ],
+     [
+      24.479,
+      1.026
+     ],
+     [
+      24.15,
+      4.128
+     ],
+     [
+      23.429,
+      7.163
+     ],
+     [
+      22.329,
+      10.082
+     ],
+     [
+      20.867,
+      12.838
+     ],
+     [
+      19.067,
+      15.385
+     ],
+     [
+      16.958,
+      17.683
+     ],
+     [
+      14.573,
+      19.694
+     ],
+     [
+      11.953,
+      21.387
+     ],
+     [
+      9.138,
+      22.732
+     ],
+     [
+      6.176,
+      23.709
+     ],
+     [
+      3.113,
+      24.301
+     ],
+     [
+      0.0,
+      24.5
+     ],
+     [
+      -3.113,
+      24.301
+     ],
+     [
+      -6.176,
+      23.709
+     ],
+     [
+      -9.138,
+      22.732
+     ],
+     [
+      -11.953,
+      21.387
+     ],
+     [
+      -14.573,
+      19.694
+     ],
+     [
+      -16.958,
+      17.683
+     ],
+     [
+      -19.067,
+      15.385
+     ],
+     [
+      -20.867,
+      12.838
+     ],
+     [
+      -22.329,
+      10.082
+     ],
+     [
+      -23.429,
+      7.163
+     ],
+     [
+      -24.15,
+      4.128
+     ],
+     [
+      -24.479,
+      1.026
+     ],
+     [
+      -24.41,
+      -2.093
+     ],
+     [
+      -23.947,
+      -5.177
+     ],
+     [
+      -23.095,
+      -8.178
+     ],
+     [
+      -21.868,
+      -11.046
+     ],
+     [
+      -20.287,
+      -13.736
+     ],
+     [
+      -18.378,
+      -16.202
+     ],
+     [
+      -16.17,
+      -18.406
+     ],
+     [
+      -13.7,
+      -20.311
+     ],
+     [
+      -9.506,
+      -14.094
+     ],
+     [
+      -11.22,
+      -12.771
+     ],
+     [
+      -12.752,
+      -11.242
+     ],
+     [
+      -14.077,
+      -9.531
+     ],
+     [
+      -15.174,
+      -7.665
+     ],
+     [
+      -16.025,
+      -5.675
+     ],
+     [
+      -16.616,
+      -3.593
+     ],
+     [
+      -16.938,
+      -1.452
+     ],
+     [
+      -16.985,
+      0.712
+     ],
+     [
+      -16.757,
+      2.864
+     ],
+     [
+      -16.257,
+      4.97
+     ],
+     [
+      -15.494,
+      6.996
+     ],
+     [
+      -14.479,
+      8.908
+     ],
+     [
+      -13.23,
+      10.675
+     ],
+     [
+      -11.766,
+      12.27
+     ],
+     [
+      -10.112,
+      13.666
+     ],
+     [
+      -8.294,
+      14.84
+     ],
+     [
+      -6.341,
+      15.773
+     ],
+     [
+      -4.285,
+      16.451
+     ],
+     [
+      -2.16,
+      16.862
+     ],
+     [
+      0.0,
+      17.0
+     ],
+     [
+      2.16,
+      16.862
+     ],
+     [
+      4.285,
+      16.451
+     ],
+     [
+      6.341,
+      15.773
+     ],
+     [
+      8.294,
+      14.84
+     ],
+     [
+      10.112,
+      13.666
+     ],
+     [
+      11.766,
+      12.27
+     ],
+     [
+      13.23,
+      10.675
+     ],
+     [
+      14.479,
+      8.908
+     ],
+     [
+      15.494,
+      6.996
+     ],
+     [
+      16.257,
+      4.97
+     ],
+     [
+      16.757,
+      2.864
+     ],
+     [
+      16.985,
+      0.712
+     ],
+     [
+      16.938,
+      -1.452
+     ],
+     [
+      16.616,
+      -3.593
+     ],
+     [
+      16.025,
+      -5.675
+     ],
+     [
+      15.174,
+      -7.665
+     ],
+     [
+      14.077,
+      -9.531
+     ],
+     [
+      12.752,
+      -11.242
+     ],
+     [
+      11.22,
+      -12.771
+     ],
+     [
+      9.506,
+      -14.094
+     ]
+    ],
+    "bevel": 1.4,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     16.0,
+     31.0,
+     7.0
+    ],
+    "radius": 2.6,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -22.5
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 11.4,
+    "r2": 17.2,
+    "h": 3.0,
+    "axis": "x",
+    "segments": 64,
+    "mat": "matblack",
+    "at": [
+     -3.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.4,
+    "h": 3.6,
+    "segments": 36,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     25.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.2,
+    "h": 0.7,
+    "segments": 24,
+    "mat": "rubber",
+    "at": [
+     0.0,
+     0.0,
+     27.25
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.7,
+    "h": 6.2,
+    "axis": "y",
+    "segments": 20,
+    "mat": "bearing",
+    "at": [
+     0.0,
+     14.1,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.7,
+    "h": 6.2,
+    "axis": "y",
+    "segments": 20,
+    "mat": "bearing",
+    "at": [
+     0.0,
+     -14.1,
+     0.0
+    ]
+   }
+  ],
+  "pivot": [
+   {
+    "type": "cylinder",
+    "r": 11.0,
+    "h": 18.0,
+    "axis": "x",
+    "segments": 48,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 10.6,
+    "h": 8.5,
+    "axis": "x",
+    "segments": 48,
+    "mat": "armblack",
+    "at": [
+     13.25,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 9.8,
+    "h": 9.0,
+    "axis": "x",
+    "segments": 40,
+    "mat": "armblack",
+    "at": [
+     22.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 9.5,
+    "h": 11.0,
+    "axis": "x",
+    "segments": 48,
+    "mat": "armblack",
+    "at": [
+     -14.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 9.4,
+    "r2": 10.2,
+    "h": 0.8,
+    "axis": "x",
+    "segments": 48,
+    "mat": "matblack",
+    "at": [
+     -14.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.2,
+    "h": 10.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "armblack",
+    "at": [
+     -25.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.6,
+    "h": 46.0,
+    "axis": "x",
+    "mat": "matblack",
+    "at": [
+     -53.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 4.6,
+    "r2": 5.6,
+    "h": 1.4,
+    "axis": "x",
+    "mat": "matblack",
+    "at": [
+     -73.5,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "counterweight": [
+   {
+    "type": "cylinder",
+    "r": 14.0,
+    "h": 24.0,
+    "axis": "x",
+    "segments": 64,
+    "mat": "cwblack",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 5.5,
+    "r2": 13.4,
+    "h": 1.2,
+    "axis": "x",
+    "mat": "matblack",
+    "at": [
+     -12.6,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 13.9,
+    "r2": 14.6,
+    "h": 2.6,
+    "axis": "x",
+    "segments": 64,
+    "mat": "armblack",
+    "at": [
+     10.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "knurl",
+    "r": 11.6,
+    "h": 3.6,
+    "n": 64,
+    "depth": 0.4,
+    "axis": "x",
+    "mat": "armblack",
+    "at": [
+     14.6,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "antiskate": [
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 38.4,
+    "segments": 24,
+    "mat": "armblack",
+    "at": [
+     -28.5,
+     22.0,
+     -17.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     9.0,
+     9.0,
+     3.2
+    ],
+    "radius": 1.2,
+    "mat": "armblack",
+    "at": [
+     -28.5,
+     22.0,
+     2.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.6,
+    "h": 4.0,
+    "axis": "y",
+    "mat": "matblack",
+    "at": [
+     -28.5,
+     21.0,
+     5.9
+    ]
+   }
+  ],
+  "asRotor": [
+   {
+    "type": "cylinder",
+    "r": 6.2,
+    "h": 3.4,
+    "axis": "y",
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 6.0,
+    "r2": 6.5,
+    "h": 0.9,
+    "axis": "y",
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.2,
+    "h": 1.0,
+    "axis": "y",
+    "mat": "matblack",
+    "at": [
+     0.0,
+     2.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.9,
+    "h": 17.0,
+    "axis": "x",
+    "mat": "matblack",
+    "at": [
+     -13.2,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 0.7,
+    "r2": 1.05,
+    "h": 0.8,
+    "axis": "x",
+    "mat": "white",
+    "at": [
+     -10.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 0.7,
+    "r2": 1.05,
+    "h": 0.8,
+    "axis": "x",
+    "mat": "white",
+    "at": [
+     -16.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 0.7,
+    "r2": 1.05,
+    "h": 0.8,
+    "axis": "x",
+    "mat": "white",
+    "at": [
+     -22.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.4,
+    "h": 1.2,
+    "axis": "x",
+    "mat": "matblack",
+    "at": [
+     -23.6,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "asWeight": [
+   {
+    "type": "ring",
+    "r1": 1.1,
+    "r2": 3.8,
+    "h": 4.4,
+    "axis": "x",
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ]
+ }
+}

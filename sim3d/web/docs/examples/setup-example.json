@@ -1,0 +1,17 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "setup",
+ "id": "example-setup",
+ "name": "Example - a complete setup (a template)",
+ "default": false,
+ "calibrator": false,
+ "summary": "An example turntable, an 8.6″ arm, a headshell and an MM cartridge (a format template)",
+ "slots": {
+  "turntable": "example-turntable",
+  "tonearm": "example-tonearm",
+  "headshell": "example-headshell",
+  "cartridge": "example-cartridge",
+  "psu": "none",
+  "socket": "none"
+ }
+}

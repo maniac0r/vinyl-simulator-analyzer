@@ -1,0 +1,629 @@
+{
+  "format": "vsa3d-model/1",
+  "category": "cartridge",
+  "id": "hana-umami-blue",
+  "name": "Hana Umami Blue (MC)",
+  "notes": "The dimensions from the drawing in the manual (Umami Blue, 2022/12/29): the body 22.4 × 17.4 mm, the height 14.5 (the walls) / 15.8 (with the stylus), 12 on the rear wall, the terminals +4.5, the stylus 7.9 in front of the screw axis (the spacing 12.7). The front wall according to the front and side views: in plan the wall is a barrel (an arc R ≈ 25 mm) with a flat facet at the front (the front width 11.4 mm), the slot between the walls 8.1 mm, a POM block with a parallel chamfered upper edge (it protrudes upwards by ≈ 0.7 mm, below it is flush with the front, the surface is inclined ≈ 4°), the Hana logo drawn according to the drawing. The shape of the “ear” depression, the colors and the gloss follow the product photographs. The manufacturer does not state the cantilever length, VTA, SRA and the MicroLine stylus radii - typical values are used (they can be changed in the app).",
+  "sources": ["Hana Umami Blue - the manual with a dimensional drawing (2022/12/29)", "the product photographs"],
+  "specs": {
+    "Type": "MC, a low output 0.4 mV, winding 8 Ω, load > 80 Ω",
+    "Body": "duralumin A7075 “Auricle”, a POM insert at the front",
+    "Cantilever and stylus": "solid boron, nude MicroLine",
+    "Weight": "10,8 g",
+    "Tracking force": "2,0 g",
+    "Tracking ability": "70 µm / 2 g",
+    "Compliance": "10 µm/mN (100 Hz); the seating measurements give ≈ 10 µm/mN even at 9 Hz",
+    "Channel separation": "30 dB",
+    "Frequency range": "15 Hz - 50 kHz",
+    "Channel balance": "0,5 dB / 1 kHz",
+    "Body surface": "a melamine thermoset finish (MTP)",
+    "Screws": "M2.6 (4 / 5 / 6 / 8 mm); the thread depth in the cartridge only 3 mm",
+    "Pin colors": "R+ red, R− green, L+ white, L− blue"
+  },
+  "physics": {
+    "mass_g": 10.8,
+    "compliance": 10,
+    "vtfRec_g": 2.0,
+    "trackability_um": 70,
+    "separation_db": 30,
+    "vtaDeg": 20,
+    "sraDeg": 92,
+    "cantileverLen": 6.0,
+    "stylus": {"type": "microline", "r_scan_um": 2.5, "r_side_um": 75, "published": false},
+    "mount": {
+      "tip": [7.9, 0, -15.8],
+      "holeSpacing": 12.7,
+      "width": 17.4,
+      "length": 22.4
+    },
+    "suspension": [2.262, 0, -13.748]
+  },
+  "materials": {
+    "logo": {"color": "#5b80c0", "metalness": 0.2, "roughness": 0.4},
+    "gold": {"color": "#e3b44c", "metalness": 1.0, "roughness": 0.18},
+    "copper": {"color": "#b8704a", "metalness": 1.0, "roughness": 0.35},
+    "silver": {"color": "#c9ccd1", "metalness": 1.0, "roughness": 0.28},
+    "dark": {"color": "#0d0d10", "metalness": 0.2, "roughness": 0.6},
+    "black": {"color": "#17171a", "metalness": 0.1, "roughness": 0.45},
+    "boron": {"color": "#3a3a42", "metalness": 0.8, "roughness": 0.3},
+    "red": {"color": "#d0201b", "roughness": 0.45},
+    "white": {"color": "#eeeae0", "roughness": 0.45},
+    "green": {"color": "#17913f", "roughness": 0.45},
+    "pinblue": {"color": "#1d3fa8", "roughness": 0.45},
+    "diamond": {"color": "#bfe4ff", "metalness": 0.0, "roughness": 0.02, "clearcoat": 1.0, "opacity": 0.93},
+    "body": {"color": "#2a64e0", "metalness": 0.72, "roughness": 0.24, "clearcoat": 1.0, "texture": "flake"},
+    "bodydeep": {"color": "#0e1f55", "metalness": 0.7, "roughness": 0.35},
+    "inlay": {"color": "#c3c5c8", "metalness": 0.0, "roughness": 0.5},
+    "kanji": {"color": "#e4e6ea", "metalness": 0.5, "roughness": 0.35}
+  },
+  "groups": {
+    "body": [
+      {
+        "type": "wall",
+        "side": 1,
+        "mat": "body",
+        "inner": 4.05,
+        "outer": 8.7,
+        "top": [[-11, 0], [11.4, 0]],
+        "bottom": [[-11, -12.0], [-7.7, -12.27], [-4.35, -12.62], [-1.4, -13.3], [0.8, -13.75], [3.8, -14.4], [11.4, -12.26]],
+        "facets": {
+          "barrel": {"x": -0.66, "R": 25},
+          "front": {"from": 7.65, "slope": 0.435},
+          "topEdge": {"width": 0.6, "slope": 0.5},
+          "bottomEdge": {"width": 0.8, "slope": 2.2},
+          "taper": {"from": -5.13, "k": 0.0128}
+        },
+        "dish": {
+          "x": 0.24,
+          "top": -4.56,
+          "mid": -13.3,
+          "halfWidth": 6.25,
+          "skew": 0.058,
+          "flare": 0.0,
+          "depth": 2.8,
+          "soft": 0.04,
+          "round": 0.35
+        }
+      },
+      {
+        "type": "wall",
+        "side": -1,
+        "mat": "body",
+        "inner": 4.05,
+        "outer": 8.7,
+        "top": [[-11, 0], [11.4, 0]],
+        "bottom": [[-11, -12.0], [-7.7, -12.27], [-4.35, -12.62], [-1.4, -13.3], [0.8, -13.75], [3.8, -14.4], [11.4, -12.26]],
+        "facets": {
+          "barrel": {"x": -0.66, "R": 25},
+          "front": {"from": 7.65, "slope": 0.435},
+          "topEdge": {"width": 0.6, "slope": 0.5},
+          "bottomEdge": {"width": 0.8, "slope": 2.2},
+          "taper": {"from": -5.13, "k": 0.0128}
+        },
+        "dish": {
+          "x": 0.24,
+          "top": -4.56,
+          "mid": -13.3,
+          "halfWidth": 6.25,
+          "skew": 0.058,
+          "flare": 0.0,
+          "depth": 2.8,
+          "soft": 0.04,
+          "round": 0.35
+        }
+      },
+      {
+        "type": "box",
+        "name": "slotCap",
+        "mat": "body",
+        "size": [22.4, 8.1, 2.196],
+        "at": [0.2, 0, -1.102]
+      },
+      {
+        "type": "mesh",
+        "mat": "inlay",
+        "v": [
+          [8.6, 4.03, -2.2],
+          [8.6, 4.03, -12.4],
+          [11.4, 4.03, -2.2],
+          [12.07, 3.4, -2.85],
+          [11.4, 3.85, -12.4],
+          [8.6, -4.03, -2.2],
+          [8.6, -4.03, -12.4],
+          [11.4, -4.03, -2.2],
+          [12.07, -3.4, -2.85],
+          [11.4, -3.85, -12.4]
+        ],
+        "f": [
+          [2, 1, 0],
+          [4, 2, 3],
+          [4, 1, 2],
+          [7, 9, 8],
+          [7, 5, 6],
+          [7, 6, 9],
+          [6, 0, 1],
+          [6, 5, 0],
+          [4, 8, 9],
+          [4, 3, 8],
+          [4, 6, 1],
+          [4, 9, 6],
+          [7, 0, 5],
+          [7, 2, 0],
+          [7, 8, 3],
+          [7, 3, 2]
+        ]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "logo",
+        "name": "logoU",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [
+          [-2.934, 2.76],
+          [-2.934, -1.774],
+          [-2.934, -1.774],
+          [-2.921, -1.934],
+          [-2.884, -2.091],
+          [-2.822, -2.24],
+          [-2.738, -2.377],
+          [-2.633, -2.5],
+          [-2.511, -2.604],
+          [-2.374, -2.688],
+          [-2.225, -2.75],
+          [-2.068, -2.788],
+          [-1.908, -2.8],
+          [-0.163, -2.8],
+          [-0.163, -2.184],
+          [-1.908, -2.184],
+          [-1.908, -2.184],
+          [-1.975, -2.179],
+          [-2.04, -2.163],
+          [-2.102, -2.138],
+          [-2.159, -2.103],
+          [-2.21, -2.059],
+          [-2.254, -2.008],
+          [-2.289, -1.951],
+          [-2.314, -1.889],
+          [-2.33, -1.824],
+          [-2.335, -1.757],
+          [-2.335, 1.905]
+        ]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "logo",
+        "name": "logoU",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [
+          [2.934, 2.76],
+          [2.934, -1.774],
+          [2.934, -1.774],
+          [2.921, -1.934],
+          [2.884, -2.091],
+          [2.822, -2.24],
+          [2.738, -2.377],
+          [2.633, -2.5],
+          [2.511, -2.604],
+          [2.374, -2.688],
+          [2.225, -2.75],
+          [2.068, -2.788],
+          [1.908, -2.8],
+          [0.163, -2.8],
+          [0.163, -2.184],
+          [1.908, -2.184],
+          [1.908, -2.184],
+          [1.975, -2.179],
+          [2.04, -2.163],
+          [2.102, -2.138],
+          [2.159, -2.103],
+          [2.21, -2.059],
+          [2.254, -2.008],
+          [2.289, -1.951],
+          [2.314, -1.889],
+          [2.33, -1.824],
+          [2.335, -1.757],
+          [2.335, 1.905]
+        ]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "kanji",
+        "name": "logoKanji",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [[-0.83, 1.768], [-0.505, 1.768], [-0.505, 0.964], [-0.83, 0.964]]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "kanji",
+        "name": "logoKanji",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [[0.522, 1.768], [0.847, 1.768], [0.847, 0.964], [0.522, 0.964]]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "kanji",
+        "name": "logoKanji",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [[-1.822, 1.503], [1.822, 1.503], [1.822, 1.22], [-1.822, 1.22]]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "kanji",
+        "name": "logoKanji",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [[-1.583, 0.878], [1.6, 0.878], [1.6, 0.604], [-1.583, 0.604]]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "kanji",
+        "name": "logoKanji",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [[-1.822, 0.194], [1.822, 0.194], [1.822, -0.08], [-1.822, -0.08]]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "kanji",
+        "name": "logoKanji",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [[-1.583, -0.499], [1.6, -0.499], [1.6, -0.764], [-1.583, -0.764]]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "kanji",
+        "name": "logoKanji",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [[-1.788, -1.089], [1.805, -1.089], [1.805, -1.372], [-1.788, -1.372]]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "kanji",
+        "name": "logoKanji",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [[-0.163, 0.878], [0.163, 0.878], [0.163, -1.868], [-0.163, -1.868]]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "kanji",
+        "name": "logoKanji",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [[-1.172, 0.604], [-0.864, 0.604], [-0.864, -0.499], [-1.172, -0.499]]
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 0.05,
+        "mat": "kanji",
+        "name": "logoKanji",
+        "at": [11.77, 0, -7.55],
+        "rot": [0, 4.013, 0],
+        "outline": [[0.881, 0.604], [1.189, 0.604], [1.189, -0.499], [0.881, -0.499]]
+      },
+      {
+        "type": "text",
+        "text": "hana",
+        "size": [5.95, 3.3],
+        "weight": 400,
+        "at": [-7.1, 7.891, -2.65],
+        "rot": [0, 0, 14.45],
+        "face": "+y",
+        "color": "#e8ecf4"
+      },
+      {
+        "type": "extrude",
+        "plane": "xz",
+        "depth": 8.0,
+        "at": [0, 0, 0],
+        "mat": "bodydeep",
+        "outline": [[-10.6, -0.02], [10.5, -0.02], [10.5, -8.8], [-10.6, -8.8]]
+      },
+      {
+        "type": "cylinder",
+        "r": 1.25,
+        "h": 0.1,
+        "at": [0, 6.35, 0.02],
+        "mat": "dark"
+      },
+      {
+        "type": "cylinder",
+        "r": 1.25,
+        "h": 0.1,
+        "at": [0, -6.35, 0.02],
+        "mat": "dark"
+      },
+      {
+        "type": "box",
+        "size": [1.2, 8.7, 10.6],
+        "at": [-10.75, 0, -7.35],
+        "radius": 0.15,
+        "mat": "black"
+      },
+      {
+        "type": "cylinder",
+        "r": 1.15,
+        "h": 0.2,
+        "axis": "x",
+        "at": [-11.4, 0, -7.3],
+        "mat": "dark"
+      },
+      {
+        "type": "box",
+        "size": [0.12, 1.5, 0.28],
+        "at": [-11.52, 0, -7.3],
+        "mat": "silver"
+      },
+      {
+        "type": "box",
+        "size": [0.12, 0.28, 1.5],
+        "at": [-11.52, 0, -7.3],
+        "mat": "silver"
+      },
+      {
+        "type": "ring",
+        "r1": 0.55,
+        "r2": 1.05,
+        "h": 0.8,
+        "axis": "x",
+        "at": [-11.75, 2.3, -5.0],
+        "mat": "red"
+      },
+      {
+        "type": "cylinder",
+        "r": 0.62,
+        "h": 4.2,
+        "axis": "x",
+        "at": [-13.45, 2.3, -5.0],
+        "mat": "gold"
+      },
+      {
+        "type": "sphere",
+        "r": 0.62,
+        "scale": [0.8, 1, 1],
+        "at": [-15.55, 2.3, -5.0],
+        "mat": "gold"
+      },
+      {
+        "type": "ring",
+        "r1": 0.55,
+        "r2": 1.05,
+        "h": 0.8,
+        "axis": "x",
+        "at": [-11.75, -2.3, -5.0],
+        "mat": "white"
+      },
+      {
+        "type": "cylinder",
+        "r": 0.62,
+        "h": 4.2,
+        "axis": "x",
+        "at": [-13.45, -2.3, -5.0],
+        "mat": "gold"
+      },
+      {
+        "type": "sphere",
+        "r": 0.62,
+        "scale": [0.8, 1, 1],
+        "at": [-15.55, -2.3, -5.0],
+        "mat": "gold"
+      },
+      {
+        "type": "ring",
+        "r1": 0.55,
+        "r2": 1.05,
+        "h": 0.8,
+        "axis": "x",
+        "at": [-11.75, 2.3, -9.6],
+        "mat": "green"
+      },
+      {
+        "type": "cylinder",
+        "r": 0.62,
+        "h": 4.2,
+        "axis": "x",
+        "at": [-13.45, 2.3, -9.6],
+        "mat": "gold"
+      },
+      {
+        "type": "sphere",
+        "r": 0.62,
+        "scale": [0.8, 1, 1],
+        "at": [-15.55, 2.3, -9.6],
+        "mat": "gold"
+      },
+      {
+        "type": "ring",
+        "r1": 0.55,
+        "r2": 1.05,
+        "h": 0.8,
+        "axis": "x",
+        "at": [-11.75, -2.3, -9.6],
+        "mat": "pinblue"
+      },
+      {
+        "type": "cylinder",
+        "r": 0.62,
+        "h": 4.2,
+        "axis": "x",
+        "at": [-13.45, -2.3, -9.6],
+        "mat": "gold"
+      },
+      {
+        "type": "sphere",
+        "r": 0.62,
+        "scale": [0.8, 1, 1],
+        "at": [-15.55, -2.3, -9.6],
+        "mat": "gold"
+      },
+      {
+        "type": "box",
+        "size": [4.8, 5.6, 2.8],
+        "at": [-8.0, 0, -10.2],
+        "radius": 0.3,
+        "mat": "black"
+      },
+      {
+        "type": "cylinder",
+        "r": 1.3,
+        "h": 7.3,
+        "axis": "x",
+        "at": [-1.8, 0, -12.474],
+        "rot": [0, 17.411, 0],
+        "mat": "gold"
+      },
+      {
+        "type": "cylinder",
+        "r": 1.55,
+        "h": 1.1,
+        "axis": "x",
+        "at": [-5.0, 0, -11.471],
+        "rot": [0, 17.411, 0],
+        "mat": "gold"
+      },
+      {
+        "type": "ring",
+        "r1": 1.2,
+        "r2": 1.42,
+        "h": 0.25,
+        "axis": "x",
+        "at": [-3.7, 0, -11.878],
+        "rot": [0, 17.411, 0],
+        "mat": "dark"
+      },
+      {
+        "type": "box",
+        "size": [4.4, 0.9, 1.7],
+        "at": [-1.6, 1.7, -12.537],
+        "rot": [0, 17.411, 0],
+        "radius": 0.25,
+        "mat": "black"
+      },
+      {
+        "type": "box",
+        "size": [4.4, 0.9, 1.7],
+        "at": [-1.6, -1.7, -12.537],
+        "rot": [0, 17.411, 0],
+        "radius": 0.25,
+        "mat": "black"
+      },
+      {
+        "type": "cylinder",
+        "r": 0.45,
+        "h": 0.3,
+        "at": [-2.6, 0, -13.563],
+        "rot": [0, 17.411, 0],
+        "mat": "gold"
+      },
+      {
+        "type": "cylinder",
+        "r": 1.2,
+        "h": 0.6,
+        "axis": "x",
+        "at": [1.95, 0, -13.65],
+        "rot": [0, 17.411, 0],
+        "mat": "black"
+      },
+      {
+        "type": "torus",
+        "R": 0.56,
+        "r": 0.14,
+        "axis": "x",
+        "at": [2.55, 0, -13.838],
+        "rot": [0, 17.411, 0],
+        "mat": "copper"
+      },
+      {
+        "type": "torus",
+        "R": 0.56,
+        "r": 0.14,
+        "axis": "x",
+        "at": [2.8, 0, -13.917],
+        "rot": [0, 17.411, 0],
+        "mat": "copper"
+      },
+      {
+        "type": "torus",
+        "R": 0.56,
+        "r": 0.14,
+        "axis": "x",
+        "at": [3.05, 0, -13.995],
+        "rot": [0, 17.411, 0],
+        "mat": "copper"
+      },
+      {
+        "type": "torus",
+        "R": 0.56,
+        "r": 0.14,
+        "axis": "x",
+        "at": [3.3, 0, -14.074],
+        "rot": [0, 17.411, 0],
+        "mat": "copper"
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 1.0,
+        "at": [4.2, 0, -14.356],
+        "rot": [0, 39, 0],
+        "bevel": 0.16,
+        "mat": "gold",
+        "outline": [[-1.5, 0], [-1.3, -0.45], [-0.75, -0.66], [0.75, -0.66], [1.3, -0.45], [1.5, 0], [1.9, 6.2], [-1.9, 6.2]],
+        "holes": [
+          {
+            "circle": [0, 0, 0.52]
+          }
+        ]
+      }
+    ],
+    "cantilever": [
+      {
+        "type": "tube",
+        "r": 0.14,
+        "mat": "boron",
+        "straight": true,
+        "points": [[0, 0, 0], [5.74, 0, -1.8]]
+      },
+      {
+        "type": "cylinder",
+        "r": 0.27,
+        "h": 0.75,
+        "axis": "x",
+        "at": [2.45, 0, -0.768],
+        "rot": [0, 17.411, 0],
+        "mat": "silver"
+      }
+    ],
+    "stylus": []
+  }
+}

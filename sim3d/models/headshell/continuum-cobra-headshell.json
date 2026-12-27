@@ -1,0 +1,362 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "headshell",
+ "id": "continuum-cobra-headshell",
+ "name": "Continuum Cobra headshell (integrated)",
+ "notes": "The platform for the cartridge is part of the Cobra monocoque arm - it has no separate headshell. The nose of the cobra hood is blunt and wide (≈ 30 mm), above the cartridge it narrows into a thin wedge; the cartridge is screwed from below into two slots in a carbon plate (the spacing 12.7 mm). The dimensions of the nose, the plate (4 g) and the position of the slots the manufacturer does not state - an estimate from photographs; the azimuth and the height are set on the arm.",
+ "sources": [
+  "Stereophile - Caliburn / Cobra",
+  "photographs (Stereophile, Continuum)"
+ ],
+ "specs": {
+  "Type": "an integrated arm platform (carbon)",
+  "Slot spacing": "12,7 mm",
+  "Weight": "≈ 4 g (an estimate)"
+ },
+ "physics": {
+  "mountingFaceZ": -6.0,
+  "holeX": 16.0,
+  "holeSpacing": 12.7,
+  "slotTravel_mm": 4.5,
+  "mass_g": 4.0,
+  "integrated": true,
+  "wiresFollowPins": true,
+  "wireClipOverlap": -0.4
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "rubber": {
+   "color": "#101012",
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "felt": {
+   "color": "#2b2b2e",
+   "metalness": 0.0,
+   "roughness": 1.0
+  },
+  "beltblack": {
+   "color": "#0c0c0d",
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "carbon": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#15161a",
+   "hi": "#5d616b",
+   "tile": 4.6,
+   "bump": 0.9,
+   "metalness": 0.25,
+   "roughness": 0.32,
+   "clearcoat": 1.0
+  },
+  "cwblack": {
+   "color": "#17171a",
+   "metalness": 0.55,
+   "roughness": 0.45
+  },
+  "thread": {
+   "color": "#e8e4d8",
+   "metalness": 0.0,
+   "roughness": 0.9
+  },
+  "white": {
+   "color": "#f2f2f2",
+   "roughness": 0.5
+  },
+  "blue": {
+   "color": "#1f4fd0",
+   "roughness": 0.5
+  },
+  "red": {
+   "color": "#c8231e",
+   "roughness": 0.5
+  },
+  "green": {
+   "color": "#1c8a3a",
+   "roughness": 0.5
+  },
+  "gold": {
+   "color": "#e0b24a",
+   "metalness": 1.0,
+   "roughness": 0.22
+  },
+  "macassar": {
+   "color": "#ffffff",
+   "texture": "wood",
+   "base": "#5a2a14",
+   "grain": "#150804",
+   "roughness": 0.16,
+   "clearcoat": 0.9,
+   "specular": 0.5
+  },
+  "blackgloss": {
+   "color": "#0c0c0e",
+   "metalness": 0.25,
+   "roughness": 0.1,
+   "clearcoat": 1.0
+  },
+  "dinerchrome": {
+   "color": "#e6e9ee",
+   "metalness": 1.0,
+   "roughness": 0.06
+  },
+  "mg": {
+   "color": "#b9bcc0",
+   "metalness": 0.9,
+   "roughness": 0.4
+  },
+  "platterchrome": {
+   "color": "#d8dbe0",
+   "metalness": 1.0,
+   "roughness": 0.14
+  },
+  "cobrablack": {
+   "color": "#08080a",
+   "metalness": 0.0,
+   "roughness": 0.28,
+   "clearcoat": 0.4,
+   "specular": 0.4
+  },
+  "mdf": {
+   "color": "#15151a",
+   "metalness": 0.1,
+   "roughness": 0.35,
+   "clearcoat": 0.6
+  },
+  "mk": {
+   "color": "#2a2c31",
+   "metalness": 0.6,
+   "roughness": 0.5
+  },
+  "mktop": {
+   "color": "#b9bdc4",
+   "metalness": 1.0,
+   "roughness": 0.38
+  },
+  "sapphire": {
+   "color": "#a4cdf0",
+   "metalness": 0.0,
+   "roughness": 0.05,
+   "clearcoat": 1.0,
+   "opacity": 0.6
+  },
+  "suction": {
+   "color": "#121214",
+   "metalness": 0.0,
+   "roughness": 0.7
+  },
+  "vinylmat": {
+   "color": "#1a1a1d",
+   "metalness": 0.0,
+   "roughness": 0.8
+  }
+ },
+ "groups": {
+  "shell": [
+   {
+    "type": "extrude",
+    "plane": "xy",
+    "depth": 2.8,
+    "outline": [
+     [-1.0, -8.6],
+     [-1.0, 8.6],
+     [3.845, 9.757],
+     [4.925, 9.951],
+     [6.011, 10.089],
+     [7.103, 10.172],
+     [8.2, 10.2],
+     [23.5, 10.2],
+     [24.594, 10.044],
+     [25.375, 9.575],
+     [25.844, 8.794],
+     [26.0, 7.7],
+     [26.0, -7.7],
+     [25.844, -8.794],
+     [25.375, -9.575],
+     [24.594, -10.044],
+     [23.5, -10.2],
+     [8.2, -10.2],
+     [7.103, -10.172],
+     [6.011, -10.089],
+     [4.925, -9.951],
+     [3.845, -9.757]
+    ],
+    "bevel": 0.5,
+    "holes": [
+     {
+      "slot": [16.0, 6.35, 7.7, 3.2, 0]
+     },
+     {
+      "slot": [16.0, -6.35, 7.7, 3.2, 0]
+     }
+    ],
+    "mat": "carbon",
+    "at": [0.0, 0.0, -4.6]
+   },
+   {
+    "type": "sweep",
+    "path": [
+     [-19.811, -9.566, 0.0],
+     [-18.73, -9.005, 0.004],
+     [-17.626, -8.365, 0.014],
+     [-16.501, -7.661, 0.029],
+     [-15.357, -6.91, 0.049],
+     [-14.197, -6.128, 0.071],
+     [-13.023, -5.33, 0.095],
+     [-11.837, -4.532, 0.117],
+     [-10.642, -3.751, 0.138],
+     [-9.439, -3.002, 0.154],
+     [-8.231, -2.301, 0.163],
+     [-7.02, -1.664, 0.165],
+     [-5.808, -1.108, 0.156],
+     [-4.598, -0.647, 0.135],
+     [-3.392, -0.298, 0.101],
+     [-2.192, -0.077, 0.051],
+     [-1.0, 0.0, -0.016],
+     [4.0, 0.0, -0.43],
+     [9.0, 0.0, -0.954],
+     [14.0, 0.0, -1.589],
+     [19.0, 0.0, -2.346],
+     [23.0, 0.0, -3.052],
+     [26.0, 0.0, -3.678],
+     [28.0, 0.0, -4.164],
+     [29.5, 0.0, -4.6]
+    ],
+    "secs": [
+     [24.0, 7.2, 3.0],
+     [24.0, 7.192, 3.018],
+     [24.0, 7.168, 3.035],
+     [23.998, 7.129, 3.054],
+     [23.995, 7.075, 3.072],
+     [23.99, 7.007, 3.091],
+     [23.982, 6.928, 3.11],
+     [23.97, 6.837, 3.129],
+     [23.954, 6.738, 3.149],
+     [23.931, 6.631, 3.168],
+     [23.902, 6.519, 3.188],
+     [23.865, 6.403, 3.208],
+     [23.82, 6.286, 3.227],
+     [23.764, 6.17, 3.247],
+     [23.699, 6.056, 3.266],
+     [23.622, 5.946, 3.286],
+     [23.532, 5.844, 3.305],
+     [22.99, 5.42, 3.386],
+     [22.091, 4.896, 3.467],
+     [20.674, 4.261, 3.549],
+     [18.459, 3.504, 3.63],
+     [15.696, 2.798, 3.695],
+     [12.458, 2.215, 3.743],
+     [8.895, 1.79, 3.776],
+     [7.5, 1.4, 3.8]
+    ],
+    "mat": "cobrablack",
+    "steps": 140,
+    "radial": 40
+   },
+   {
+    "type": "extrude",
+    "plane": "xz",
+    "depth": 0.8,
+    "outline": [
+     [-3.0, 0.0],
+     [3.0, 0.0],
+     [3.0, -3.2],
+     [2.2, -6.4],
+     [0.8, -8.4],
+     [-0.6, -7.0],
+     [0.2, -4.4],
+     [-3.0, -3.2]
+    ],
+    "bevel": 0.2,
+    "mat": "chrome",
+    "at": [23.0, 11.6, -5.8]
+   }
+  ],
+  "screws": [
+   {
+    "type": "screw",
+    "r": 2.1,
+    "mat": "chrome",
+    "at": [16.0, 6.35, -3.0]
+   },
+   {
+    "type": "screw",
+    "r": 2.1,
+    "mat": "chrome",
+    "at": [16.0, -6.35, -3.0]
+   }
+  ],
+  "wires": [
+   {
+    "type": "tube",
+    "points": [
+     [-4.0, 2.54, -9.4],
+     [-7.5, 2.032, -7.8],
+     [-6.231, -1.701, -6.345],
+     [-8.231, -1.701, -3.145]
+    ],
+    "r": 0.42,
+    "mat": "blue"
+   },
+   {
+    "type": "tube",
+    "points": [
+     [-4.0, -2.54, -9.4],
+     [-7.5, -2.032, -7.8],
+     [-6.231, -2.901, -6.345],
+     [-8.231, -2.901, -3.145]
+    ],
+    "r": 0.42,
+    "mat": "green"
+   },
+   {
+    "type": "tube",
+    "points": [
+     [-4.0, 2.54, -13.9],
+     [-7.5, 2.032, -12.3],
+     [-6.231, -1.701, -6.345],
+     [-8.231, -1.701, -3.145]
+    ],
+    "r": 0.42,
+    "mat": "white"
+   },
+   {
+    "type": "tube",
+    "points": [
+     [-4.0, -2.54, -13.9],
+     [-7.5, -2.032, -12.3],
+     [-6.231, -2.901, -6.345],
+     [-8.231, -2.901, -3.145]
+    ],
+    "r": 0.42,
+    "mat": "red"
+   }
+  ]
+ }
+}

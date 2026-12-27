@@ -1,0 +1,181 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "accessory",
+ "role": "platform",
+ "id": "hrs-r3x-1921",
+ "name": "HRS R3X-1921 (533 × 483 mm)",
+ "notes": "Reference Series stand: five materials, a CNC core, the top and bottom plates of HRS composite, an aluminum frame, adjustable feet. Dimensions and weight: as specified by the user (manufacturer data). The shape is a simplified model; vibration damping is not computed in the simulation yet (only the height and the look). The manufacturer does not state a universal damping in dB (it depends on the chosen feet and the load).",
+ "sources": [
+  "HRS (Harmonic Resolution Systems) - R3X (as specified)"
+ ],
+ "specs": {
+  "Dimensions (W × D × H)": "533 × 483 × 76 mm",
+  "Weight": "14,1 kg",
+  "Materials": "5 (CNC core, HRS composite, aluminum)",
+  "Foot variants": "SF (< 20 Hz - 40 kHz), LF (< 10 Hz - 40 kHz; recommended for turntables), G7",
+  "Damping": "no universal dB value is stated"
+ },
+ "physics": {
+  "height": 76,
+  "footprint": [
+   533,
+   483
+  ],
+  "mass_kg": 14.1,
+  "isolation": {
+   "points": [],
+   "source": "not stated by the manufacturer"
+  }
+ },
+ "materials": {
+  "top": {
+   "color": "#101012",
+   "roughness": 0.35,
+   "clearcoat": 0.5
+  },
+  "alu": {
+   "color": "#aeb3bb",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "core": {
+   "color": "#2a2c30",
+   "roughness": 0.6
+  },
+  "foot": {
+   "color": "#1a1a1d",
+   "metalness": 0.8,
+   "roughness": 0.4
+  }
+ },
+ "groups": {
+  "feet": [
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 18,
+    "at": [
+     -221.5,
+     -201.5,
+     9.0
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 20
+   },
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 18,
+    "at": [
+     -221.5,
+     201.5,
+     9.0
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 20
+   },
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 18,
+    "at": [
+     221.5,
+     -201.5,
+     9.0
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 20
+   },
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 18,
+    "at": [
+     221.5,
+     201.5,
+     9.0
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 20
+   }
+  ],
+  "frame": [
+   {
+    "type": "box",
+    "size": [
+     533,
+     483,
+     6
+    ],
+    "at": [
+     0,
+     0,
+     21.0
+    ],
+    "mat": "top"
+   },
+   {
+    "type": "box",
+    "size": [
+     529,
+     479,
+     10
+    ],
+    "at": [
+     0,
+     0,
+     29.0
+    ],
+    "mat": "alu",
+    "radius": 1
+   },
+   {
+    "type": "box",
+    "size": [
+     521,
+     471,
+     26
+    ],
+    "at": [
+     0,
+     0,
+     47.0
+    ],
+    "mat": "core"
+   },
+   {
+    "type": "box",
+    "size": [
+     529,
+     479,
+     10
+    ],
+    "at": [
+     0,
+     0,
+     65.0
+    ],
+    "mat": "alu",
+    "radius": 1
+   },
+   {
+    "type": "box",
+    "size": [
+     533,
+     483,
+     6
+    ],
+    "at": [
+     0,
+     0,
+     73.0
+    ],
+    "mat": "top"
+   }
+  ]
+ }
+}

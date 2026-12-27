@@ -1,0 +1,608 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "cartridge",
+ "id": "denon-dl-110",
+ "name": "Denon DL-110 (MC, high output)",
+ "notes": "The weight 4.8 g, the tracking force 1.8 g (1.5 - 2.1 g), the compliance 8 µm/mN (100 Hz), the separation 25 dB and the output 1.6 mV are from the specification. The stylus is a nude special elliptical (a whole diamond, a lower stylus mass) with a rectangular shank 0.1 × 0.2 mm according to the manual - in 3D the shank is visible under the end of the cantilever (the wider side is perpendicular to the groove). Denon does not state the stylus radii; forums give ≈ 0.2 × 0.7 or 0.3 × 0.7 mil (≈ 5/18 or 8/18 µm) - I used 8/18 µm. The tracking ability (60 µm), the cantilever length, the SRA and the stylus height (17.5 mm) I estimated; the body shape follows detailed photographs (the dimensions are an estimate). They can be changed in the controls.",
+ "sources": [
+  "Denon DL-110 - manual and specification",
+  "retailers (musicdirect.com, turntablelab.com)"
+ ],
+ "specs": {
+  "Type": "a high-output MC 1.6 mV, a nude special elliptical stylus",
+  "Stylus": "nude (a whole diamond), special elliptical; shank 0.1 × 0.2 mm; ≈ 8/18 µm (0.3 × 0.7 mil, an estimate)",
+  "Weight": "4,8 g",
+  "Tracking force": "1,8 g (1,5 - 2,1 g)",
+  "Compliance": "8 µm/mN (100 Hz)",
+  "Channel separation": "25 dB",
+  "Load@@load": "47 kΩ",
+  "Cantilever": "aluminum"
+ },
+ "physics": {
+  "mass_g": 4.8,
+  "compliance": 8,
+  "vtfRec_g": 1.8,
+  "trackability_um": 60,
+  "separation_db": 25,
+  "vtaDeg": 20,
+  "sraDeg": 92,
+  "cantileverLen": 5.0,
+  "stylus": {
+   "type": "elliptical",
+   "form": "special-elliptical",
+   "mounting": "nude",
+   "r_scan_um": 8.0,
+   "r_side_um": 18.0,
+   "published": false,
+   "shank_w_um": 200,
+   "shank_d_um": 100,
+   "shank_len_um": 520,
+   "shank_published": true
+  },
+  "mount": {
+   "tip": [
+    9.5,
+    0.0,
+    -17.5
+   ],
+   "holeSpacing": 12.7,
+   "width": 17.4,
+   "length": 24.0
+  },
+  "suspension": [
+   4.802,
+   0.0,
+   -15.79
+  ]
+ },
+ "materials": {
+  "body": {
+   "color": "#101012",
+   "metalness": 0.2,
+   "roughness": 0.22,
+   "clearcoat": 0.9
+  },
+  "holder": {
+   "color": "#2a2b30",
+   "metalness": 0.25,
+   "roughness": 0.4
+  },
+  "silver": {
+   "color": "#c9ccd1",
+   "metalness": 1.0,
+   "roughness": 0.28
+  },
+  "alu": {
+   "color": "#bfc3c8",
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "gold": {
+   "color": "#e3b44c",
+   "metalness": 1.0,
+   "roughness": 0.18
+  },
+  "diamond": {
+   "color": "#bfe4ff",
+   "metalness": 0.0,
+   "roughness": 0.02,
+   "clearcoat": 1.0,
+   "opacity": 0.93
+  },
+  "clear": {
+   "color": "#e2ecf2",
+   "metalness": 0.0,
+   "roughness": 0.1,
+   "clearcoat": 1.0,
+   "opacity": 0.24
+  },
+  "topblock": {
+   "color": "#2b2c30",
+   "metalness": 0.15,
+   "roughness": 0.6
+  },
+  "core": {
+   "color": "#1f2024",
+   "metalness": 0.2,
+   "roughness": 0.62
+  },
+  "plate": {
+   "color": "#0a0a0c",
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "resin": {
+   "color": "#ffffff",
+   "texture": "marble",
+   "base": "#6d0d19",
+   "light": "#c4213a",
+   "dark": "#32050b",
+   "tile": 22.0,
+   "metalness": 0.0,
+   "roughness": 0.2,
+   "clearcoat": 1.0
+  },
+  "label": {
+   "color": "#e6d6a4",
+   "metalness": 0.0,
+   "roughness": 0.55
+  },
+  "sq_blue": {
+   "color": "#1c6fcf",
+   "roughness": 0.5
+  },
+  "sq_green": {
+   "color": "#1fa043",
+   "roughness": 0.5
+  },
+  "sq_white": {
+   "color": "#e8e8ea",
+   "roughness": 0.5
+  },
+  "sq_red": {
+   "color": "#d02a24",
+   "roughness": 0.5
+  },
+  "satin": {
+   "color": "#17171a",
+   "metalness": 0.35,
+   "roughness": 0.38,
+   "clearcoat": 0.5
+  }
+ },
+ "groups": {
+  "body": [
+   {
+    "type": "box",
+    "size": [
+     13.3,
+     17.4,
+     13.0
+    ],
+    "radius": 0.5,
+    "mat": "resin",
+    "at": [
+     -9.85,
+     0.0,
+     -6.5
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     5.3,
+     11.4,
+     12.0
+    ],
+    "radius": 0.4,
+    "mat": "resin",
+    "at": [
+     -1.55,
+     0.0,
+     -6.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     5.0,
+     3.6,
+     11.5
+    ],
+    "radius": 0.4,
+    "mat": "resin",
+    "at": [
+     0.7,
+     7.0,
+     -5.75
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     5.0,
+     3.6,
+     11.5
+    ],
+    "radius": 0.4,
+    "mat": "resin",
+    "at": [
+     0.7,
+     -7.0,
+     -5.75
+    ]
+   },
+   {
+    "type": "mesh",
+    "v": [
+     [
+      -1.8,
+      3.7,
+      0.0
+     ],
+     [
+      -1.8,
+      -3.7,
+      0.0
+     ],
+     [
+      7.4,
+      2.9,
+      -2.2
+     ],
+     [
+      7.4,
+      -2.9,
+      -2.2
+     ],
+     [
+      -1.8,
+      3.7,
+      -13.0
+     ],
+     [
+      -1.8,
+      -3.7,
+      -13.0
+     ],
+     [
+      3.5,
+      3.4,
+      -16.3
+     ],
+     [
+      3.5,
+      -3.4,
+      -16.3
+     ],
+     [
+      7.4,
+      2.8,
+      -16.0
+     ],
+     [
+      7.4,
+      -2.8,
+      -16.0
+     ],
+     [
+      7.4,
+      2.9,
+      -13.0
+     ],
+     [
+      7.4,
+      -2.9,
+      -13.0
+     ]
+    ],
+    "f": [
+     [
+      6,
+      0,
+      2
+     ],
+     [
+      4,
+      0,
+      6
+     ],
+     [
+      10,
+      6,
+      2
+     ],
+     [
+      10,
+      8,
+      6
+     ],
+     [
+      7,
+      3,
+      1
+     ],
+     [
+      7,
+      1,
+      5
+     ],
+     [
+      11,
+      7,
+      9
+     ],
+     [
+      11,
+      3,
+      7
+     ],
+     [
+      3,
+      0,
+      1
+     ],
+     [
+      3,
+      2,
+      0
+     ],
+     [
+      5,
+      1,
+      0
+     ],
+     [
+      5,
+      0,
+      4
+     ],
+     [
+      7,
+      8,
+      9
+     ],
+     [
+      7,
+      6,
+      8
+     ],
+     [
+      7,
+      5,
+      4
+     ],
+     [
+      7,
+      4,
+      6
+     ],
+     [
+      11,
+      2,
+      3
+     ],
+     [
+      11,
+      10,
+      2
+     ],
+     [
+      11,
+      9,
+      8
+     ],
+     [
+      11,
+      8,
+      10
+     ]
+    ],
+    "mat": "resin",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.2,
+     4.7,
+     0.35
+    ],
+    "mat": "label",
+    "at": [
+     3.4,
+     0.0,
+     -1.6
+    ],
+    "rot": [
+     0.0,
+     13.449,
+     0.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "DL-110",
+    "size": [
+     5.4,
+     3.2
+    ],
+    "color": "#8a4a14",
+    "bg": "#e6d6a4",
+    "weight": 700,
+    "at": [
+     3.4,
+     0.0,
+     -1.39
+    ],
+    "rot": [
+     0.0,
+     13.449,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.5,
+     13.8,
+     10.6
+    ],
+    "mat": "plate",
+    "at": [
+     -16.7,
+     0.0,
+     -6.4
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     5.2,
+     4.0
+    ],
+    "mat": "sq_blue",
+    "at": [
+     -17.02,
+     2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     5.2,
+     4.0
+    ],
+    "mat": "sq_green",
+    "at": [
+     -17.02,
+     -2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     5.2,
+     4.0
+    ],
+    "mat": "sq_white",
+    "at": [
+     -17.02,
+     2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     5.2,
+     4.0
+    ],
+    "mat": "sq_red",
+    "at": [
+     -17.02,
+     -2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "text",
+    "text": "DENON",
+    "size": [
+     8.4,
+     1.8
+    ],
+    "color": "#f2f2f2",
+    "face": "+x",
+    "weight": 700,
+    "at": [
+     -17.2,
+     0.0,
+     -1.9
+    ],
+    "rot": [
+     180.0,
+     0.0,
+     180.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.45,
+    "h": 3.4,
+    "axis": "x",
+    "mat": "gold",
+    "at": [
+     -17.7,
+     2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.45,
+    "h": 3.4,
+    "axis": "x",
+    "mat": "gold",
+    "at": [
+     -17.7,
+     2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.45,
+    "h": 3.4,
+    "axis": "x",
+    "mat": "gold",
+    "at": [
+     -17.7,
+     -2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.45,
+    "h": 3.4,
+    "axis": "x",
+    "mat": "gold",
+    "at": [
+     -17.7,
+     -2.54,
+     -7.9
+    ]
+   }
+  ],
+  "cantilever": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      4.798,
+      0.0,
+      -1.25
+     ]
+    ],
+    "r": 0.14,
+    "straight": true,
+    "caps": true,
+    "mat": "alu"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.27,
+    "h": 0.75,
+    "axis": "x",
+    "mat": "silver",
+    "at": [
+     2.063,
+     0.0,
+     -0.538
+    ],
+    "rot": [
+     0.0,
+     14.602,
+     0.0
+    ]
+   }
+  ],
+  "stylus": []
+ }
+}

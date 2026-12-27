@@ -1,0 +1,2291 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "turntable",
+ "id": "technics-sl-1200g",
+ "name": "Technics SL-1200G (chassis and drive)",
+ "notes": "The dimensions (453 × 372 mm, 18 kg), the platter Ø 332 mm (3.6 kg, brass + aluminum, with rubber), a direct drive, W&F 0.025 % WRMS and the signal-to-noise ratio 78 dB are from the Technics specification. The shape follows the product photographs: the platter protrudes above the top plate only ≈ 10 mm, a strobe ring with dots of different sizes, a gold ring, a ribbed mat, silver controls, a black body with large feet and a rear recess. The exact heights and distances are an estimate from photographs; the color is the silver version of the SL-1200G. The strobe ring has 4 rows of dots with different sizes (from the top +6 %, +3.3 %, 0 %, −3.3 %) and under a flickering red light it shows the speed deviation like a real turntable.",
+ "sources": [
+  "Technics SL-1200G - Specifications (technics.com)",
+  "Panasonic/Technics SL-1200G Catalog (US, 2017)",
+  "Technics SL-1200G Owner's Manual TQBM0005 (Panasonic)",
+  "photographs of the product from the user (2026-12-06)"
+ ],
+ "specs": {
+  "Chassis (W × H × D)": "453 × 173 × 372 mm, 18 kg (a four-layer cabinet)",
+  "Drive": "direct (a coreless motor), 33⅓ / 45 / 78, pitch ±8 / ±16 %",
+  "Platter": "Ø 332 mm, brass + aluminum, 3.6 kg with rubber",
+  "Start-up time": "0.7 s to 33⅓, 1.0 s to 45 (the manufacturer's value; in the simulation a linear spin-up, an electronic brake ≈ 2 s - an estimate)",
+  "Wow & flutter": "0,025 % WRMS",
+  "Signal-to-noise ratio": "78 dB (IEC 98A)",
+  "Power supply": "mains 230 V, a built-in power supply (14 W)"
+ },
+ "physics": {
+  "platterDiameter": 332,
+  "platterRadius": 166,
+  "platterMass_kg": 3.6,
+  "wf_pct": 0.025,
+  "speedTol_pct": 0.02,
+  "snr_db": 78,
+  "floorZ": -117.0,
+  "deckZ": -15.0,
+  "matThickness": 3.0,
+  "recordThickness": 2.0,
+  "tiltCenter": [
+   42.5,
+   0.0
+  ],
+  "drive": "direct",
+  "pivotAzimuthDeg": 25.0,
+  "platterHeight": 33.0,
+  "platterBaseHeight": 23.0,
+  "anchors": {
+   "acIn": [
+    24.0,
+    160.5,
+    -74.0
+   ]
+  },
+  "room": {
+   "socketX": 330
+  },
+  "view": {
+   "overview": {
+    "eye": [
+     -470.0,
+     -930.0,
+     540.0
+    ],
+    "target": [
+     50.0,
+     10.0,
+     -60.0
+    ]
+   },
+   "top": {
+    "target": [
+     50.0,
+     0.0,
+     -35.0
+    ],
+    "height": 1030
+   }
+  },
+  "spin": {
+   "up33": 0.7,
+   "up45": 1.0,
+   "curve": "linear",
+   "stop": 2.0
+  },
+  "controls": {
+   "buttons": [
+    {
+     "names": [
+      "btnStart",
+      "txtStart"
+     ],
+     "press": 2.0,
+     "when": "running"
+    },
+    {
+     "names": [
+      "btn33",
+      "txt33"
+     ],
+     "press": 1.7,
+     "when": "rpm33"
+    },
+    {
+     "names": [
+      "btn45",
+      "txt45"
+     ],
+     "press": 1.7,
+     "when": "rpm45"
+    }
+   ],
+   "leds": [
+    {
+     "name": "led33",
+     "on": "ledblue",
+     "off": "matblack",
+     "when": "rpm33"
+    },
+    {
+     "name": "led45",
+     "on": "ledblue",
+     "off": "matblack",
+     "when": "rpm45"
+    }
+   ]
+  }
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "rubber": {
+   "color": "#101012",
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "felt": {
+   "color": "#2b2b2e",
+   "metalness": 0.0,
+   "roughness": 1.0
+  },
+  "beltblack": {
+   "color": "#0c0c0d",
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "carbon": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#15161a",
+   "hi": "#5d616b",
+   "tile": 4.6,
+   "bump": 0.9,
+   "metalness": 0.25,
+   "roughness": 0.32,
+   "clearcoat": 1.0
+  },
+  "cwblack": {
+   "color": "#17171a",
+   "metalness": 0.55,
+   "roughness": 0.45
+  },
+  "thread": {
+   "color": "#e8e4d8",
+   "metalness": 0.0,
+   "roughness": 0.9
+  },
+  "white": {
+   "color": "#f2f2f2",
+   "roughness": 0.5
+  },
+  "blue": {
+   "color": "#1f4fd0",
+   "roughness": 0.5
+  },
+  "red": {
+   "color": "#c8231e",
+   "roughness": 0.5
+  },
+  "green": {
+   "color": "#1c8a3a",
+   "roughness": 0.5
+  },
+  "gold": {
+   "color": "#e0b24a",
+   "metalness": 1.0,
+   "roughness": 0.22
+  },
+  "silver": {
+   "color": "#c3c7cd",
+   "metalness": 0.85,
+   "roughness": 0.34
+  },
+  "silverdark": {
+   "color": "#8e939b",
+   "metalness": 0.9,
+   "roughness": 0.4
+  },
+  "satin": {
+   "color": "#d0d3d8",
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "platter": {
+   "color": "#c4c8ce",
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "body": {
+   "color": "#1c1d20",
+   "metalness": 0.35,
+   "roughness": 0.55
+  },
+  "footrubber": {
+   "color": "#141416",
+   "metalness": 0.0,
+   "roughness": 0.8
+  },
+  "strobeblack": {
+   "color": "#17181b",
+   "metalness": 0.6,
+   "roughness": 0.5
+  },
+  "dot": {
+   "color": "#d7dde8",
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "goldring": {
+   "color": "#c9a24f",
+   "metalness": 1.0,
+   "roughness": 0.28
+  },
+  "matrubber": {
+   "color": "#1a1a1d",
+   "metalness": 0.0,
+   "roughness": 0.92
+  },
+  "ledblue": {
+   "color": "#78b8ff",
+   "emissive": "#3a8cff",
+   "roughness": 0.4
+  },
+  "tubegrey": {
+   "color": "#a3a7ad",
+   "metalness": 0.85,
+   "roughness": 0.5
+  },
+  "shellblack": {
+   "color": "#17171a",
+   "metalness": 0.55,
+   "roughness": 0.42
+  }
+ },
+ "groups": {
+  "plinth": [
+   {
+    "type": "extrude",
+    "plane": "xy",
+    "depth": 10.0,
+    "outline": [
+     [
+      269.0,
+      182.5
+     ],
+     [
+      268.912,
+      183.279
+     ],
+     [
+      268.653,
+      184.019
+     ],
+     [
+      268.236,
+      184.682
+     ],
+     [
+      267.682,
+      185.236
+     ],
+     [
+      267.019,
+      185.653
+     ],
+     [
+      266.279,
+      185.912
+     ],
+     [
+      265.5,
+      186.0
+     ],
+     [
+      -180.5,
+      186.0
+     ],
+     [
+      -181.279,
+      185.912
+     ],
+     [
+      -182.019,
+      185.653
+     ],
+     [
+      -182.682,
+      185.236
+     ],
+     [
+      -183.236,
+      184.682
+     ],
+     [
+      -183.653,
+      184.019
+     ],
+     [
+      -183.912,
+      183.279
+     ],
+     [
+      -184.0,
+      182.5
+     ],
+     [
+      -184.0,
+      -182.5
+     ],
+     [
+      -183.912,
+      -183.279
+     ],
+     [
+      -183.653,
+      -184.019
+     ],
+     [
+      -183.236,
+      -184.682
+     ],
+     [
+      -182.682,
+      -185.236
+     ],
+     [
+      -182.019,
+      -185.653
+     ],
+     [
+      -181.279,
+      -185.912
+     ],
+     [
+      -180.5,
+      -186.0
+     ],
+     [
+      265.5,
+      -186.0
+     ],
+     [
+      266.279,
+      -185.912
+     ],
+     [
+      267.019,
+      -185.653
+     ],
+     [
+      267.682,
+      -185.236
+     ],
+     [
+      268.236,
+      -184.682
+     ],
+     [
+      268.653,
+      -184.019
+     ],
+     [
+      268.912,
+      -183.279
+     ],
+     [
+      269.0,
+      -182.5
+     ]
+    ],
+    "bevel": 0.9,
+    "holes": [
+     {
+      "circle": [
+       194.856,
+       90.863,
+       58.5
+      ]
+     }
+    ],
+    "mat": "silver",
+    "at": [
+     0.0,
+     0.0,
+     -20.0
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -20.6
+     ],
+     [
+      59.1,
+      -20.6
+     ],
+     [
+      59.1,
+      -15.05
+     ],
+     [
+      58.4,
+      -15.05
+     ],
+     [
+      56.3,
+      -19.2
+     ],
+     [
+      0.0,
+      -19.2
+     ]
+    ],
+    "segments": 128,
+    "mat": "silver",
+    "at": [
+     194.856,
+     90.863,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     448.0,
+     337.0,
+     68.5
+    ],
+    "radius": 2.0,
+    "mat": "body",
+    "at": [
+     42.5,
+     -15.0,
+     -58.75
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     448.0,
+     30.0,
+     30.5
+    ],
+    "mat": "body",
+    "at": [
+     42.5,
+     168.3,
+     -39.75
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     116.5,
+     30.0,
+     38.4
+    ],
+    "mat": "body",
+    "at": [
+     -123.25,
+     168.3,
+     -73.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     136.5,
+     30.0,
+     38.4
+    ],
+    "mat": "body",
+    "at": [
+     198.25,
+     168.3,
+     -73.8
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 166.0,
+    "r2": 171.5,
+    "h": 0.5,
+    "segments": 160,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     -14.75
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     48.0,
+     36.0,
+     1.0
+    ],
+    "radius": 2.0,
+    "mat": "matblack",
+    "at": [
+     -142.0,
+     -155.0,
+     -14.6
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     44.0,
+     32.0,
+     4.0
+    ],
+    "radius": 1.2,
+    "mat": "satin",
+    "at": [
+     -142.0,
+     -155.0,
+     -13.0
+    ],
+    "name": "btnStart"
+   },
+   {
+    "type": "text",
+    "text": "START · STOP",
+    "size": [
+     28.0,
+     4.5
+    ],
+    "color": "#2c2c30",
+    "weight": 600,
+    "at": [
+     -142.0,
+     -155.0,
+     -10.94
+    ],
+    "name": "txtStart"
+   },
+   {
+    "type": "box",
+    "size": [
+     60.0,
+     17.0,
+     1.0
+    ],
+    "radius": 2.0,
+    "mat": "matblack",
+    "at": [
+     -88.5,
+     -165.0,
+     -14.6
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     24.0,
+     13.0,
+     3.4
+    ],
+    "radius": 1.1,
+    "mat": "satin",
+    "at": [
+     -101.0,
+     -165.0,
+     -13.3
+    ],
+    "name": "btn33"
+   },
+   {
+    "type": "text",
+    "text": "33",
+    "size": [
+     6.0,
+     4.5
+    ],
+    "color": "#2c2c30",
+    "weight": 600,
+    "at": [
+     -106.5,
+     -165.0,
+     -11.54
+    ],
+    "name": "txt33"
+   },
+   {
+    "type": "box",
+    "size": [
+     7.0,
+     2.4,
+     0.5
+    ],
+    "mat": "ledblue",
+    "at": [
+     -95.0,
+     -165.0,
+     -11.4
+    ],
+    "name": "led33"
+   },
+   {
+    "type": "box",
+    "size": [
+     24.0,
+     13.0,
+     3.4
+    ],
+    "radius": 1.1,
+    "mat": "satin",
+    "at": [
+     -76.0,
+     -165.0,
+     -13.3
+    ],
+    "name": "btn45"
+   },
+   {
+    "type": "text",
+    "text": "45",
+    "size": [
+     6.0,
+     4.5
+    ],
+    "color": "#2c2c30",
+    "weight": 600,
+    "at": [
+     -81.5,
+     -165.0,
+     -11.54
+    ],
+    "name": "txt45"
+   },
+   {
+    "type": "box",
+    "size": [
+     7.0,
+     2.4,
+     0.5
+    ],
+    "mat": "matblack",
+    "at": [
+     -70.0,
+     -165.0,
+     -11.4
+    ],
+    "name": "led45"
+   },
+   {
+    "type": "cylinder",
+    "r": 13.0,
+    "h": 12.5,
+    "segments": 64,
+    "mat": "satin",
+    "at": [
+     -148.0,
+     -122.0,
+     -8.75
+    ]
+   },
+   {
+    "type": "knurl",
+    "r": 13.4,
+    "h": 3.0,
+    "n": 64,
+    "depth": 0.7,
+    "mat": "satin",
+    "at": [
+     -148.0,
+     -122.0,
+     -4.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 11.0,
+    "h": 0.6,
+    "segments": 64,
+    "mat": "polished",
+    "at": [
+     -148.0,
+     -122.0,
+     -2.3
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 4.0,
+    "r2": 4.6,
+    "h": 0.3,
+    "segments": 40,
+    "mat": "brushed",
+    "at": [
+     -148.0,
+     -122.0,
+     -1.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.4,
+    "h": 0.8,
+    "mat": "ledblue",
+    "at": [
+     -131.0,
+     -111.0,
+     -14.6
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     26.0,
+     104.0,
+     0.8
+    ],
+    "radius": 2.0,
+    "mat": "silverdark",
+    "at": [
+     210.0,
+     -120.0,
+     -14.6
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     88.0,
+     1.2
+    ],
+    "radius": 2.0,
+    "mat": "matblack",
+    "at": [
+     210.0,
+     -120.0,
+     -14.5
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     21.0,
+     12.0,
+     7.0
+    ],
+    "radius": 1.6,
+    "mat": "satin",
+    "at": [
+     210.0,
+     -104.0,
+     -11.4
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     13.0,
+     1.0,
+     0.4
+    ],
+    "mat": "matblack",
+    "at": [
+     210.0,
+     -104.0,
+     -7.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.5,
+    "h": 5.0,
+    "segments": 48,
+    "mat": "satin",
+    "at": [
+     186.0,
+     -142.0,
+     -12.5
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 6.2,
+    "h": 0.6,
+    "segments": 48,
+    "mat": "polished",
+    "at": [
+     186.0,
+     -142.0,
+     -9.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     26.0,
+     11.0,
+     0.8
+    ],
+    "radius": 1.8,
+    "mat": "matblack",
+    "at": [
+     205.0,
+     -46.0,
+     -14.6
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     22.0,
+     7.5,
+     2.4
+    ],
+    "radius": 1.2,
+    "mat": "satin",
+    "at": [
+     205.0,
+     -46.0,
+     -13.7
+    ]
+   },
+   {
+    "type": "text",
+    "text": "×2",
+    "size": [
+     6.0,
+     4.0
+    ],
+    "color": "#2c2c30",
+    "weight": 600,
+    "at": [
+     199.0,
+     -46.0,
+     -12.45
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     4.0,
+     0.8,
+     0.4
+    ],
+    "mat": "matblack",
+    "at": [
+     193.0,
+     -160.0,
+     -14.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.4,
+     0.8,
+     0.4
+    ],
+    "mat": "matblack",
+    "at": [
+     193.8,
+     -150.0,
+     -14.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     4.0,
+     0.8,
+     0.4
+    ],
+    "mat": "matblack",
+    "at": [
+     193.0,
+     -140.0,
+     -14.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.4,
+     0.8,
+     0.4
+    ],
+    "mat": "matblack",
+    "at": [
+     193.8,
+     -130.0,
+     -14.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     4.0,
+     0.8,
+     0.4
+    ],
+    "mat": "matblack",
+    "at": [
+     193.0,
+     -120.0,
+     -14.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.4,
+     0.8,
+     0.4
+    ],
+    "mat": "matblack",
+    "at": [
+     193.8,
+     -110.0,
+     -14.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     4.0,
+     0.8,
+     0.4
+    ],
+    "mat": "matblack",
+    "at": [
+     193.0,
+     -100.0,
+     -14.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.4,
+     0.8,
+     0.4
+    ],
+    "mat": "matblack",
+    "at": [
+     193.8,
+     -90.0,
+     -14.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     4.0,
+     0.8,
+     0.4
+    ],
+    "mat": "matblack",
+    "at": [
+     193.0,
+     -80.0,
+     -14.8
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 15.0,
+    "h": 1.4,
+    "segments": 64,
+    "mat": "polished",
+    "at": [
+     -135.0,
+     148.0,
+     -14.3
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 11.0,
+    "r2": 12.0,
+    "h": 0.3,
+    "segments": 48,
+    "mat": "brushed",
+    "at": [
+     -135.0,
+     148.0,
+     -13.5
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.5,
+    "h": 30.0,
+    "segments": 40,
+    "mat": "satin",
+    "at": [
+     68.0,
+     -168.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.7,
+    "h": 1.6,
+    "segments": 40,
+    "mat": "polished",
+    "at": [
+     68.0,
+     -168.0,
+     14.2
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.0,
+    "h": 1.6,
+    "segments": 32,
+    "mat": "satin",
+    "at": [
+     92.0,
+     -171.0,
+     -14.2
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.6,
+    "h": 0.5,
+    "segments": 32,
+    "mat": "polished",
+    "at": [
+     92.0,
+     -171.0,
+     -13.3
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Technics",
+    "size": [
+     36.0,
+     8.5
+    ],
+    "color": "#34343a",
+    "weight": 700,
+    "at": [
+     142.0,
+     -168.0,
+     -14.88
+    ]
+   },
+   {
+    "type": "text",
+    "text": "DIRECT DRIVE TURNTABLE SYSTEM   SL-1200G",
+    "size": [
+     66.0,
+     2.8
+    ],
+    "color": "#4c4c52",
+    "weight": 500,
+    "at": [
+     146.0,
+     -176.0,
+     -14.88
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -117.0
+     ],
+     [
+      23.0,
+      -117.0
+     ],
+     [
+      26.0,
+      -114.0
+     ],
+     [
+      26.0,
+      -106.0
+     ],
+     [
+      0.0,
+      -106.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "footrubber",
+    "at": [
+     -152.5,
+     -150.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 25.0,
+    "r2": 26.6,
+    "h": 1.6,
+    "segments": 64,
+    "mat": "satin",
+    "at": [
+     -152.5,
+     -150.0,
+     -105.4
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -106.0
+     ],
+     [
+      24.0,
+      -106.0
+     ],
+     [
+      25.0,
+      -104.0
+     ],
+     [
+      31.0,
+      -98.0
+     ],
+     [
+      32.0,
+      -93.0
+     ],
+     [
+      0.0,
+      -91.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "body",
+    "at": [
+     -152.5,
+     -150.0,
+     0.0
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -117.0
+     ],
+     [
+      23.0,
+      -117.0
+     ],
+     [
+      26.0,
+      -114.0
+     ],
+     [
+      26.0,
+      -106.0
+     ],
+     [
+      0.0,
+      -106.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "footrubber",
+    "at": [
+     -152.5,
+     150.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 25.0,
+    "r2": 26.6,
+    "h": 1.6,
+    "segments": 64,
+    "mat": "satin",
+    "at": [
+     -152.5,
+     150.0,
+     -105.4
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -106.0
+     ],
+     [
+      24.0,
+      -106.0
+     ],
+     [
+      25.0,
+      -104.0
+     ],
+     [
+      31.0,
+      -98.0
+     ],
+     [
+      32.0,
+      -93.0
+     ],
+     [
+      0.0,
+      -91.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "body",
+    "at": [
+     -152.5,
+     150.0,
+     0.0
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -117.0
+     ],
+     [
+      23.0,
+      -117.0
+     ],
+     [
+      26.0,
+      -114.0
+     ],
+     [
+      26.0,
+      -106.0
+     ],
+     [
+      0.0,
+      -106.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "footrubber",
+    "at": [
+     237.5,
+     -150.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 25.0,
+    "r2": 26.6,
+    "h": 1.6,
+    "segments": 64,
+    "mat": "satin",
+    "at": [
+     237.5,
+     -150.0,
+     -105.4
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -106.0
+     ],
+     [
+      24.0,
+      -106.0
+     ],
+     [
+      25.0,
+      -104.0
+     ],
+     [
+      31.0,
+      -98.0
+     ],
+     [
+      32.0,
+      -93.0
+     ],
+     [
+      0.0,
+      -91.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "body",
+    "at": [
+     237.5,
+     -150.0,
+     0.0
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -117.0
+     ],
+     [
+      23.0,
+      -117.0
+     ],
+     [
+      26.0,
+      -114.0
+     ],
+     [
+      26.0,
+      -106.0
+     ],
+     [
+      0.0,
+      -106.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "footrubber",
+    "at": [
+     237.5,
+     150.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 25.0,
+    "r2": 26.6,
+    "h": 1.6,
+    "segments": 64,
+    "mat": "satin",
+    "at": [
+     237.5,
+     150.0,
+     -105.4
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -106.0
+     ],
+     [
+      24.0,
+      -106.0
+     ],
+     [
+      25.0,
+      -104.0
+     ],
+     [
+      31.0,
+      -98.0
+     ],
+     [
+      32.0,
+      -93.0
+     ],
+     [
+      0.0,
+      -91.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "body",
+    "at": [
+     237.5,
+     150.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     63.0,
+     3.0,
+     29.0
+    ],
+    "radius": 2.0,
+    "mat": "silverdark",
+    "at": [
+     182.0,
+     183.8,
+     -31.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     59.0,
+     4.4,
+     25.0
+    ],
+    "radius": 1.6,
+    "mat": "silver",
+    "at": [
+     182.0,
+     184.9,
+     -31.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     17.0,
+     2.2,
+     21.0
+    ],
+    "radius": 1.2,
+    "mat": "satin",
+    "at": [
+     182.0,
+     187.4,
+     -31.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     17.4,
+     0.5,
+     0.7
+    ],
+    "mat": "matblack",
+    "at": [
+     182.0,
+     188.6,
+     -26.5
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     17.4,
+     0.5,
+     0.7
+    ],
+    "mat": "matblack",
+    "at": [
+     182.0,
+     188.6,
+     -35.5
+    ]
+   },
+   {
+    "type": "screw",
+    "r": 3.2,
+    "axis": "y",
+    "mat": "chrome",
+    "at": [
+     161.0,
+     187.1,
+     -31.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.9,
+    "h": 0.5,
+    "axis": "y",
+    "segments": 24,
+    "mat": "silverdark",
+    "at": [
+     161.0,
+     187.0,
+     -31.0
+    ]
+   },
+   {
+    "type": "screw",
+    "r": 3.2,
+    "axis": "y",
+    "mat": "chrome",
+    "at": [
+     203.0,
+     187.1,
+     -31.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.9,
+    "h": 0.5,
+    "axis": "y",
+    "segments": 24,
+    "mat": "silverdark",
+    "at": [
+     203.0,
+     187.0,
+     -31.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     63.0,
+     3.0,
+     29.0
+    ],
+    "radius": 2.0,
+    "mat": "silverdark",
+    "at": [
+     -97.0,
+     183.8,
+     -31.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     59.0,
+     4.4,
+     25.0
+    ],
+    "radius": 1.6,
+    "mat": "silver",
+    "at": [
+     -97.0,
+     184.9,
+     -31.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     17.0,
+     2.2,
+     21.0
+    ],
+    "radius": 1.2,
+    "mat": "satin",
+    "at": [
+     -97.0,
+     187.4,
+     -31.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     17.4,
+     0.5,
+     0.7
+    ],
+    "mat": "matblack",
+    "at": [
+     -97.0,
+     188.6,
+     -26.5
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     17.4,
+     0.5,
+     0.7
+    ],
+    "mat": "matblack",
+    "at": [
+     -97.0,
+     188.6,
+     -35.5
+    ]
+   },
+   {
+    "type": "screw",
+    "r": 3.2,
+    "axis": "y",
+    "mat": "chrome",
+    "at": [
+     -118.0,
+     187.1,
+     -31.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.9,
+    "h": 0.5,
+    "axis": "y",
+    "segments": 24,
+    "mat": "silverdark",
+    "at": [
+     -118.0,
+     187.0,
+     -31.0
+    ]
+   },
+   {
+    "type": "screw",
+    "r": 3.2,
+    "axis": "y",
+    "mat": "chrome",
+    "at": [
+     -76.0,
+     187.1,
+     -31.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.9,
+    "h": 0.5,
+    "axis": "y",
+    "segments": 24,
+    "mat": "silverdark",
+    "at": [
+     -76.0,
+     187.0,
+     -31.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     60.0,
+     9.0,
+     24.0
+    ],
+    "radius": 2.0,
+    "mat": "matblack",
+    "at": [
+     186.0,
+     185.0,
+     -97.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.8,
+    "h": 6.0,
+    "axis": "y",
+    "segments": 32,
+    "mat": "gold",
+    "at": [
+     204.0,
+     191.5,
+     -97.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.3,
+    "h": 6.6,
+    "axis": "y",
+    "segments": 24,
+    "mat": "red",
+    "at": [
+     204.0,
+     191.7,
+     -97.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.5,
+    "h": 6.8,
+    "axis": "y",
+    "segments": 16,
+    "mat": "matblack",
+    "at": [
+     204.0,
+     191.8,
+     -97.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.8,
+    "h": 6.0,
+    "axis": "y",
+    "segments": 32,
+    "mat": "gold",
+    "at": [
+     187.0,
+     191.5,
+     -97.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.3,
+    "h": 6.6,
+    "axis": "y",
+    "segments": 24,
+    "mat": "white",
+    "at": [
+     187.0,
+     191.7,
+     -97.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.5,
+    "h": 6.8,
+    "axis": "y",
+    "segments": 16,
+    "mat": "matblack",
+    "at": [
+     187.0,
+     191.8,
+     -97.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 2.2,
+    "axis": "y",
+    "segments": 24,
+    "mat": "chrome",
+    "at": [
+     170.0,
+     190.1,
+     -97.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.3,
+    "h": 6.0,
+    "axis": "y",
+    "segments": 16,
+    "mat": "chrome",
+    "at": [
+     170.0,
+     192.1,
+     -97.0
+    ]
+   },
+   {
+    "type": "screw",
+    "r": 2.2,
+    "axis": "y",
+    "mat": "chrome",
+    "at": [
+     170.0,
+     195.1,
+     -97.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "AC IN ~",
+    "size": [
+     28.0,
+     6.0
+    ],
+    "color": "#d9d9de",
+    "face": "+y",
+    "bg": "#2b2c30",
+    "weight": 600,
+    "at": [
+     24.0,
+     183.56,
+     -42.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     30.0,
+     5.0,
+     20.0
+    ],
+    "radius": 2.0,
+    "mat": "matblack",
+    "at": [
+     24.0,
+     155.5,
+     -74.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 3.0,
+    "axis": "y",
+    "segments": 32,
+    "mat": "matblack",
+    "at": [
+     24.0,
+     158.5,
+     -74.0
+    ]
+   }
+  ],
+  "platter": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      4.0,
+      -38.0
+     ],
+     [
+      150.0,
+      -38.0
+     ],
+     [
+      160.0,
+      -34.0
+     ],
+     [
+      166.0,
+      -29.0
+     ],
+     [
+      166.0,
+      -6.0
+     ],
+     [
+      164.8,
+      -5.4
+     ],
+     [
+      4.0,
+      -5.4
+     ]
+    ],
+    "segments": 200,
+    "mat": "platter",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 153.4,
+    "r2": 165.2,
+    "h": 0.8,
+    "segments": 200,
+    "mat": "strobeblack",
+    "at": [
+     0.0,
+     0.0,
+     -5.0
+    ]
+   },
+   {
+    "type": "strobe",
+    "r1": 153.4,
+    "r2": 165.2,
+    "light": "#ff2a1a",
+    "dot": "#d7dde8",
+    "rows": [
+     {
+      "r": 155.6,
+      "n": 311,
+      "d": 1.0,
+      "label": "+6 %"
+     },
+     {
+      "r": 158.3,
+      "n": 319,
+      "d": 1.4,
+      "label": "+3,3 %"
+     },
+     {
+      "r": 161.0,
+      "n": 330,
+      "d": 2.2,
+      "nominal": true,
+      "label": "0 %"
+     },
+     {
+      "r": 163.7,
+      "n": 341,
+      "d": 1.4,
+      "label": "−3,3 %"
+     }
+    ],
+    "at": [
+     0.0,
+     0.0,
+     -4.58
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 165.2,
+    "r2": 166.4,
+    "h": 1.4,
+    "segments": 200,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     -5.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 151.6,
+    "r2": 153.4,
+    "h": 1.4,
+    "segments": 200,
+    "mat": "goldring",
+    "at": [
+     0.0,
+     0.0,
+     -4.6
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 150.2,
+    "r2": 151.6,
+    "h": 1.0,
+    "segments": 200,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     -4.9
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 4.0,
+    "r2": 30.0,
+    "h": 4.0,
+    "segments": 64,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     -40.0
+    ]
+   }
+  ],
+  "mat": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      4.0,
+      -5.2
+     ],
+     [
+      150.6,
+      -5.2
+     ],
+     [
+      150.6,
+      -3.0
+     ],
+     [
+      150.0,
+      -2.1
+     ],
+     [
+      144.0,
+      -2.1
+     ],
+     [
+      143.1,
+      -3.4
+     ],
+     [
+      140.5,
+      -3.4
+     ],
+     [
+      139.6,
+      -2.1
+     ],
+     [
+      135.6,
+      -2.1
+     ],
+     [
+      134.7,
+      -3.4
+     ],
+     [
+      132.1,
+      -3.4
+     ],
+     [
+      131.2,
+      -2.1
+     ],
+     [
+      127.2,
+      -2.1
+     ],
+     [
+      126.3,
+      -3.4
+     ],
+     [
+      123.7,
+      -3.4
+     ],
+     [
+      122.8,
+      -2.1
+     ],
+     [
+      118.8,
+      -2.1
+     ],
+     [
+      117.9,
+      -3.4
+     ],
+     [
+      115.3,
+      -3.4
+     ],
+     [
+      114.4,
+      -2.1
+     ],
+     [
+      110.4,
+      -2.1
+     ],
+     [
+      109.5,
+      -3.4
+     ],
+     [
+      106.9,
+      -3.4
+     ],
+     [
+      106.0,
+      -2.1
+     ],
+     [
+      102.0,
+      -2.1
+     ],
+     [
+      101.1,
+      -3.4
+     ],
+     [
+      98.5,
+      -3.4
+     ],
+     [
+      97.6,
+      -2.1
+     ],
+     [
+      93.6,
+      -2.1
+     ],
+     [
+      92.7,
+      -3.4
+     ],
+     [
+      90.1,
+      -3.4
+     ],
+     [
+      89.2,
+      -2.1
+     ],
+     [
+      85.2,
+      -2.1
+     ],
+     [
+      84.3,
+      -3.4
+     ],
+     [
+      81.7,
+      -3.4
+     ],
+     [
+      80.8,
+      -2.1
+     ],
+     [
+      76.8,
+      -2.1
+     ],
+     [
+      75.9,
+      -3.4
+     ],
+     [
+      73.3,
+      -3.4
+     ],
+     [
+      72.4,
+      -2.1
+     ],
+     [
+      68.4,
+      -2.1
+     ],
+     [
+      67.5,
+      -3.4
+     ],
+     [
+      64.9,
+      -3.4
+     ],
+     [
+      64.0,
+      -2.1
+     ],
+     [
+      60.0,
+      -2.1
+     ],
+     [
+      59.1,
+      -3.4
+     ],
+     [
+      56.5,
+      -3.4
+     ],
+     [
+      55.6,
+      -2.1
+     ],
+     [
+      51.6,
+      -2.1
+     ],
+     [
+      50.7,
+      -3.4
+     ],
+     [
+      48.1,
+      -3.4
+     ],
+     [
+      47.2,
+      -2.1
+     ],
+     [
+      43.2,
+      -2.1
+     ],
+     [
+      42.3,
+      -3.4
+     ],
+     [
+      39.7,
+      -3.4
+     ],
+     [
+      38.8,
+      -2.1
+     ],
+     [
+      34.8,
+      -2.1
+     ],
+     [
+      33.9,
+      -3.4
+     ],
+     [
+      31.3,
+      -3.4
+     ],
+     [
+      30.4,
+      -2.1
+     ],
+     [
+      26.4,
+      -2.1
+     ],
+     [
+      25.5,
+      -3.4
+     ],
+     [
+      22.9,
+      -3.4
+     ],
+     [
+      22.0,
+      -2.1
+     ],
+     [
+      4.0,
+      -2.1
+     ]
+    ],
+    "segments": 200,
+    "angle": 50,
+    "mat": "matrubber",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "spindle": [
+   {
+    "type": "cylinder",
+    "r": 3.3,
+    "h": 11.0,
+    "mat": "chrome",
+    "at": [
+     0.0,
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "type": "sphere",
+    "r": 3.3,
+    "mat": "chrome",
+    "at": [
+     0.0,
+     0.0,
+     6.0
+    ]
+   }
+  ]
+ }
+}

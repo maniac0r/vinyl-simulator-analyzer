@@ -1,0 +1,1817 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "turntable",
+ "id": "pro-ject-signature-12",
+ "name": "Pro-Ject Signature 12 (chassis and drive)",
+ "notes": "The chassis dimensions, the platter diameter and weight and the drive data are from the manual/specification. The heights of the platter (≈ 60 mm) and the stand (≈ 35 mm) were measured by the owner. The look and the layout (a wooden veneer, the motors, the middle pulley, the belts, a strip with a scale, the display) follow his photographs, with an accuracy of the order of millimetres to a centimetre; the other heights are an estimate. Compared with the manual rev. 2014.11.04: 4 adjustable feet are screwed into the threaded inserts in the chassis bottom, the platter floating on magnets is secured for transport by 3 transport screws, two motors drive the middle (idler) disc with a flywheel by two belts and that drives the platter by a third; the display (33 | STOP | 45, + T −) and the layout correspond to the pictures in the manual, so the shape was not changed.",
+ "sources": [
+  "Pro-Ject Signature 12 User Guide (PJAASIG12)",
+  "Pro-Ject Signature 12 - Instructions for use (rev. 2014.11.04; figures on pp. 2, 4, 5, 8, 9)",
+  "the tnt-audio review (photographs)",
+  "photographs of the owner's turntable (12/2026)"
+ ],
+ "specs": {
+  "Chassis (W × D × H)": "570 × 440 × 234 mm, 34.3 kg, high-gloss MDF (your unit: a wooden veneer)",
+  "Platter": "Ø 300 mm, 10.55 kg, magnetically relieved, an inverted bearing with a ceramic ball",
+  "Drive": "2 synchronous motors → 2 belts (each motor its own) → a middle pulley with a flywheel → 1 belt → the platter; all 3 belts white silicone with a round cross-section",
+  "Speed": "33⅓ / 45, the deviation 0.1 %, W&F 0.08 %, the signal-to-noise ratio −75 dB",
+  "Feet@@alt": "4 adjustable feet, screwed into the threaded inserts in the chassis bottom (folded for transport); black with rounded dimples for the fingers",
+  "Platter / base height": "≈ 60 mm / ≈ 35 mm (measured by the owner)",
+  "Switch and power supply": "an ON/OFF switch under the chassis, an external 20 W DC supply, the connector at the back"
+ },
+ "physics": {
+  "platterDiameter": 300,
+  "platterMass_kg": 10.55,
+  "wf_pct": 0.08,
+  "speedTol_pct": 0.1,
+  "snr_db": 75,
+  "floorZ": -230.0,
+  "deckZ": -100.0,
+  "matThickness": 1.0,
+  "matFixed": true,
+  "recordThickness": 2.0,
+  "tiltCenter": [
+   48,
+   -10
+  ],
+  "flywheelCenter": [
+   -184.0,
+   2.0
+  ],
+  "flywheelRadius": 20,
+  "flywheelDriveRadius": 15,
+  "motorCenters": [
+   [
+    -181.0,
+    120.0
+   ],
+   [
+    -185.0,
+    -121.0
+   ]
+  ],
+  "motorPulleyRadius": 15,
+  "platterRadius": 150,
+  "anchors": {
+   "dcIn": [
+    235,
+    211,
+    -177.0
+   ]
+  },
+  "platterHeight": 60,
+  "platterBaseHeight": 35,
+  "display": {
+   "33": "33. 5",
+   "45": "45. 3",
+   "stop": "STOP"
+  },
+  "pivotAzimuthDeg": 27,
+  "spin": {
+   "up33": 10,
+   "up45": 15,
+   "curve": "soft",
+   "stop": 35
+  }
+ },
+ "materials": {
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.1
+  },
+  "brushed": {
+   "color": "#b9bdc2",
+   "metalness": 1.0,
+   "roughness": 0.35
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.04
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.0,
+   "roughness": 0.85
+  },
+  "rubber": {
+   "color": "#101012",
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "glass": {
+   "color": "#0a0e14",
+   "metalness": 0.1,
+   "roughness": 0.03,
+   "clearcoat": 1.0
+  },
+  "wood": {
+   "color": "#ffffff",
+   "texture": "wood",
+   "base": "#b0641a",
+   "grain": "#74400f",
+   "roughness": 0.22,
+   "clearcoat": 0.7,
+   "specular": 0.35
+  },
+  "acrylic": {
+   "color": "#cfd6da",
+   "metalness": 0.9,
+   "roughness": 0.08
+  },
+  "beltwhite": {
+   "color": "#f3f1ec",
+   "metalness": 0.0,
+   "roughness": 0.48,
+   "clearcoat": 0.25
+  },
+  "screen": {
+   "color": "#0b1640",
+   "metalness": 0.0,
+   "roughness": 0.15
+  },
+  "platter": {
+   "color": "#d3d6da",
+   "metalness": 1.0,
+   "roughness": 0.26
+  },
+  "satin": {
+   "color": "#d3d7dc",
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "turned": {
+   "color": "#ccd1d7",
+   "metalness": 1.0,
+   "roughness": 0.24
+  },
+  "footblack": {
+   "color": "#0e0e11",
+   "metalness": 0.35,
+   "roughness": 0.3,
+   "clearcoat": 0.6
+  }
+ },
+ "groups": {
+  "plinth": [
+   {
+    "type": "box",
+    "size": [
+     570,
+     440,
+     100
+    ],
+    "at": [
+     48,
+     -10,
+     -150.0
+    ],
+    "radius": 3,
+    "mat": "wood"
+   },
+   {
+    "type": "cylinder",
+    "r": 22,
+    "h": 3,
+    "at": [
+     -192,
+     -185,
+     -201.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "scallop",
+    "r": 36,
+    "h": 19,
+    "n": 10,
+    "depth": 4.2,
+    "w": 16,
+    "dh": 15,
+    "zc": 1.2,
+    "chamfer": 1.6,
+    "at": [
+     -192,
+     -185,
+     -212.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "cylinder",
+    "r": 30,
+    "h": 3,
+    "at": [
+     -192,
+     -185,
+     -223.5
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0,
+      -2.5
+     ],
+     [
+      36,
+      -2.5
+     ],
+     [
+      37,
+      -1
+     ],
+     [
+      37,
+      1.5
+     ],
+     [
+      35.5,
+      2.5
+     ],
+     [
+      0,
+      2.5
+     ]
+    ],
+    "at": [
+     -192,
+     -185,
+     -227.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "cylinder",
+    "r": 22,
+    "h": 3,
+    "at": [
+     -192,
+     165,
+     -201.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "scallop",
+    "r": 36,
+    "h": 19,
+    "n": 10,
+    "depth": 4.2,
+    "w": 16,
+    "dh": 15,
+    "zc": 1.2,
+    "chamfer": 1.6,
+    "at": [
+     -192,
+     165,
+     -212.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "cylinder",
+    "r": 30,
+    "h": 3,
+    "at": [
+     -192,
+     165,
+     -223.5
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0,
+      -2.5
+     ],
+     [
+      36,
+      -2.5
+     ],
+     [
+      37,
+      -1
+     ],
+     [
+      37,
+      1.5
+     ],
+     [
+      35.5,
+      2.5
+     ],
+     [
+      0,
+      2.5
+     ]
+    ],
+    "at": [
+     -192,
+     165,
+     -227.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "cylinder",
+    "r": 22,
+    "h": 3,
+    "at": [
+     288,
+     -185,
+     -201.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "scallop",
+    "r": 36,
+    "h": 19,
+    "n": 10,
+    "depth": 4.2,
+    "w": 16,
+    "dh": 15,
+    "zc": 1.2,
+    "chamfer": 1.6,
+    "at": [
+     288,
+     -185,
+     -212.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "cylinder",
+    "r": 30,
+    "h": 3,
+    "at": [
+     288,
+     -185,
+     -223.5
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0,
+      -2.5
+     ],
+     [
+      36,
+      -2.5
+     ],
+     [
+      37,
+      -1
+     ],
+     [
+      37,
+      1.5
+     ],
+     [
+      35.5,
+      2.5
+     ],
+     [
+      0,
+      2.5
+     ]
+    ],
+    "at": [
+     288,
+     -185,
+     -227.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "cylinder",
+    "r": 22,
+    "h": 3,
+    "at": [
+     288,
+     165,
+     -201.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "scallop",
+    "r": 36,
+    "h": 19,
+    "n": 10,
+    "depth": 4.2,
+    "w": 16,
+    "dh": 15,
+    "zc": 1.2,
+    "chamfer": 1.6,
+    "at": [
+     288,
+     165,
+     -212.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "cylinder",
+    "r": 30,
+    "h": 3,
+    "at": [
+     288,
+     165,
+     -223.5
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0,
+      -2.5
+     ],
+     [
+      36,
+      -2.5
+     ],
+     [
+      37,
+      -1
+     ],
+     [
+      37,
+      1.5
+     ],
+     [
+      35.5,
+      2.5
+     ],
+     [
+      0,
+      2.5
+     ]
+    ],
+    "at": [
+     288,
+     165,
+     -227.5
+    ],
+    "mat": "footblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     100,
+     72,
+     2
+    ],
+    "at": [
+     220,
+     -146,
+     -99.4
+    ],
+    "radius": 0.8,
+    "mat": "chrome"
+   },
+   {
+    "type": "box",
+    "size": [
+     72,
+     56,
+     1
+    ],
+    "at": [
+     220,
+     -148,
+     -98.2
+    ],
+    "radius": 0.4,
+    "mat": "screen"
+   },
+   {
+    "type": "text",
+    "text": "33. 5",
+    "size": [
+     48,
+     15
+    ],
+    "at": [
+     220,
+     -132,
+     -97.5
+    ],
+    "color": "#5fc4ff",
+    "name": "rpmDisplay"
+   },
+   {
+    "type": "text",
+    "text": "33   STOP   45",
+    "size": [
+     66,
+     9
+    ],
+    "at": [
+     220,
+     -151,
+     -97.5
+    ],
+    "color": "#8fd3ff"
+   },
+   {
+    "type": "text",
+    "text": "−     T     +",
+    "size": [
+     62,
+     9
+    ],
+    "at": [
+     220,
+     -166,
+     -97.5
+    ],
+    "color": "#8fd3ff"
+   },
+   {
+    "type": "cylinder",
+    "r": 7,
+    "h": 12,
+    "axis": "y",
+    "at": [
+     235,
+     209,
+     -177.0
+    ],
+    "mat": "chrome"
+   },
+   {
+    "type": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "mat": "platter",
+    "profile": [
+     [
+      0,
+      -100.0
+     ],
+     [
+      148.5,
+      -100.0
+     ],
+     [
+      150,
+      -98.5
+     ],
+     [
+      150,
+      -75.0
+     ],
+     [
+      146,
+      -66.0
+     ],
+     [
+      144.5,
+      -65.0
+     ],
+     [
+      0,
+      -65.0
+     ]
+    ],
+    "segments": 160,
+    "angle": 15
+   },
+   {
+    "type": "extrude",
+    "plane": "xy",
+    "depth": 9,
+    "at": [
+     0,
+     0,
+     -95.5
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "bevel": 0.8,
+    "mat": "polished",
+    "outline": [
+     [
+      0,
+      -38
+     ],
+     [
+      322,
+      -38
+     ],
+     [
+      336,
+      -24
+     ],
+     [
+      336,
+      24
+     ],
+     [
+      322,
+      38
+     ],
+     [
+      0,
+      38
+     ]
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     3.0
+    ],
+    "at": [
+     266.761,
+     93.206,
+     -92.9
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     267.652,
+     93.66,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     268.543,
+     94.114,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     269.434,
+     94.568,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     270.325,
+     95.022,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     271.216,
+     95.476,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     272.107,
+     95.93,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     272.998,
+     96.384,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     273.889,
+     96.838,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     274.78,
+     97.292,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     3.0
+    ],
+    "at": [
+     275.671,
+     97.746,
+     -92.9
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     276.562,
+     98.2,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     277.453,
+     98.654,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     278.344,
+     99.108,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     279.235,
+     99.561,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     280.126,
+     100.015,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     281.017,
+     100.469,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     281.908,
+     100.923,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     282.799,
+     101.377,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     2.0
+    ],
+    "at": [
+     283.69,
+     101.831,
+     -92.4
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "box",
+    "size": [
+     0.22,
+     0.08,
+     3.0
+    ],
+    "at": [
+     284.581,
+     102.285,
+     -92.9
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "text",
+    "text": "280",
+    "size": [
+     7.4,
+     3.4
+    ],
+    "at": [
+     266.788,
+     93.152,
+     -96.6
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "face": "-y",
+    "color": "#101012"
+   },
+   {
+    "type": "text",
+    "text": "290",
+    "size": [
+     7.4,
+     3.4
+    ],
+    "at": [
+     275.698,
+     97.692,
+     -96.6
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "face": "-y",
+    "color": "#101012"
+   },
+   {
+    "type": "text",
+    "text": "300",
+    "size": [
+     7.4,
+     3.4
+    ],
+    "at": [
+     284.608,
+     102.232,
+     -96.6
+    ],
+    "rot": [
+     0,
+     0,
+     27
+    ],
+    "face": "-y",
+    "color": "#101012"
+   },
+   {
+    "type": "cylinder",
+    "r": 3.2,
+    "h": 0.3,
+    "at": [
+     -214.0,
+     21.0,
+     -99.85
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "cylinder",
+    "r": 3.2,
+    "h": 0.3,
+    "at": [
+     -154.0,
+     -17.0,
+     -99.85
+    ],
+    "mat": "matblack"
+   }
+  ],
+  "flywheel": [
+   {
+    "type": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "mat": "chrome",
+    "profile": [
+     [
+      0,
+      -100.0
+     ],
+     [
+      20,
+      -100.0
+     ],
+     [
+      20,
+      -97.0
+     ],
+     [
+      29.5,
+      -97.0
+     ],
+     [
+      31,
+      -95.5
+     ],
+     [
+      31,
+      -90.5
+     ],
+     [
+      29.5,
+      -89.0
+     ],
+     [
+      0,
+      -89.0
+     ]
+    ],
+    "segments": 96
+   },
+   {
+    "type": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "mat": "polished",
+    "profile": [
+     [
+      0,
+      -89.0
+     ],
+     [
+      16.5,
+      -89.0
+     ],
+     [
+      16.5,
+      -87.8
+     ],
+     [
+      15,
+      -87.6
+     ],
+     [
+      15,
+      -85.4
+     ],
+     [
+      16.5,
+      -85.2
+     ],
+     [
+      16.5,
+      -83.8
+     ],
+     [
+      15,
+      -83.6
+     ],
+     [
+      15,
+      -81.4
+     ],
+     [
+      16.5,
+      -81.2
+     ],
+     [
+      16.5,
+      -80.0
+     ],
+     [
+      0,
+      -80.0
+     ]
+    ],
+    "segments": 96
+   },
+   {
+    "type": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "mat": "platter",
+    "profile": [
+     [
+      0,
+      -80.0
+     ],
+     [
+      26.5,
+      -80.0
+     ],
+     [
+      28,
+      -78.5
+     ],
+     [
+      28,
+      -39.5
+     ],
+     [
+      26.5,
+      -38.0
+     ],
+     [
+      0,
+      -38.0
+     ]
+    ],
+    "segments": 128
+   },
+   {
+    "type": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "mat": "chrome",
+    "profile": [
+     [
+      0,
+      -38.0
+     ],
+     [
+      14,
+      -38.0
+     ],
+     [
+      14,
+      -34.0
+     ],
+     [
+      22,
+      -32.0
+     ],
+     [
+      22,
+      -30.0
+     ],
+     [
+      19.8,
+      -29.200000000000003
+     ],
+     [
+      19.8,
+      -26.799999999999997
+     ],
+     [
+      22,
+      -26.0
+     ],
+     [
+      22,
+      -24.0
+     ],
+     [
+      19,
+      -23.0
+     ],
+     [
+      9.5,
+      -15.5
+     ],
+     [
+      9,
+      -14.0
+     ],
+     [
+      0,
+      -14.0
+     ]
+    ],
+    "segments": 96
+   },
+   {
+    "type": "ring",
+    "r1": 6,
+    "r2": 7.4,
+    "h": 0.4,
+    "at": [
+     0,
+     0,
+     -13.900000000000006
+    ],
+    "mat": "brushed"
+   },
+   {
+    "type": "cylinder",
+    "r": 1.4,
+    "h": 0.5,
+    "at": [
+     24,
+     0,
+     -37.9
+    ],
+    "mat": "matblack"
+   }
+  ],
+  "motor": [
+   {
+    "type": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "mat": "acrylic",
+    "profile": [
+     [
+      0,
+      -100.0
+     ],
+     [
+      26,
+      -100.0
+     ],
+     [
+      26,
+      -98.0
+     ],
+     [
+      34,
+      -98.0
+     ],
+     [
+      35,
+      -97.0
+     ],
+     [
+      35,
+      -90.0
+     ],
+     [
+      34,
+      -89.0
+     ],
+     [
+      0,
+      -89.0
+     ]
+    ],
+    "segments": 96
+   },
+   {
+    "type": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "mat": "polished",
+    "profile": [
+     [
+      0,
+      -89.0
+     ],
+     [
+      8,
+      -89.0
+     ],
+     [
+      8,
+      -88.0
+     ],
+     [
+      16.5,
+      -87.9
+     ],
+     [
+      15,
+      -87.6
+     ],
+     [
+      15,
+      -85.4
+     ],
+     [
+      16.5,
+      -85.2
+     ],
+     [
+      16.5,
+      -83.8
+     ],
+     [
+      15,
+      -83.6
+     ],
+     [
+      15,
+      -81.4
+     ],
+     [
+      16.5,
+      -81.2
+     ],
+     [
+      16.5,
+      -80.0
+     ],
+     [
+      8,
+      -73.5
+     ],
+     [
+      0,
+      -73.0
+     ]
+    ],
+    "segments": 72
+   },
+   {
+    "type": "ring",
+    "r1": 4.4,
+    "r2": 5.4,
+    "h": 0.4,
+    "at": [
+     0,
+     0,
+     -73.1
+    ],
+    "mat": "brushed"
+   },
+   {
+    "type": "cylinder",
+    "r": 1.1,
+    "h": 0.5,
+    "at": [
+     11.6,
+     0,
+     -76.4
+    ],
+    "mat": "matblack"
+   }
+  ],
+  "belts": [
+   {
+    "type": "belt",
+    "a": [
+     -181.0,
+     120.0,
+     15
+    ],
+    "b": [
+     -184.0,
+     2.0,
+     15
+    ],
+    "z": -86.5,
+    "round": 2.4,
+    "mat": "beltwhite"
+   },
+   {
+    "type": "belt",
+    "a": [
+     -185.0,
+     -121.0,
+     15
+    ],
+    "b": [
+     -184.0,
+     2.0,
+     15
+    ],
+    "z": -82.5,
+    "round": 2.4,
+    "mat": "beltwhite"
+   },
+   {
+    "type": "belt",
+    "a": [
+     -184.0,
+     2.0,
+     19.8
+    ],
+    "b": [
+     0,
+     0,
+     148.4
+    ],
+    "z": -28.0,
+    "round": 2.4,
+    "mat": "beltwhite"
+   }
+  ],
+  "platter": [
+   {
+    "type": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "mat": "platter",
+    "profile": [
+     [
+      4,
+      -63.0
+     ],
+     [
+      147.5,
+      -63.0
+     ],
+     [
+      150,
+      -60.5
+     ],
+     [
+      150,
+      -29.6
+     ],
+     [
+      148.4,
+      -29.1
+     ],
+     [
+      148.4,
+      -26.9
+     ],
+     [
+      150,
+      -26.4
+     ],
+     [
+      150,
+      -6
+     ],
+     [
+      147,
+      -3
+     ],
+     [
+      4,
+      -3
+     ]
+    ],
+    "segments": 160
+   },
+   {
+    "type": "ring",
+    "r1": 4,
+    "r2": 146.5,
+    "h": 0.15,
+    "at": [
+     0,
+     0,
+     -2.96
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "cylinder",
+    "r": 2.2,
+    "h": 1,
+    "at": [
+     149.7,
+     0,
+     -46
+    ],
+    "mat": "matblack",
+    "axis": "x"
+   },
+   {
+    "type": "cylinder",
+    "r": 2.2,
+    "h": 1,
+    "at": [
+     0,
+     149.7,
+     -46
+    ],
+    "mat": "matblack",
+    "axis": "y"
+   },
+   {
+    "type": "cylinder",
+    "r": 9,
+    "h": 2,
+    "at": [
+     0,
+     0,
+     -64
+    ],
+    "mat": "matblack"
+   }
+  ],
+  "mat": [
+   {
+    "type": "ring",
+    "r1": 4,
+    "r2": 147,
+    "h": 0.95,
+    "at": [
+     0,
+     0,
+     -2.45
+    ],
+    "mat": "rubber"
+   }
+  ],
+  "spindle": [
+   {
+    "type": "cylinder",
+    "r": 3.6,
+    "h": 15,
+    "at": [
+     0,
+     0,
+     4.5
+    ],
+    "mat": "chrome"
+   },
+   {
+    "type": "sphere",
+    "r": 3.6,
+    "at": [
+     0,
+     0,
+     12
+    ],
+    "mat": "chrome"
+   }
+  ],
+  "clamp": [
+   {
+    "type": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "mat": "satin",
+    "segments": 128,
+    "profile": [
+     [
+      3.8,
+      0.1
+     ],
+     [
+      43.6,
+      0.1
+     ],
+     [
+      45,
+      0.8
+     ],
+     [
+      45,
+      1.6
+     ],
+     [
+      40,
+      5.4
+     ],
+     [
+      37.2,
+      8.2
+     ],
+     [
+      35.8,
+      10.6
+     ],
+     [
+      35.6,
+      11.7
+     ],
+     [
+      34.8,
+      12.1
+     ],
+     [
+      35.7,
+      12.5
+     ],
+     [
+      36.6,
+      14.4
+     ],
+     [
+      39,
+      15.4
+     ],
+     [
+      39.8,
+      15.9
+     ],
+     [
+      40.5,
+      16.6
+     ],
+     [
+      40.5,
+      26.9
+     ],
+     [
+      39.9,
+      28
+     ],
+     [
+      39,
+      28.5
+     ],
+     [
+      3.8,
+      28.5
+     ]
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 25.8,
+    "r2": 26.7,
+    "h": 0.2,
+    "at": [
+     0,
+     0,
+     28.52
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "lathe",
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "mat": "satin",
+    "segments": 128,
+    "profile": [
+     [
+      0,
+      28.4
+     ],
+     [
+      26,
+      28.4
+     ],
+     [
+      26,
+      30.9
+     ],
+     [
+      24.9,
+      32
+     ],
+     [
+      0,
+      32
+     ]
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 16.4,
+    "h": 0.16,
+    "segments": 128,
+    "at": [
+     0,
+     0,
+     32.04
+    ],
+    "mat": "turned"
+   }
+  ]
+ }
+}

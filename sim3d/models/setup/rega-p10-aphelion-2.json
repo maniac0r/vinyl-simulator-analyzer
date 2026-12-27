@@ -1,0 +1,17 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "setup",
+ "id": "rega-p10-aphelion-2",
+ "name": "Rega Planar 10 + RB3000 + Aphelion 2",
+ "default": false,
+ "calibrator": false,
+ "summary": "Planar 10 (belt drive, ceramic platter, external power supply), RB3000 tonearm, Aphelion 2 cartridge (MC); other Rega cartridges: Apheta 3, Ania, Ania Pro, Carbon",
+ "slots": {
+  "turntable": "rega-planar-10",
+  "tonearm": "rega-rb3000",
+  "headshell": "rega-rb3000-mount",
+  "cartridge": "rega-aphelion-2",
+  "psu": "rega-planar-10-psu",
+  "socket": "wall-socket-type-e"
+ }
+}

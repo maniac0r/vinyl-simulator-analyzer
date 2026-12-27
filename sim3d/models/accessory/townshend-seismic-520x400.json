@@ -1,0 +1,194 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "accessory",
+ "role": "platform",
+ "id": "townshend-seismic-520x400",
+ "name": "Townshend Seismic Isolation Platform 520 × 400 mm",
+ "notes": "A damped steel sandwich board on four flexible “Seismic Load Cells” (an air-elastomer damper). Dimensions and weight: as specified by the user (manufacturer data). The shape is a simplified model; vibration damping is not computed in the simulation yet (only the height and the look). The manufacturer does not state the damping in dB in the materials.",
+ "sources": [
+  "Townshend Audio - Seismic Isolation Platform (as specified)"
+ ],
+ "specs": {
+  "Dimensions (W × D)": "520 × 400 mm",
+  "Working height": "≈ 40 mm",
+  "Load capacity": "do 200 kg",
+  "Construction": "a damped steel sandwich + 4 × Seismic Load Cell",
+  "Available sizes": "430 × 300, 480 × 350, 520 × 400 mm",
+  "Damping": "not stated by the manufacturer"
+ },
+ "physics": {
+  "height": 40,
+  "footprint": [
+   520,
+   400
+  ],
+  "isolation": {
+   "points": [],
+   "source": "not stated by the manufacturer"
+  }
+ },
+ "materials": {
+  "steel": {
+   "color": "#9ea4ad",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "damp": {
+   "color": "#1a1b1e",
+   "roughness": 0.7
+  },
+  "cell": {
+   "color": "#25272b",
+   "roughness": 0.5
+  },
+  "ring": {
+   "color": "#c7ccd4",
+   "metalness": 1.0,
+   "roughness": 0.3
+  }
+ },
+ "groups": {
+  "plate": [
+   {
+    "type": "box",
+    "size": [
+     520,
+     400,
+     3
+    ],
+    "at": [
+     0,
+     0,
+     38.5
+    ],
+    "mat": "steel"
+   },
+   {
+    "type": "box",
+    "size": [
+     514,
+     394,
+     4
+    ],
+    "at": [
+     0,
+     0,
+     35.0
+    ],
+    "mat": "damp"
+   },
+   {
+    "type": "box",
+    "size": [
+     520,
+     400,
+     3
+    ],
+    "at": [
+     0,
+     0,
+     31.5
+    ],
+    "mat": "steel"
+   }
+  ],
+  "cells": [
+   {
+    "type": "cylinder",
+    "r": 26,
+    "h": 22,
+    "at": [
+     -210.0,
+     -155.0,
+     19.0
+    ],
+    "mat": "cell",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 30,
+    "h": 8,
+    "at": [
+     -210.0,
+     -155.0,
+     4.0
+    ],
+    "mat": "ring",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 26,
+    "h": 22,
+    "at": [
+     -210.0,
+     155.0,
+     19.0
+    ],
+    "mat": "cell",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 30,
+    "h": 8,
+    "at": [
+     -210.0,
+     155.0,
+     4.0
+    ],
+    "mat": "ring",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 26,
+    "h": 22,
+    "at": [
+     210.0,
+     -155.0,
+     19.0
+    ],
+    "mat": "cell",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 30,
+    "h": 8,
+    "at": [
+     210.0,
+     -155.0,
+     4.0
+    ],
+    "mat": "ring",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 26,
+    "h": 22,
+    "at": [
+     210.0,
+     155.0,
+     19.0
+    ],
+    "mat": "cell",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 30,
+    "h": 8,
+    "at": [
+     210.0,
+     155.0,
+     4.0
+    ],
+    "mat": "ring",
+    "segments": 40
+   }
+  ]
+ }
+}

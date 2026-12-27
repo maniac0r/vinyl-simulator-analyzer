@@ -1,0 +1,25 @@
+{
+  "format": "vsa3d-model/1",
+  "category": "accessory",
+  "id": "wall-socket-type-e",
+  "name": "Wall socket 230 V / 50 Hz (type E)",
+  "role": "socket",
+  "notes": "A common Slovak type E socket with a protective pin.",
+  "sources": [],
+  "specs": { "Voltage": "230 V ~ 50 Hz", "Type": "E (CEE 7/5)" },
+  "physics": { "mains_v": 230, "mains_hz": 50, "anchors": { "plug": [0, -34, 0] } },
+  "materials": {
+    "white": { "color": "#eceae4", "roughness": 0.45 },
+    "black": { "color": "#151517", "roughness": 0.6 },
+    "brass": { "color": "#c9a44a", "metalness": 1.0, "roughness": 0.3 }
+  },
+  "groups": {
+    "body": [
+      { "type": "box", "size": [82, 9, 82], "at": [0, -4.5, 0], "radius": 3, "mat": "white" },
+      { "type": "cylinder", "r": 21, "h": 1, "axis": "y", "at": [0, -9.2, 0], "mat": "white" },
+      { "type": "cylinder", "r": 19, "h": 26, "axis": "y", "at": [0, -22, 0], "mat": "black" },
+      { "type": "cylinder", "r": 12, "h": 12, "axis": "y", "at": [0, -35, 0], "mat": "black" },
+      { "type": "cylinder", "r": 2.4, "h": 8, "axis": "y", "at": [0, -12, 27], "mat": "brass" }
+    ]
+  }
+}

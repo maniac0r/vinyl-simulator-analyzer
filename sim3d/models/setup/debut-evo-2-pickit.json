@@ -1,0 +1,17 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "setup",
+ "id": "debut-evo-2-pickit",
+ "name": "Pro-Ject Debut EVO 2 + Pick it MM EVO",
+ "default": false,
+ "calibrator": false,
+ "summary": "Debut EVO 2, 8.6″ carbon arm, Pick it MM EVO, 15 V DC adapter",
+ "slots": {
+  "turntable": "pro-ject-debut-evo-2",
+  "tonearm": "pro-ject-debut-evo-2-arm",
+  "headshell": "pro-ject-debut-integrated-headshell",
+  "cartridge": "pro-ject-pick-it-mm-evo",
+  "psu": "pro-ject-adapter-15v-dc",
+  "socket": "wall-socket-type-e"
+ }
+}

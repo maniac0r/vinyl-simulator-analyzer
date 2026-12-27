@@ -1,0 +1,17 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "setup",
+ "id": "technics-sl1200g-dl110",
+ "name": "Technics SL-1200G + Denon DL-110",
+ "default": true,
+ "calibrator": false,
+ "summary": "SL-1200G (direct drive, built-in power supply, cable to the wall socket), 230 mm S-shaped arm, standard headshell, Denon DL-110",
+ "slots": {
+  "turntable": "technics-sl-1200g",
+  "tonearm": "technics-sl-1200g-arm",
+  "headshell": "technics-sl-1200g-headshell",
+  "cartridge": "denon-dl-110",
+  "psu": "none",
+  "socket": "wall-socket-type-e"
+ }
+}

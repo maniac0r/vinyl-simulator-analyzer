@@ -1,0 +1,34 @@
+# Turntable 3D simulation. The settings are in the .env file (a template: .env.example), the procedure is in DOCKER.md.
+services:
+  sim3d:
+    build: .
+    image: turntable-sim3d:latest
+    container_name: turntable-sim3d
+    restart: unless-stopped
+    user: "${SIM3D_UID:-1000}:${SIM3D_GID:-1000}"
+    ports:
+      # by default only for nginx on the same machine; if the proxy is elsewhere, set SIM3D_BIND to the IP of this server
+      - "${SIM3D_BIND:-127.0.0.1}:${SIM3D_PORT:-8642}:8642"
+    environment:
+      VSA3D_ALLOWED_HOSTS: "${SIM3D_ALLOWED_HOSTS:-}"
+      # an optional password for publishing a NEW model (empty = anybody with access to the app can publish)
+      VSA3D_PUBLISH_PASSWORD: "${SIM3D_PUBLISH_PASSWORD:-}"
+      # 1 = when checking the origin of a write use X-Forwarded-Host (a proxy that changes Host, e.g. Apache without ProxyPreserveHost)
+      VSA3D_TRUST_FORWARDED_HOST: "${SIM3D_TRUST_FORWARDED_HOST:-}"
+    volumes:
+      # the calibrator measurements: history.json and setup.json (the app only reads them)
+      - "${SIM3D_DATA_DIR:-./data}:/data:ro"
+      # your additional or modified 3D models (*.json)
+      - "${SIM3D_MODELS_DIR:-./models-extra}:/models:ro"
+      # the models that users publish in the app with the "Publish on server" button (the only folder with WRITE access; separate from your
+      # models so that it can be backed up or cleaned separately). It must be writable for SIM3D_UID, see DOCKER.md.
+      - "${SIM3D_USER_MODELS_DIR:-./models-users}:/models-users"
+    read_only: true
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    logging:
+      driver: json-file
+      options:
+        max-size: "5m"
+        max-file: "3"

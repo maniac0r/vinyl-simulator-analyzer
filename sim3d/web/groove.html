@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stylus in the groove</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="groove">
+  <div class="gbar">
+    <label>Signal <select id="signal"></select></label>
+    <label id="freqBox" hidden>f <input type="range" id="freq" min="0" max="1000" step="1"> <b id="freqVal"></b></label>
+    <label id="levelBox" hidden>level <input type="range" id="level" step="0.5"> <b id="levelVal"></b></label>
+    <button id="play" class="primary">⏸ Pause</button>
+    <button id="stepB" title="step back (←)">◀</button>
+    <button id="stepF" title="step forward (→)">▶</button>
+    <label>speed <input type="range" id="speed" min="-1.7" max="1.3" step="0.05" value="0"> <b id="speedVal"></b></label>
+    <label>width of the side view <input type="range" id="span" min="0" max="1000" step="1" value="520"> <b id="spanVal"></b></label>
+    <label>front zoom <input type="range" id="zoom" min="24" max="110" step="1" value="46"></label>
+    <label title="the front view moves with the stylus"><input type="checkbox" id="follow"> follow the stylus</label>
+    <label id="followBox" hidden title="The groove matches the part of the custom file that is playing in the main window right now (in real time). Off: from the last position the groove scrolls slowly according to the speed slider."><input type="checkbox" id="followPlay" checked> follow playback</label>
+    <label><input type="checkbox" id="showForces" checked> forces</label>
+    <label><input type="checkbox" id="showIdeal" checked> ideal position</label>
+    <label><input type="checkbox" id="mirror"> mirror the side</label>
+    <span id="source" class="note"></span>
+  </div>
+  <div class="gviews">
+    <div class="gpanel"><h2>Front view <span class="note">(from the stylus toward the pivot: record center on the left, edge on the right)</span></h2><canvas id="front"></canvas></div>
+    <div class="gpanel"><h2 id="sideTitle">Side view <span class="note">(from the record edge: the groove runs to the left, the pivot is on the right)</span></h2><canvas id="side"></canvas></div>
+    <div class="gpanel gwide"><h2>Contact with the groove walls - magnifier at 1:1 scale <span class="note">(wall displacement along its normal; circle = stylus radius along the groove)</span></h2><canvas id="close3"></canvas></div>
+    <div class="gpanel gwide"><h2>Course over time <span class="note">(grey = groove, white = stylus; vertical line = now)</span></h2><canvas id="scope"></canvas></div>
+  </div>
+  <div class="gvals" id="vals"></div>
+  <p class="note" style="padding:0 12px 16px">The model is quasi-static: it includes the contact geometry, the stylus envelope (tracing), cantilever deflection, friction, skating, anti-skate and a stiffness derived from the stated tracking capability. It does not include stylus inertia, suspension damping or the elastic deformation of the vinyl over time. The stylus shape of the Hana Umami Blue is an assumption (the manufacturer does not state the radii).</p>
+  <script type="module" src="js/groove.js"></script>
+</body>
+</html>

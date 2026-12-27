@@ -1,0 +1,17 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "setup",
+ "id": "wilson-benesch-prime-meridian-graviton-tessellate",
+ "name": "Wilson Benesch Prime Meridian + GRAVITON Ti + Tessellate Ti-S",
+ "default": false,
+ "calibrator": false,
+ "summary": "Prime Meridian (OMEGA Drive, R1 Carbon Rack, cable from the ALPHA Drive to the wall socket), GRAVITON Ti 12″, integrated headshell, Tessellate Ti-S (sapphire, Micro Ridge 3 × 80 µm)",
+ "slots": {
+  "turntable": "wilson-benesch-prime-meridian",
+  "tonearm": "wilson-benesch-graviton-ti",
+  "headshell": "wilson-benesch-graviton-headshell",
+  "cartridge": "wilson-benesch-tessellate-ti-s",
+  "psu": "none",
+  "socket": "wall-socket-type-e"
+ }
+}

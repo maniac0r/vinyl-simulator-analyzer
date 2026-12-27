@@ -1,0 +1,444 @@
+{
+  "format": "vsa3d-model/1",
+  "category": "cartridge",
+  "id": "hana-umami-red",
+  "name": "Hana Umami Red (MC)",
+  "notes": "The same “Auricle” body as the Blue (according to the descriptions it was originally developed for the Red), so the dimensions are taken from the Blue drawing. The red urushi lacquer, an ebony wooden insert at the front, a boron cantilever, an SmCo magnet, 6 Ω and 10.5 g are from public descriptions and specifications. The exact shape and color of the insert, its logo and the other parameters (the output, tracking force, tracking, compliance, VTA, the stylus) are not verified - the model has the values as for the Blue.",
+  "sources": ["Hana Umami Blue - the drawing in the manual (the body dimensions)", "Hana Umami Red - public descriptions and specifications (the manufacturer, the retailers)"],
+  "specs": {
+    "Type": "MC, winding ≈ 6 Ω",
+    "Body": "the “Auricle” body (as the Blue), red urushi lacquer, an ebony insert at the front",
+    "Cantilever and stylus": "boron, nude MicroLine (as the Blue)",
+    "Magnet": "samarium-cobalt",
+    "Weight": "10,5 g",
+    "Other data (output, tracking force, tracking ability, compliance, separation)": "not verified - the model has the values as for the Blue"
+  },
+  "physics": {
+    "mass_g": 10.5,
+    "compliance": 10,
+    "vtfRec_g": 2.0,
+    "trackability_um": 70,
+    "separation_db": 30,
+    "vtaDeg": 20,
+    "sraDeg": 92,
+    "cantileverLen": 6.0,
+    "stylus": {"type": "microline", "r_scan_um": 2.5, "r_side_um": 75, "published": false},
+    "mount": {
+      "tip": [7.9, 0, -15.8],
+      "holeSpacing": 12.7,
+      "width": 17.4,
+      "length": 22.4
+    },
+    "suspension": [2.262, 0, -13.748]
+  },
+  "materials": {
+    "logo": {"color": "#5b80c0", "metalness": 0.2, "roughness": 0.4},
+    "gold": {"color": "#e3b44c", "metalness": 1.0, "roughness": 0.18},
+    "copper": {"color": "#b8704a", "metalness": 1.0, "roughness": 0.35},
+    "silver": {"color": "#c9ccd1", "metalness": 1.0, "roughness": 0.28},
+    "dark": {"color": "#0d0d10", "metalness": 0.2, "roughness": 0.6},
+    "black": {"color": "#17171a", "metalness": 0.1, "roughness": 0.45},
+    "boron": {"color": "#3a3a42", "metalness": 0.8, "roughness": 0.3},
+    "red": {"color": "#d0201b", "roughness": 0.45},
+    "white": {"color": "#eeeae0", "roughness": 0.45},
+    "green": {"color": "#17913f", "roughness": 0.45},
+    "pinblue": {"color": "#1d3fa8", "roughness": 0.45},
+    "diamond": {"color": "#bfe4ff", "metalness": 0.0, "roughness": 0.02, "clearcoat": 1.0, "opacity": 0.93},
+    "body": {"color": "#a30f19", "metalness": 0.35, "roughness": 0.18, "clearcoat": 1.0},
+    "bodydeep": {"color": "#3a0b10", "metalness": 0.5, "roughness": 0.4},
+    "inlay": {"color": "#1d1512", "metalness": 0.0, "roughness": 0.32, "clearcoat": 0.5},
+    "kanji": {"color": "#e4e6ea", "metalness": 0.5, "roughness": 0.35}
+  },
+  "groups": {
+    "body": [
+      {
+        "type": "wall",
+        "side": 1,
+        "mat": "body",
+        "inner": 4.05,
+        "outer": 8.7,
+        "top": [[-11, 0], [11.4, 0]],
+        "bottom": [[-11, -12.0], [-7.7, -12.27], [-4.35, -12.62], [-1.4, -13.3], [0.8, -13.75], [3.8, -14.4], [11.4, -12.26]],
+        "facets": {
+          "barrel": {"x": -0.66, "R": 25},
+          "front": {"from": 7.65, "slope": 0.435},
+          "topEdge": {"width": 0.6, "slope": 0.5},
+          "bottomEdge": {"width": 0.8, "slope": 2.2},
+          "taper": {"from": -5.13, "k": 0.0128}
+        },
+        "dish": {
+          "x": 0.24,
+          "top": -4.56,
+          "mid": -13.3,
+          "halfWidth": 6.25,
+          "skew": 0.058,
+          "flare": 0.0,
+          "depth": 2.8,
+          "soft": 0.04,
+          "round": 0.35
+        }
+      },
+      {
+        "type": "wall",
+        "side": -1,
+        "mat": "body",
+        "inner": 4.05,
+        "outer": 8.7,
+        "top": [[-11, 0], [11.4, 0]],
+        "bottom": [[-11, -12.0], [-7.7, -12.27], [-4.35, -12.62], [-1.4, -13.3], [0.8, -13.75], [3.8, -14.4], [11.4, -12.26]],
+        "facets": {
+          "barrel": {"x": -0.66, "R": 25},
+          "front": {"from": 7.65, "slope": 0.435},
+          "topEdge": {"width": 0.6, "slope": 0.5},
+          "bottomEdge": {"width": 0.8, "slope": 2.2},
+          "taper": {"from": -5.13, "k": 0.0128}
+        },
+        "dish": {
+          "x": 0.24,
+          "top": -4.56,
+          "mid": -13.3,
+          "halfWidth": 6.25,
+          "skew": 0.058,
+          "flare": 0.0,
+          "depth": 2.8,
+          "soft": 0.04,
+          "round": 0.35
+        }
+      },
+      {
+        "type": "box",
+        "name": "slotCap",
+        "mat": "body",
+        "size": [22.4, 8.1, 2.196],
+        "at": [0.2, 0, -1.102]
+      },
+      {
+        "type": "mesh",
+        "mat": "inlay",
+        "v": [
+          [8.6, 4.03, -2.2],
+          [8.6, 4.03, -12.4],
+          [11.4, 4.03, -2.2],
+          [12.07, 3.4, -2.85],
+          [11.4, 3.85, -12.4],
+          [8.6, -4.03, -2.2],
+          [8.6, -4.03, -12.4],
+          [11.4, -4.03, -2.2],
+          [12.07, -3.4, -2.85],
+          [11.4, -3.85, -12.4]
+        ],
+        "f": [
+          [2, 1, 0],
+          [4, 2, 3],
+          [4, 1, 2],
+          [7, 9, 8],
+          [7, 5, 6],
+          [7, 6, 9],
+          [6, 0, 1],
+          [6, 5, 0],
+          [4, 8, 9],
+          [4, 3, 8],
+          [4, 6, 1],
+          [4, 9, 6],
+          [7, 0, 5],
+          [7, 2, 0],
+          [7, 8, 3],
+          [7, 3, 2]
+        ]
+      },
+      {
+        "type": "text",
+        "text": "hana",
+        "size": [5.95, 3.3],
+        "weight": 400,
+        "at": [-7.1, 7.891, -2.65],
+        "rot": [0, 0, 14.45],
+        "face": "+y",
+        "color": "#e8ecf4"
+      },
+      {
+        "type": "extrude",
+        "plane": "xz",
+        "depth": 8.0,
+        "at": [0, 0, 0],
+        "mat": "bodydeep",
+        "outline": [[-10.6, -0.02], [10.5, -0.02], [10.5, -8.8], [-10.6, -8.8]]
+      },
+      {
+        "type": "cylinder",
+        "r": 1.25,
+        "h": 0.1,
+        "at": [0, 6.35, 0.02],
+        "mat": "dark"
+      },
+      {
+        "type": "cylinder",
+        "r": 1.25,
+        "h": 0.1,
+        "at": [0, -6.35, 0.02],
+        "mat": "dark"
+      },
+      {
+        "type": "box",
+        "size": [1.2, 8.7, 10.6],
+        "at": [-10.75, 0, -7.35],
+        "radius": 0.15,
+        "mat": "black"
+      },
+      {
+        "type": "cylinder",
+        "r": 1.15,
+        "h": 0.2,
+        "axis": "x",
+        "at": [-11.4, 0, -7.3],
+        "mat": "dark"
+      },
+      {
+        "type": "box",
+        "size": [0.12, 1.5, 0.28],
+        "at": [-11.52, 0, -7.3],
+        "mat": "silver"
+      },
+      {
+        "type": "box",
+        "size": [0.12, 0.28, 1.5],
+        "at": [-11.52, 0, -7.3],
+        "mat": "silver"
+      },
+      {
+        "type": "ring",
+        "r1": 0.55,
+        "r2": 1.05,
+        "h": 0.8,
+        "axis": "x",
+        "at": [-11.75, 2.3, -5.0],
+        "mat": "red"
+      },
+      {
+        "type": "cylinder",
+        "r": 0.62,
+        "h": 4.2,
+        "axis": "x",
+        "at": [-13.45, 2.3, -5.0],
+        "mat": "gold"
+      },
+      {
+        "type": "sphere",
+        "r": 0.62,
+        "scale": [0.8, 1, 1],
+        "at": [-15.55, 2.3, -5.0],
+        "mat": "gold"
+      },
+      {
+        "type": "ring",
+        "r1": 0.55,
+        "r2": 1.05,
+        "h": 0.8,
+        "axis": "x",
+        "at": [-11.75, -2.3, -5.0],
+        "mat": "white"
+      },
+      {
+        "type": "cylinder",
+        "r": 0.62,
+        "h": 4.2,
+        "axis": "x",
+        "at": [-13.45, -2.3, -5.0],
+        "mat": "gold"
+      },
+      {
+        "type": "sphere",
+        "r": 0.62,
+        "scale": [0.8, 1, 1],
+        "at": [-15.55, -2.3, -5.0],
+        "mat": "gold"
+      },
+      {
+        "type": "ring",
+        "r1": 0.55,
+        "r2": 1.05,
+        "h": 0.8,
+        "axis": "x",
+        "at": [-11.75, 2.3, -9.6],
+        "mat": "green"
+      },
+      {
+        "type": "cylinder",
+        "r": 0.62,
+        "h": 4.2,
+        "axis": "x",
+        "at": [-13.45, 2.3, -9.6],
+        "mat": "gold"
+      },
+      {
+        "type": "sphere",
+        "r": 0.62,
+        "scale": [0.8, 1, 1],
+        "at": [-15.55, 2.3, -9.6],
+        "mat": "gold"
+      },
+      {
+        "type": "ring",
+        "r1": 0.55,
+        "r2": 1.05,
+        "h": 0.8,
+        "axis": "x",
+        "at": [-11.75, -2.3, -9.6],
+        "mat": "pinblue"
+      },
+      {
+        "type": "cylinder",
+        "r": 0.62,
+        "h": 4.2,
+        "axis": "x",
+        "at": [-13.45, -2.3, -9.6],
+        "mat": "gold"
+      },
+      {
+        "type": "sphere",
+        "r": 0.62,
+        "scale": [0.8, 1, 1],
+        "at": [-15.55, -2.3, -9.6],
+        "mat": "gold"
+      },
+      {
+        "type": "box",
+        "size": [4.8, 5.6, 2.8],
+        "at": [-8.0, 0, -10.2],
+        "radius": 0.3,
+        "mat": "black"
+      },
+      {
+        "type": "cylinder",
+        "r": 1.3,
+        "h": 7.3,
+        "axis": "x",
+        "at": [-1.8, 0, -12.474],
+        "rot": [0, 17.411, 0],
+        "mat": "gold"
+      },
+      {
+        "type": "cylinder",
+        "r": 1.55,
+        "h": 1.1,
+        "axis": "x",
+        "at": [-5.0, 0, -11.471],
+        "rot": [0, 17.411, 0],
+        "mat": "gold"
+      },
+      {
+        "type": "ring",
+        "r1": 1.2,
+        "r2": 1.42,
+        "h": 0.25,
+        "axis": "x",
+        "at": [-3.7, 0, -11.878],
+        "rot": [0, 17.411, 0],
+        "mat": "dark"
+      },
+      {
+        "type": "box",
+        "size": [4.4, 0.9, 1.7],
+        "at": [-1.6, 1.7, -12.537],
+        "rot": [0, 17.411, 0],
+        "radius": 0.25,
+        "mat": "black"
+      },
+      {
+        "type": "box",
+        "size": [4.4, 0.9, 1.7],
+        "at": [-1.6, -1.7, -12.537],
+        "rot": [0, 17.411, 0],
+        "radius": 0.25,
+        "mat": "black"
+      },
+      {
+        "type": "cylinder",
+        "r": 0.45,
+        "h": 0.3,
+        "at": [-2.6, 0, -13.563],
+        "rot": [0, 17.411, 0],
+        "mat": "gold"
+      },
+      {
+        "type": "cylinder",
+        "r": 1.2,
+        "h": 0.6,
+        "axis": "x",
+        "at": [1.95, 0, -13.65],
+        "rot": [0, 17.411, 0],
+        "mat": "black"
+      },
+      {
+        "type": "torus",
+        "R": 0.56,
+        "r": 0.14,
+        "axis": "x",
+        "at": [2.55, 0, -13.838],
+        "rot": [0, 17.411, 0],
+        "mat": "copper"
+      },
+      {
+        "type": "torus",
+        "R": 0.56,
+        "r": 0.14,
+        "axis": "x",
+        "at": [2.8, 0, -13.917],
+        "rot": [0, 17.411, 0],
+        "mat": "copper"
+      },
+      {
+        "type": "torus",
+        "R": 0.56,
+        "r": 0.14,
+        "axis": "x",
+        "at": [3.05, 0, -13.995],
+        "rot": [0, 17.411, 0],
+        "mat": "copper"
+      },
+      {
+        "type": "torus",
+        "R": 0.56,
+        "r": 0.14,
+        "axis": "x",
+        "at": [3.3, 0, -14.074],
+        "rot": [0, 17.411, 0],
+        "mat": "copper"
+      },
+      {
+        "type": "extrude",
+        "plane": "yz",
+        "depth": 1.0,
+        "at": [4.2, 0, -14.356],
+        "rot": [0, 39, 0],
+        "bevel": 0.16,
+        "mat": "gold",
+        "outline": [[-1.5, 0], [-1.3, -0.45], [-0.75, -0.66], [0.75, -0.66], [1.3, -0.45], [1.5, 0], [1.9, 6.2], [-1.9, 6.2]],
+        "holes": [
+          {
+            "circle": [0, 0, 0.52]
+          }
+        ]
+      }
+    ],
+    "cantilever": [
+      {
+        "type": "tube",
+        "r": 0.14,
+        "mat": "boron",
+        "straight": true,
+        "points": [[0, 0, 0], [5.74, 0, -1.8]]
+      },
+      {
+        "type": "cylinder",
+        "r": 0.27,
+        "h": 0.75,
+        "axis": "x",
+        "at": [2.45, 0, -0.768],
+        "rot": [0, 17.411, 0],
+        "mat": "silver"
+      }
+    ],
+    "stylus": []
+  }
+}

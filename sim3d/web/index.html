@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Turntable 3D - setup simulation</title>
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <meta name="theme-color" content="#14161b">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+</head>
+<body class="main">
+  <header>
+    <h1><img class="logo" src="icon-64.png" alt="" width="26" height="26"><span id="langHost"></span></h1>
+    <div class="setupbox box-setup"><select id="setupSel" title="Ready-made setup: turntable + arm + headshell + cartridge + power supply. After a change the whole 3D model is redrawn."></select></div>
+    <div class="setupbox box-cart"><select id="cartSel" title="An alternative cartridge on the same turntable and arm. The overhang is kept (the arm is recalculated to the stylus), the arm height (VTA) is set in the controls. Data from the calibrator are not transferred to another cartridge."></select></div>
+    <div class="setupbox box-view"><select id="viewSel" title="View of the main window (more views are added with the buttons 1 / 2 / 3 at the bottom right of the 3D window)"></select></div>
+    <nav class="right">
+      <div class="audiobox" id="audioBox">
+        <button id="btnMute" title="Sound is off (default).">🔇 Sound</button>
+        <input type="range" id="audVol" min="0" max="100" value="60" title="Volume">
+        <button id="btnAudMore" class="audset" aria-haspopup="true" title="Sound mode, source, custom file (FLAC, WAV, MP3), sweeps, volume"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h9M18 7h2M4 17h3M12 17h8"/><circle cx="15.5" cy="7" r="2.5"/><circle cx="9.5" cy="17" r="2.5"/></svg><span>Sound settings</span></button>
+      </div>
+      <button id="btnDiagTheme" title="Drawing theme (Diagram)">☾</button>
+      <button id="btnGroove" class="primary">View into the groove ↗</button>
+      <div class="menuwrap">
+        <button id="btnMenu" aria-haspopup="true" aria-expanded="false" title="More actions: custom models, save and load state, reset to calibrator values, full screen">☰</button>
+        <div id="mainMenu" class="mainmenu" role="menu" hidden>
+          <button id="btnModels" role="menuitem" title="Upload a custom model of a turntable, arm, headshell or cartridge (created by an LLM according to the specification) and guides on how to get one">Custom models</button>
+          <button id="btnSave" role="menuitem" title="Saves the current parameters to a file">Save state</button>
+          <label class="mi" role="menuitem" title="Loads a saved state">Load<input type="file" id="fileLoad" accept=".json" hidden></label>
+          <button id="btnReset" role="menuitem" title="Restores the setting from the calibrator">Reset to calibrator values</button>
+          <button id="btnFullscreen" role="menuitem" hidden title="Full browser screen (Esc exits it)">Full screen</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <aside id="left">
+      <div class="drawhead"><b>Parameters</b><button class="drawclose" title="Close (Esc)">✕</button></div>
+      <div class="ltabs" id="leftTabs">
+        <button data-ltab="setup" class="active">Setup</button>
+        <button data-ltab="errors">Setup errors</button>
+        <button data-ltab="record">Record</button>
+      </div>
+      <div id="leftBody"></div>
+    </aside>
+    <section id="center">
+      <div id="stage">
+        <div id="view3d"></div>
+        <div id="hud"></div>
+        <div id="banner" hidden></div>
+        <div id="warppanel" hidden></div>
+        <div id="monitors">
+          <div class="mon" id="level">
+            <canvas id="bubble" width="132" height="132"></canvas>
+            <div id="levelText" class="montext"></div>
+          </div>
+          <div class="mon force"><canvas id="gH"></canvas><div class="montext" id="gHText"></div></div>
+          <div class="mon force"><canvas id="gV"></canvas><div class="montext" id="gVText"></div></div>
+          <button id="monToggle" title="Hide / show meters">▾</button>
+        </div>
+        <div id="viewCount">
+          <span class="note" title="Wheel / pinch (two fingers): smooth zoom, two fingers dragging move the view; at the Overview, Tonearm, Cartridge and Stylus levels it holds for a moment (not with Shift or Alt). Rotation also stops for a moment at the record level; keep dragging and it lets you pass below it.">ⓘ</span>
+          <button data-views="1" class="active">1</button><button data-views="2">2</button><button data-views="3">3</button>
+        </div>
+      </div>
+      <div id="transport">
+        <div class="tgroup">
+          <button id="btnDrop" class="primary" title="The lift lowers the needle onto the record and the arm starts tracking the groove">▶ Drop needle</button>
+          <button id="btnPause" title="Stops the whole simulation (space bar)">⏸ Pause</button>
+          <button id="btnCue">⤒ Raise</button>
+          <button id="btnMotor" title="Turns the platter motor off or on">■ Stop platter</button>
+          <div id="rBox"></div>
+          <button id="btnSimOpts" aria-haspopup="true" title="Start and advance: where to drop the needle, accelerated arm travel, slow-motion touchdown"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 9.5v4.4l3 1.9M9.5 3h5M12 3v3M18.6 6.4l1.4-1.4"/></svg></button>
+        </div>
+        <div class="tgroup">
+          <label><select id="signal" title="Track or reference signal cut into the groove"></select></label>
+          <label title="After the stylus is moved (radius slider, playback), the track above which the stylus is gets selected automatically; in the gap between tracks there is a silent groove. The reference signals do not change."><input type="checkbox" id="followTrack" checked> by stylus position</label>
+          <label id="freqBox" hidden><input type="range" id="freq" min="0" max="1000"><span id="freqVal"></span></label>
+          <label id="levelBox" hidden><input type="range" id="lvl" step="1"><span id="levelVal"></span></label>
+          <label title="Slowing down of the groove travel in 3D and in the force meters (e.g. 1,995× = the groove runs 1,995 times slower than in reality)">groove <input type="range" id="slow" min="2" max="5" step="0.05"> <span id="slowVal"></span></label>
+        </div>
+        <div class="tgroup status">
+          <span id="motorInfo" class="note" title="Real platter speed"></span>
+          <span id="playInfo" class="note"></span>
+        </div>
+        <div class="tgroup" id="audInfoBox">
+          <span id="audInfo" class="note" title="What the model is currently doing to the sound: channel level difference, crosstalk, second harmonic, groove tracking (ρ = deflection / cartridge capability), treble tilt from SRA, channel delay from zenith"></span>
+        </div>
+      </div>
+    </section>
+    <aside id="right">
+      <div class="drawhead"><b>Values and history</b><button class="drawclose" title="Close (Esc)">✕</button></div>
+      <div class="tabs">
+        <button data-tab="values" class="active">Values</button>
+        <button data-tab="history">Measurement history</button>
+        <button data-tab="setup">Setup</button>
+      </div>
+      <div id="tab-values" class="tab">
+        <div id="values"></div>
+        <div class="chartbox">
+          <div class="chartsel">
+            <button data-chart="tae" class="active">TAE(r)</button>
+            <button data-chart="azimuth">Azimuth(r)</button>
+            <button data-chart="sra">SRA(r)</button>
+            <button data-chart="H">Force H(r)</button>
+          </div>
+          <div class="refrow" title="Reference curve (yellow dashed): geometry from the manufacturer's manual or the standard geometry with the same effective arm length. It applies to the graphs and to the deviations from the ideal in the drawing.">
+            <label for="refSel">Reference</label>
+            <select id="refSel"></select>
+          </div>
+          <canvas id="chart"></canvas>
+          <div id="chartNote" class="note"></div>
+        </div>
+        <div id="pressBox" class="pressbox"><div class="sechead">Other…</div><div id="pressLine" class="pressline"></div></div>
+      </div>
+      <div id="tab-history" class="tab" hidden></div>
+      <div id="tab-setup" class="tab" hidden></div>
+    </aside>
+  </main>
+  <div id="error" hidden></div>
+  <div id="simPanel" hidden>
+    <div class="audhead"><b>Start and advance</b><button id="simPanelClose" title="Close (Esc)">✕</button></div>
+    <div class="audrow"><label>Drop needle <select id="startFrom" title="Where to drop the needle. After a signal is selected, the arm moves by itself above its track."><option value="here" selected>above the selected track</option><option value="lead">from the edge (r 146)</option></select></label></div>
+    <div class="audrow"><label>advance <select id="accel" title="Speed-up of the arm's advance toward the spindle (the record keeps turning at the real speed)"><option value="1">real</option><option value="10">×10</option><option value="60">×60</option><option value="300">×300</option></select></label></div>
+    <div class="audrow"><label>impact <select id="dropSlow"><option value="1">real time</option><option value="5" selected>5× slowed down</option><option value="20">20× slowed down</option></select></label></div>
+  </div>
+    <div id="audPanel" hidden>
+    <div class="audhead"><b>Sound</b><button id="audPanelClose" title="Close (Esc)">✕</button></div>
+    <div class="audrow"><b>Mode</b>
+      <select id="audMode" title="Original: the clean signal of the track. With defects: the same signal after passing through the setup (azimuth, zenith, SRA, tracking force, speed …)."><option value="defects">with defects</option><option value="original">original</option></select>
+      <select id="audExag" title="Defect amplification: ×1 is the real size (small deviations are barely audible), ×3 and ×10 emphasize them so that they can be heard."><option value="1">defects ×1 (real)</option><option value="3">defects ×3</option><option value="10">defects ×10</option></select>
+    </div>
+    <div class="audrow"><b>Source</b>
+      <label><input type="radio" name="audSrc" value="track" checked> track from the record (generated signal)</label>
+      <label><input type="radio" name="audSrc" value="file" disabled> custom file</label>
+    </div>
+    <div class="audrow">
+      <button id="audPick" title="FLAC, WAV, MP3, OGG … (depending on the browser). The file is not uploaded to the server; it is processed only here in the browser.">Choose file…</button>
+      <button id="audClear" disabled>Remove</button>
+      <input type="file" id="audFile" accept="audio/*,.flac" hidden>
+      <span id="audFileInfo" class="note">no file</span>
+    </div>
+    <div class="audrow">
+      <label title="The speed the recording is cut for: at this speed it plays at its original tempo and pitch. Set the turntable drive speed in the Drive section - at other speeds the recording plays faster and higher, or slower and lower."><span>recording cut for</span> <select id="audCutRpm"><option value="16.667">16⅔</option><option value="33.333" selected>33⅓</option><option value="45">45</option><option value="78">78</option></select> <span>rpm</span></label>
+    </div>
+    <div class="audrow">
+      <label title="Groove velocity at the loudest point of the piece. It determines how strongly distortion and tracking failure show up there. 10 cm/s is ordinary loud music, 20+ is already close to the limit."><input type="number" id="audCut" min="1" max="30" step="1" value="10"> cm/s peak velocity</label>
+      <label><input type="checkbox" id="audLoop" checked> repeat</label>
+    </div>
+    <div class="audrow"><b>Test LP</b>
+      <label title="Sweeps (ap6, ap7, or1, or2 …) play as on the record: a smooth pass through the frequencies, over and over. The ap11 level gradually rises. Off: a tone at the frequency from the slider sounds."><input type="checkbox" id="audAuto" checked> sweeps and level rise run on their own</label>
+    </div>
+    <div class="audrow">
+      <label title="Each track has a different electrical level (e.g. −24 dB tones are much quieter than 0 dB). On: all sound about equally loud."><input type="checkbox" id="audNorm" checked> equalize track loudness</label>
+    </div>
+    <p class="note audhint">The custom file becomes the only track of a custom record (its length matches the file). The needle lands about 0.75 s before the start, the sound plays from the stylus position, and the groove at the highest magnification is cut from the samples of the file. Slow motion and accelerated travel do not apply to the file; the sound is muted then.</p>
+    <p class="note audhint">The sound is computed by the model from the same numbers as the Δ panel in the drawing: azimuth changes balance and crosstalk, zenith the second harmonic and channel delay, SRA the treble tilt, tracking force with anti-skate the ability to track the groove, speed and eccentricity the pitch. It is an estimate, not a measurement; high frequencies at tracking failure are not modeled.</p>
+  </div>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,1196 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "turntable",
+ "id": "pro-ject-debut-evo-2",
+ "name": "Pro-Ject Debut EVO 2 (chassis and drive)",
+ "notes": "The chassis dimensions (415 × 320 mm), the platter diameter and the technical data are from the manufacturer's specification. The look (a walnut veneer, a black platter with a felt mat and a sub-platter, a dark slot around the sub-platter and the motor cut-out, 3 black feet with a rim, the chrome L-pins of the cover with hinges, a rear panel L ⏚ R with gold RCA, a power connector, a speed switch under the front edge) follows the pictures in the manual (pp. 2, 5, 7) and the product photographs. The heights (the platter ≈ 19 mm above the chassis, the feet ≈ 19 mm) and the layout are an estimate from the pictures. The belt runs from the motor to the rim of the sub-platter.",
+ "sources": [
+  "Pro-Ject Debut EVO 2 - Product Information (Pro-Ject, 2024)",
+  "Debut EVO2 brochure (project-audio.com)",
+  "Debut EVO 2 - User Guide (Pro-Ject, rev. 21.06.2024, the pictures pp. 2, 5, 7)",
+  "photographs of the product from the user (2026-12-06)"
+ ],
+ "specs": {
+  "Chassis (W × D × H)": "415 × 320 × 113 mm, 6 kg, MDF (8 layers of lacquer / veneer)",
+  "Platter": "Ø 300 mm, an aluminum casting (1.7 kg) with a TPE damping ring, a felt mat",
+  "Drive": "a DC motor, 1 belt to the sub-platter, an electronic 33/45 change",
+  "Speed": "33⅓ / 45, the deviation ±0.4 % / ±0.5 %, W&F ±0.16 % / ±0.14 %",
+  "Signal-to-noise ratio": "68 dB",
+  "Feet@@alt": "3 adjustable damped feet",
+  "Power supply": "an external adapter 15 V DC / 0.8 A"
+ },
+ "physics": {
+  "platterDiameter": 300,
+  "platterRadius": 150,
+  "platterMass_kg": 1.7,
+  "wf_pct": 0.16,
+  "speedTol_pct": 0.4,
+  "snr_db": 68,
+  "floorZ": -71.0,
+  "deckZ": -24.0,
+  "matThickness": 3.0,
+  "recordThickness": 2.0,
+  "tiltCenter": [
+   8.5,
+   0.0
+  ],
+  "drive": "belt-direct",
+  "hubRadius": 44,
+  "motorPulleyRadius": 7.0,
+  "motorCenters": [
+   [
+    -150.0,
+    80.0
+   ]
+  ],
+  "pivotAzimuthDeg": 30.0,
+  "platterHeight": 28.0,
+  "platterBaseHeight": 9.0,
+  "anchors": {
+   "dcIn": [
+    -65.5,
+    160.0,
+    -41.5
+   ]
+  },
+  "room": {
+   "socketX": 330
+  },
+  "view": {
+   "overview": {
+    "eye": [
+     -330.0,
+     -700.0,
+     400.0
+    ],
+    "target": [
+     45.0,
+     10.0,
+     -55.0
+    ]
+   },
+   "top": {
+    "target": [
+     60.0,
+     0.0,
+     -45.0
+    ],
+    "height": 860
+   }
+  },
+  "spin": {
+   "up33": 3,
+   "up45": 5,
+   "curve": "soft",
+   "stop": 8
+  }
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "rubber": {
+   "color": "#101012",
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "felt": {
+   "color": "#2b2b2e",
+   "metalness": 0.0,
+   "roughness": 1.0
+  },
+  "beltblack": {
+   "color": "#0c0c0d",
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "carbon": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#15161a",
+   "hi": "#5d616b",
+   "tile": 4.6,
+   "bump": 0.9,
+   "metalness": 0.25,
+   "roughness": 0.32,
+   "clearcoat": 1.0
+  },
+  "cwblack": {
+   "color": "#17171a",
+   "metalness": 0.55,
+   "roughness": 0.45
+  },
+  "thread": {
+   "color": "#e8e4d8",
+   "metalness": 0.0,
+   "roughness": 0.9
+  },
+  "white": {
+   "color": "#f2f2f2",
+   "roughness": 0.5
+  },
+  "blue": {
+   "color": "#1f4fd0",
+   "roughness": 0.5
+  },
+  "red": {
+   "color": "#c8231e",
+   "roughness": 0.5
+  },
+  "green": {
+   "color": "#1c8a3a",
+   "roughness": 0.5
+  },
+  "gold": {
+   "color": "#e0b24a",
+   "metalness": 1.0,
+   "roughness": 0.22
+  },
+  "mdf": {
+   "color": "#ffffff",
+   "texture": "wood",
+   "base": "#a06c3a",
+   "grain": "#5a381a",
+   "roughness": 0.32,
+   "clearcoat": 0.45,
+   "specular": 0.4
+  },
+  "platter": {
+   "color": "#1a1a1d",
+   "metalness": 0.5,
+   "roughness": 0.55
+  },
+  "acrylic": {
+   "color": "#eef2f3",
+   "metalness": 0.0,
+   "roughness": 0.5,
+   "clearcoat": 0.3,
+   "opacity": 0.74
+  },
+  "footblack": {
+   "color": "#141417",
+   "metalness": 0.2,
+   "roughness": 0.5
+  }
+ },
+ "groups": {
+  "plinth": [
+   {
+    "type": "box",
+    "size": [
+     415.0,
+     320.0,
+     28.0
+    ],
+    "radius": 2.0,
+    "mat": "mdf",
+    "at": [
+     8.5,
+     0.0,
+     -38.0
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -71.0
+     ],
+     [
+      16.4,
+      -71.0
+     ],
+     [
+      18.0,
+      -70.2
+     ],
+     [
+      18.0,
+      -67.4
+     ],
+     [
+      16.6,
+      -66.6
+     ],
+     [
+      15.2,
+      -66.2
+     ],
+     [
+      15.2,
+      -52.0
+     ],
+     [
+      0.0,
+      -52.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "footblack",
+    "at": [
+     -115.5,
+     -125.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 15.0,
+    "h": 0.8,
+    "segments": 48,
+    "mat": "rubber",
+    "at": [
+     -115.5,
+     -125.0,
+     -70.6
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -71.0
+     ],
+     [
+      16.4,
+      -71.0
+     ],
+     [
+      18.0,
+      -70.2
+     ],
+     [
+      18.0,
+      -67.4
+     ],
+     [
+      16.6,
+      -66.6
+     ],
+     [
+      15.2,
+      -66.2
+     ],
+     [
+      15.2,
+      -52.0
+     ],
+     [
+      0.0,
+      -52.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "footblack",
+    "at": [
+     132.5,
+     -125.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 15.0,
+    "h": 0.8,
+    "segments": 48,
+    "mat": "rubber",
+    "at": [
+     132.5,
+     -125.0,
+     -70.6
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -71.0
+     ],
+     [
+      16.4,
+      -71.0
+     ],
+     [
+      18.0,
+      -70.2
+     ],
+     [
+      18.0,
+      -67.4
+     ],
+     [
+      16.6,
+      -66.6
+     ],
+     [
+      15.2,
+      -66.2
+     ],
+     [
+      15.2,
+      -52.0
+     ],
+     [
+      0.0,
+      -52.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "footblack",
+    "at": [
+     4.5,
+     125.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 15.0,
+    "h": 0.8,
+    "segments": 48,
+    "mat": "rubber",
+    "at": [
+     4.5,
+     125.0,
+     -70.6
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     26.0,
+     9.0,
+     20.0
+    ],
+    "radius": 2.0,
+    "mat": "matblack",
+    "at": [
+     173.0,
+     164.5,
+     -40.5
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     3.2,
+     3.6
+    ],
+    "radius": 0.6,
+    "mat": "chrome",
+    "at": [
+     173.0,
+     164.5,
+     -29.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.7,
+    "h": 1.0,
+    "axis": "y",
+    "segments": 24,
+    "mat": "rubber",
+    "at": [
+     166.8,
+     169.4,
+     -45.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     4.4,
+     0.5,
+     0.8
+    ],
+    "mat": "footblack",
+    "at": [
+     166.8,
+     169.95,
+     -45.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.8,
+     0.5,
+     4.4
+    ],
+    "mat": "footblack",
+    "at": [
+     166.8,
+     169.95,
+     -45.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.7,
+    "h": 1.0,
+    "axis": "y",
+    "segments": 24,
+    "mat": "rubber",
+    "at": [
+     179.2,
+     169.4,
+     -45.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     4.4,
+     0.5,
+     0.8
+    ],
+    "mat": "footblack",
+    "at": [
+     179.2,
+     169.95,
+     -45.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.8,
+     0.5,
+     4.4
+    ],
+    "mat": "footblack",
+    "at": [
+     179.2,
+     169.95,
+     -45.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.8,
+    "h": 36.0,
+    "segments": 24,
+    "mat": "chrome",
+    "at": [
+     194.0,
+     154.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.8,
+    "h": 24.0,
+    "axis": "x",
+    "segments": 24,
+    "mat": "chrome",
+    "at": [
+     183.0,
+     160.9,
+     -30.0
+    ]
+   },
+   {
+    "type": "sphere",
+    "r": 2.8,
+    "mat": "chrome",
+    "at": [
+     194.0,
+     160.9,
+     -30.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     26.0,
+     9.0,
+     20.0
+    ],
+    "radius": 2.0,
+    "mat": "matblack",
+    "at": [
+     -156.0,
+     164.5,
+     -40.5
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     3.2,
+     3.6
+    ],
+    "radius": 0.6,
+    "mat": "chrome",
+    "at": [
+     -156.0,
+     164.5,
+     -29.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.7,
+    "h": 1.0,
+    "axis": "y",
+    "segments": 24,
+    "mat": "rubber",
+    "at": [
+     -162.2,
+     169.4,
+     -45.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     4.4,
+     0.5,
+     0.8
+    ],
+    "mat": "footblack",
+    "at": [
+     -162.2,
+     169.95,
+     -45.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.8,
+     0.5,
+     4.4
+    ],
+    "mat": "footblack",
+    "at": [
+     -162.2,
+     169.95,
+     -45.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.7,
+    "h": 1.0,
+    "axis": "y",
+    "segments": 24,
+    "mat": "rubber",
+    "at": [
+     -149.8,
+     169.4,
+     -45.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     4.4,
+     0.5,
+     0.8
+    ],
+    "mat": "footblack",
+    "at": [
+     -149.8,
+     169.95,
+     -45.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.8,
+     0.5,
+     4.4
+    ],
+    "mat": "footblack",
+    "at": [
+     -149.8,
+     169.95,
+     -45.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.8,
+    "h": 36.0,
+    "segments": 24,
+    "mat": "chrome",
+    "at": [
+     -177.0,
+     154.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.8,
+    "h": 24.0,
+    "axis": "x",
+    "segments": 24,
+    "mat": "chrome",
+    "at": [
+     -166.0,
+     160.9,
+     -30.0
+    ]
+   },
+   {
+    "type": "sphere",
+    "r": 2.8,
+    "mat": "chrome",
+    "at": [
+     -177.0,
+     160.9,
+     -30.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     94.0,
+     3.2,
+     25.0
+    ],
+    "radius": 2.5,
+    "mat": "matblack",
+    "at": [
+     107.5,
+     160.6,
+     -41.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 8.2,
+    "h": 1.4,
+    "axis": "y",
+    "segments": 40,
+    "mat": "gold",
+    "at": [
+     126.1,
+     163.0,
+     -42.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 6.2,
+    "h": 7.0,
+    "axis": "y",
+    "segments": 36,
+    "mat": "gold",
+    "at": [
+     126.1,
+     166.2,
+     -42.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 3.4,
+    "r2": 4.4,
+    "h": 1.0,
+    "axis": "y",
+    "segments": 28,
+    "mat": "brushed",
+    "at": [
+     126.1,
+     169.8,
+     -42.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.4,
+    "h": 1.0,
+    "axis": "y",
+    "segments": 28,
+    "mat": "rubber",
+    "at": [
+     126.1,
+     169.6,
+     -42.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.3,
+    "h": 3.2,
+    "axis": "y",
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     126.1,
+     170.4,
+     -42.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "L",
+    "size": [
+     5.2,
+     5.2
+    ],
+    "color": "#f2f2f2",
+    "face": "+y",
+    "weight": 700,
+    "at": [
+     127.3,
+     162.25,
+     -31.8
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 8.2,
+    "h": 1.4,
+    "axis": "y",
+    "segments": 40,
+    "mat": "gold",
+    "at": [
+     89.9,
+     163.0,
+     -42.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 6.2,
+    "h": 7.0,
+    "axis": "y",
+    "segments": 36,
+    "mat": "gold",
+    "at": [
+     89.9,
+     166.2,
+     -42.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 3.4,
+    "r2": 4.4,
+    "h": 1.0,
+    "axis": "y",
+    "segments": 28,
+    "mat": "brushed",
+    "at": [
+     89.9,
+     169.8,
+     -42.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.4,
+    "h": 1.0,
+    "axis": "y",
+    "segments": 28,
+    "mat": "rubber",
+    "at": [
+     89.9,
+     169.6,
+     -42.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.3,
+    "h": 3.2,
+    "axis": "y",
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     89.9,
+     170.4,
+     -42.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "R",
+    "size": [
+     5.2,
+     5.2
+    ],
+    "color": "#f2f2f2",
+    "face": "+y",
+    "weight": 700,
+    "at": [
+     88.7,
+     162.25,
+     -31.8
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.6,
+    "h": 5.0,
+    "axis": "y",
+    "segments": 20,
+    "mat": "footblack",
+    "at": [
+     110.0,
+     164.6,
+     -49.8
+    ]
+   },
+   {
+    "type": "knurl",
+    "r": 3.4,
+    "h": 4.2,
+    "n": 24,
+    "depth": 0.3,
+    "axis": "y",
+    "mat": "brushed",
+    "at": [
+     110.0,
+     168.8,
+     -49.8
+    ]
+   },
+   {
+    "type": "text",
+    "text": "⏚",
+    "size": [
+     4.6,
+     4.6
+    ],
+    "color": "#f2f2f2",
+    "face": "+y",
+    "weight": 500,
+    "at": [
+     110.0,
+     162.25,
+     -36.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 6.4,
+    "h": 2.6,
+    "axis": "y",
+    "segments": 36,
+    "mat": "matblack",
+    "at": [
+     -65.5,
+     161.3,
+     -41.5
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.9,
+    "h": 2.8,
+    "axis": "y",
+    "segments": 28,
+    "mat": "rubber",
+    "at": [
+     -65.5,
+     161.4,
+     -41.5
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.3,
+    "h": 2.2,
+    "axis": "y",
+    "segments": 16,
+    "mat": "chrome",
+    "at": [
+     -65.5,
+     161.2,
+     -41.5
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     12.0,
+     1.2,
+     10.5
+    ],
+    "radius": 1.2,
+    "mat": "footblack",
+    "at": [
+     -80.5,
+     160.2,
+     -41.5
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     16.0,
+     12.0,
+     4.5
+    ],
+    "radius": 1.2,
+    "mat": "matblack",
+    "at": [
+     -169.5,
+     -148.0,
+     -54.25
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     7.0,
+     6.0,
+     5.5
+    ],
+    "radius": 1.0,
+    "mat": "matblack",
+    "at": [
+     -168.0,
+     -148.0,
+     -58.9
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 146.0,
+    "r2": 150.6,
+    "h": 0.24,
+    "segments": 160,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     -23.88
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.5,
+    "h": 1.0,
+    "segments": 16,
+    "mat": "rubber",
+    "at": [
+     -139.175,
+     86.25,
+     -22.8
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.5,
+    "h": 1.0,
+    "segments": 16,
+    "mat": "rubber",
+    "at": [
+     -160.825,
+     86.25,
+     -22.8
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.5,
+    "h": 1.0,
+    "segments": 16,
+    "mat": "rubber",
+    "at": [
+     -150.0,
+     67.5,
+     -22.8
+    ]
+   }
+  ],
+  "motor": [
+   {
+    "type": "cylinder",
+    "r": 21.5,
+    "h": 0.24,
+    "segments": 64,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     -23.88
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 17.0,
+    "h": 5.0,
+    "segments": 64,
+    "mat": "footblack",
+    "at": [
+     0.0,
+     0.0,
+     -25.5
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 12.0,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     -23.5
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 7.0,
+    "r2": 8.2,
+    "h": 1.2,
+    "mat": "brushed",
+    "at": [
+     0.0,
+     0.0,
+     -17.3
+    ]
+   }
+  ],
+  "belts": [
+   {
+    "type": "belt",
+    "a": [
+     -150.0,
+     80.0,
+     7.0
+    ],
+    "b": [
+     0.0,
+     0.0,
+     146.4
+    ],
+    "z": -23.5,
+    "h": 5.0,
+    "t": 0.7,
+    "mat": "beltblack"
+   }
+  ],
+  "platter": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      4.0,
+      -33.0
+     ],
+     [
+      44.0,
+      -33.0
+     ],
+     [
+      44.0,
+      -28.5
+     ],
+     [
+      146.0,
+      -28.5
+     ],
+     [
+      146.0,
+      -20.6
+     ],
+     [
+      150.0,
+      -21.0
+     ],
+     [
+      150.0,
+      -8.0
+     ],
+     [
+      147.6,
+      -5.0
+     ],
+     [
+      4.0,
+      -5.0
+     ]
+    ],
+    "segments": 160,
+    "mat": "platter",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "mat": [
+   {
+    "type": "ring",
+    "r1": 4.0,
+    "r2": 146.0,
+    "h": 3.0,
+    "mat": "felt",
+    "at": [
+     0.0,
+     0.0,
+     -3.5
+    ]
+   }
+  ],
+  "spindle": [
+   {
+    "type": "cylinder",
+    "r": 3.5,
+    "h": 11.0,
+    "mat": "brushed",
+    "at": [
+     0.0,
+     0.0,
+     0.5
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 2.2,
+    "r2": 3.5,
+    "h": 0.5,
+    "mat": "polished",
+    "at": [
+     0.0,
+     0.0,
+     5.8
+    ]
+   }
+  ]
+ }
+}

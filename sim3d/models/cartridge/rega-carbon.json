@@ -1,0 +1,467 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "cartridge",
+ "id": "rega-carbon",
+ "name": "Rega Carbon",
+ "notes": "The Rega Carbon MM cartridge: a conical (spherical) bonded diamond, a carbon cantilever, a replaceable stylus unit, the output 2.5 mV at 1 kHz, the tracking force 2 - 3 g, the weight 5.0 g, the load 47 kΩ, black or white, the standard two-screw mounting (½″) are from the data of Rega and the retailers. The compliance (12 µm/mN), the stylus radius (15 µm), the cantilever length (5.2 mm), VTA (20°), SRA, the tracking ability and the separation (25 dB) are an estimate; the body shape too. On the Rega 3-point plate only the rear two screws are used (the front hole stays empty). The stylus is bonded (a small diamond on a metal pin).",
+ "sources": [
+  "rega.co.uk - Carbon (the technical data)",
+  "retailers - Rega Carbon MM"
+ ],
+ "specs": {
+  "Type": "MM, the standard 2-screw mounting (½″), a replaceable stylus unit",
+  "Stylus": "conical (spherical), bonded",
+  "Cantilever": "carbon",
+  "Weight": "5,0 g",
+  "Tracking force": "2 - 3 g",
+  "Compliance": "the manufacturer does not state - an estimate 12 µm/mN",
+  "Output": "2.5 mV at 1 kHz",
+  "Load@@load": "47 kΩ",
+  "Channel separation": "an estimate 25 dB"
+ },
+ "physics": {
+  "mass_g": 5.0,
+  "compliance": 12.0,
+  "vtfRec_g": 2.5,
+  "trackability_um": 70,
+  "separation_db": 25,
+  "vtaDeg": 20.0,
+  "sraDeg": 92,
+  "cantileverLen": 5.2,
+  "stylus": {
+   "type": "spherical",
+   "form": "spherical",
+   "mounting": "bonded",
+   "r_scan_um": 15.0,
+   "r_side_um": 15.0,
+   "published": false,
+   "shank_w_um": 100,
+   "shank_d_um": 100,
+   "shank_len_um": 220,
+   "shank_published": false
+  },
+  "mount": {
+   "tip": [
+    9.5,
+    0.0,
+    -18.0
+   ],
+   "holeSpacing": 12.7,
+   "width": 17.0,
+   "length": 22.0
+  },
+  "suspension": [
+   4.614,
+   0.0,
+   -16.221
+  ]
+ },
+ "materials": {
+  "abs": {
+   "color": "#17171a",
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "carbonfibre": {
+   "color": "#1b1c20",
+   "metalness": 0.3,
+   "roughness": 0.35
+  },
+  "gold": {
+   "color": "#e3b44c",
+   "metalness": 1.0,
+   "roughness": 0.18
+  },
+  "silver": {
+   "color": "#c9ccd1",
+   "metalness": 1.0,
+   "roughness": 0.28
+  },
+  "unit": {
+   "color": "#d7d9dd",
+   "metalness": 0.15,
+   "roughness": 0.45
+  }
+ },
+ "groups": {
+  "body": [
+   {
+    "type": "mesh",
+    "v": [
+     [
+      -14.5,
+      -8.5,
+      0.0
+     ],
+     [
+      -14.5,
+      8.5,
+      0.0
+     ],
+     [
+      7.0,
+      -8.5,
+      0.0
+     ],
+     [
+      7.0,
+      8.5,
+      0.0
+     ],
+     [
+      -13.5,
+      -7.5,
+      -13.0
+     ],
+     [
+      -13.5,
+      7.5,
+      -13.0
+     ],
+     [
+      6.0,
+      -7.5,
+      -13.0
+     ],
+     [
+      6.0,
+      7.5,
+      -13.0
+     ]
+    ],
+    "f": [
+     [
+      3,
+      1,
+      0
+     ],
+     [
+      3,
+      0,
+      2
+     ],
+     [
+      6,
+      2,
+      0
+     ],
+     [
+      6,
+      0,
+      4
+     ],
+     [
+      6,
+      3,
+      2
+     ],
+     [
+      6,
+      7,
+      3
+     ],
+     [
+      5,
+      0,
+      1
+     ],
+     [
+      5,
+      4,
+      0
+     ],
+     [
+      5,
+      1,
+      3
+     ],
+     [
+      5,
+      3,
+      7
+     ],
+     [
+      5,
+      6,
+      4
+     ],
+     [
+      5,
+      7,
+      6
+     ]
+    ],
+    "mat": "abs",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "mesh",
+    "v": [
+     [
+      2.4,
+      -5.0,
+      -12.6
+     ],
+     [
+      2.4,
+      5.0,
+      -12.6
+     ],
+     [
+      7.6,
+      -5.0,
+      -12.6
+     ],
+     [
+      7.6,
+      5.0,
+      -12.6
+     ],
+     [
+      2.8,
+      -4.6,
+      -17.0
+     ],
+     [
+      2.8,
+      4.6,
+      -17.0
+     ],
+     [
+      7.2,
+      -4.6,
+      -17.0
+     ],
+     [
+      7.2,
+      4.6,
+      -17.0
+     ]
+    ],
+    "f": [
+     [
+      3,
+      1,
+      0
+     ],
+     [
+      3,
+      0,
+      2
+     ],
+     [
+      6,
+      2,
+      0
+     ],
+     [
+      6,
+      0,
+      4
+     ],
+     [
+      6,
+      3,
+      2
+     ],
+     [
+      6,
+      7,
+      3
+     ],
+     [
+      5,
+      0,
+      1
+     ],
+     [
+      5,
+      4,
+      0
+     ],
+     [
+      5,
+      1,
+      3
+     ],
+     [
+      5,
+      3,
+      7
+     ],
+     [
+      5,
+      6,
+      4
+     ],
+     [
+      5,
+      7,
+      6
+     ]
+    ],
+    "mat": "unit",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     10.0,
+     17.2,
+     0.5
+    ],
+    "radius": 0.2,
+    "mat": "abs",
+    "at": [
+     -6.0,
+     0.0,
+     -0.3
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Carbon",
+    "size": [
+     8.0,
+     2.4
+    ],
+    "color": "#d3d4d8",
+    "face": "+y",
+    "weight": 700,
+    "at": [
+     -4.0,
+     8.55,
+     -6.5
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Carbon",
+    "size": [
+     8.0,
+     2.4
+    ],
+    "color": "#d3d4d8",
+    "face": "-y",
+    "weight": 700,
+    "at": [
+     -4.0,
+     -8.55,
+     -6.5
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 3.4,
+    "axis": "x",
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -16.2,
+     2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 3.4,
+    "axis": "x",
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -16.2,
+     -2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 3.4,
+    "axis": "x",
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -16.2,
+     2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 3.4,
+    "axis": "x",
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -16.2,
+     -2.54,
+     -7.9
+    ]
+   }
+  ],
+  "cantilever": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      4.986,
+      0.0,
+      -1.279
+     ]
+    ],
+    "r": 0.22,
+    "straight": true,
+    "caps": true,
+    "mat": "carbonfibre"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.27,
+    "h": 0.75,
+    "axis": "x",
+    "mat": "silver",
+    "at": [
+     2.094,
+     0.0,
+     -0.537
+    ],
+    "rot": [
+     0.0,
+     14.387,
+     0.0
+    ]
+   }
+  ],
+  "stylus": [
+   {
+    "type": "cylinder",
+    "r": 0.045,
+    "h": 0.26,
+    "mat": "silver",
+    "at": [
+     0.0,
+     0.0,
+     0.3
+    ],
+    "name": "stylusPin"
+   }
+  ]
+ }
+}

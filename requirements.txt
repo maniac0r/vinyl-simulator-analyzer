@@ -1,0 +1,6 @@
+numpy>=1.24
+scipy>=1.10
+matplotlib>=3.7
+soundfile>=0.12
+pypdf>=4.0
+sounddevice>=0.4.6   # the recording module (PortAudio); optional - without it everything works except recording from an ADC

@@ -1,0 +1,17 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "setup",
+ "id": "xpression-iii-2m-black",
+ "name": "Pro-Ject Xpression III + Ortofon 2M Black",
+ "default": false,
+ "calibrator": false,
+ "summary": "Xpression III, 8.6″ carbon arm, Ortofon 2M Black (Shibata), 16 V AC adapter",
+ "slots": {
+  "turntable": "pro-ject-xpression-iii",
+  "tonearm": "pro-ject-xpression-iii-arm",
+  "headshell": "pro-ject-xpression-aluminium-headshell",
+  "cartridge": "ortofon-2m-black",
+  "psu": "pro-ject-adapter-16v-ac",
+  "socket": "wall-socket-type-e"
+ }
+}

@@ -1,0 +1,1351 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "turntable",
+ "id": "technics-sl-dl1",
+ "name": "Technics SL-DL1",
+ "notes": "The dimensions 430 × 88 × 350 mm (w × h × d), the platter Ø 312 mm, a direct drive (a brushless motor, the B.F.G. servo), 33⅓ / 45 rpm with a fine adjustment ±10 %, W&F 0.025 % WRMS (JIS), the signal-to-noise ratio 78 dB (IEC 98A) and the weight 7.1 kg are from the Technics specification (audio-database.com, the label on the rear wall). The SL-DL1 (1981) is a fully automatic turntable with a linear-tracking arm: the arm hangs from a carriage in a guide rail in the rear box above the rear edge of the platter, the stylus moves along a straight line through the spindle and the arm stays perpendicular to the groove. The shape follows photographs (the black version): a low cabinet with round feet, a front strip of buttons (power, 33, 45, pitch adj, repeat, cueing, start, stop) right in front of the platter, a smoked acrylic cover and a taller rear box with a rail and a scale for the record sizes 30 / 25 / 17 cm. The heights, the depth of the rear box, the spindle position and the button layout are an estimate from photographs; the platter has a rubber surface with concentric ribs (the mat is part of the platter).",
+ "sources": [
+  "audio-database.com - Technics SL-DL1 (the specification)",
+  "photographs of the product from the user (2026-12-21)",
+  "Technics SL-DL1 service manual (previews)"
+ ],
+ "specs": {
+  "Chassis (W × H × D)": "430 × 88 × 350 mm, 7,1 kg",
+  "Drive": "direct (a brushless DC motor, the B.F.G. servo), 33⅓ / 45 rpm, fine ±10 %",
+  "Platter": "Ø 312 mm, an aluminum casting with a rubber surface",
+  "Wow & flutter": "0.025 % WRMS (JIS C5521); 0.012 % the rotating part alone",
+  "Signal-to-noise ratio": "78 dB (IEC 98A)",
+  "Power supply": "mains, 17 - 18 W (the label: 110-120 / 220-240 V, 50 or 60 Hz)",
+  "Tonearm": "linear-tracking (a carriage on a rail), the effective length 105 mm - see the arm model"
+ },
+ "physics": {
+  "platterDiameter": 312,
+  "platterRadius": 156,
+  "wf_pct": 0.025,
+  "snr_db": 78,
+  "floorZ": -51.0,
+  "deckZ": -9.0,
+  "matThickness": 2.0,
+  "matFixed": true,
+  "recordThickness": 2.0,
+  "tiltCenter": [
+   0.0,
+   -9.0
+  ],
+  "drive": "direct",
+  "pivotAzimuthDeg": 0.0,
+  "anchors": {
+   "acIn": [
+    95.0,
+    168.0,
+    -27.0
+   ]
+  },
+  "room": {
+   "socketX": 300
+  },
+  "view": {
+   "overview": {
+    "eye": [
+     -430.0,
+     -780.0,
+     430.0
+    ],
+    "target": [
+     0.0,
+     10.0,
+     -5.0
+    ]
+   },
+   "top": {
+    "target": [
+     0.0,
+     0.0,
+     -5.0
+    ],
+    "height": 820
+   }
+  },
+  "spin": {
+   "up33": 1.0,
+   "up45": 1.4,
+   "curve": "linear",
+   "stop": 4.0
+  },
+  "controls": {
+   "buttons": [
+    {
+     "names": [
+      "btnStart",
+      "txtStart"
+     ],
+     "press": 1.6,
+     "when": "running"
+    },
+    {
+     "names": [
+      "btn33",
+      "txt33"
+     ],
+     "press": 1.4,
+     "when": "rpm33"
+    },
+    {
+     "names": [
+      "btn45",
+      "txt45"
+     ],
+     "press": 1.4,
+     "when": "rpm45"
+    }
+   ],
+   "leds": [
+    {
+     "name": "led33",
+     "on": "ledgreen",
+     "off": "ledoff",
+     "when": "rpm33"
+    },
+    {
+     "name": "led45",
+     "on": "ledgreen",
+     "off": "ledoff",
+     "when": "rpm45"
+    }
+   ]
+  }
+ },
+ "materials": {
+  "body": {
+   "color": "#1b1b1e",
+   "metalness": 0.2,
+   "roughness": 0.55
+  },
+  "topplate": {
+   "color": "#232327",
+   "metalness": 0.25,
+   "roughness": 0.5
+  },
+  "frame": {
+   "color": "#0f0f11",
+   "metalness": 0.2,
+   "roughness": 0.35,
+   "clearcoat": 0.5
+  },
+  "boxtop": {
+   "color": "#131315",
+   "metalness": 0.25,
+   "roughness": 0.42,
+   "clearcoat": 0.3
+  },
+  "smoke": {
+   "color": "#3a4048",
+   "metalness": 0.0,
+   "roughness": 0.04,
+   "clearcoat": 1.0,
+   "opacity": 0.2
+  },
+  "matblack": {
+   "color": "#0d0d0f",
+   "metalness": 0.1,
+   "roughness": 0.75
+  },
+  "btngrey": {
+   "color": "#7b7e85",
+   "metalness": 0.4,
+   "roughness": 0.45,
+   "clearcoat": 0.3
+  },
+  "btndark": {
+   "color": "#34353a",
+   "metalness": 0.3,
+   "roughness": 0.5
+  },
+  "alu": {
+   "color": "#c3c6cb",
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "polished": {
+   "color": "#e2e5e9",
+   "metalness": 1.0,
+   "roughness": 0.14
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "silverdark": {
+   "color": "#8e939b",
+   "metalness": 0.9,
+   "roughness": 0.4
+  },
+  "platter": {
+   "color": "#b6b9be",
+   "metalness": 0.95,
+   "roughness": 0.38
+  },
+  "rubber": {
+   "color": "#121214",
+   "metalness": 0.0,
+   "roughness": 0.92
+  },
+  "footrubber": {
+   "color": "#141416",
+   "metalness": 0.0,
+   "roughness": 0.8
+  },
+  "white": {
+   "color": "#ecebe6",
+   "roughness": 0.5
+  },
+  "ledgreen": {
+   "color": "#8cf0a8",
+   "emissive": "#22d65c",
+   "roughness": 0.4
+  },
+  "ledoff": {
+   "color": "#0f2a18",
+   "roughness": 0.5
+  },
+  "ledred": {
+   "color": "#ff8a80",
+   "emissive": "#ff2a1a",
+   "roughness": 0.4
+  },
+  "ledredoff": {
+   "color": "#2a0f0d",
+   "roughness": 0.5
+  },
+  "carriage": {
+   "color": "#202125",
+   "metalness": 0.3,
+   "roughness": 0.45
+  },
+  "tubegrey": {
+   "color": "#a3a7ad",
+   "metalness": 0.85,
+   "roughness": 0.5
+  }
+ },
+ "groups": {
+  "plinth": [
+   {
+    "type": "box",
+    "size": [
+     430.0,
+     350.0,
+     36.0
+    ],
+    "mat": "body",
+    "at": [
+     0,
+     -9.0,
+     -27.0
+    ],
+    "radius": 3.0
+   },
+   {
+    "type": "box",
+    "size": [
+     426.0,
+     346.0,
+     1.0
+    ],
+    "mat": "topplate",
+    "at": [
+     0,
+     -9.0,
+     -9.5
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 156.4,
+    "r2": 160.0,
+    "h": 0.4,
+    "segments": 160,
+    "mat": "matblack",
+    "at": [
+     0,
+     0,
+     -8.9
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     430.0,
+     16.0,
+     46.0
+    ],
+    "mat": "frame",
+    "at": [
+     0,
+     158.0,
+     14.0
+    ],
+    "radius": 1.5
+   },
+   {
+    "type": "box",
+    "size": [
+     14.0,
+     74.0,
+     46.0
+    ],
+    "mat": "frame",
+    "at": [
+     -208.0,
+     129.0,
+     14.0
+    ],
+    "radius": 1.5
+   },
+   {
+    "type": "box",
+    "size": [
+     14.0,
+     74.0,
+     46.0
+    ],
+    "mat": "frame",
+    "at": [
+     208.0,
+     129.0,
+     14.0
+    ],
+    "radius": 1.5
+   },
+   {
+    "type": "box",
+    "size": [
+     402.0,
+     74.0,
+     8.0
+    ],
+    "mat": "boxtop",
+    "at": [
+     0,
+     129.0,
+     33.0
+    ],
+    "radius": 1.0
+   },
+   {
+    "type": "box",
+    "size": [
+     402.0,
+     74.0,
+     2.0
+    ],
+    "mat": "frame",
+    "at": [
+     0,
+     129.0,
+     10.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.2,
+    "h": 380.0,
+    "segments": 24,
+    "mat": "alu",
+    "at": [
+     5.0,
+     118.0,
+     22.0
+    ],
+    "axis": "x"
+   },
+   {
+    "type": "box",
+    "size": [
+     380.0,
+     3.0,
+     3.0
+    ],
+    "mat": "silverdark",
+    "at": [
+     5.0,
+     118.0,
+     13.5
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     380.0,
+     2.0,
+     16.0
+    ],
+    "mat": "btndark",
+    "at": [
+     5.0,
+     148.0,
+     19.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     426.0,
+     252.0,
+     1.6
+    ],
+    "mat": "smoke",
+    "at": [
+     0,
+     -34.0,
+     25.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     3.0,
+     252.0,
+     35.6
+    ],
+    "mat": "frame",
+    "at": [
+     -213.5,
+     -34.0,
+     8.8
+    ],
+    "radius": 0.8
+   },
+   {
+    "type": "box",
+    "size": [
+     3.0,
+     252.0,
+     35.6
+    ],
+    "mat": "frame",
+    "at": [
+     213.5,
+     -34.0,
+     8.8
+    ],
+    "radius": 0.8
+   },
+   {
+    "type": "box",
+    "size": [
+     430.0,
+     3.0,
+     12.0
+    ],
+    "mat": "frame",
+    "at": [
+     0,
+     -158.5,
+     20.6
+    ],
+    "radius": 0.8
+   },
+   {
+    "type": "cylinder",
+    "r": 16.0,
+    "h": 6.0,
+    "segments": 40,
+    "mat": "footrubber",
+    "at": [
+     -185.0,
+     -150.0,
+     -48.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 16.0,
+    "h": 6.0,
+    "segments": 40,
+    "mat": "footrubber",
+    "at": [
+     185.0,
+     -150.0,
+     -48.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 16.0,
+    "h": 6.0,
+    "segments": 40,
+    "mat": "footrubber",
+    "at": [
+     -185.0,
+     130.0,
+     -48.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 16.0,
+    "h": 6.0,
+    "segments": 40,
+    "mat": "footrubber",
+    "at": [
+     185.0,
+     130.0,
+     -48.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     34.0,
+     12.0,
+     2.6
+    ],
+    "mat": "btngrey",
+    "at": [
+     -170.0,
+     -172.5,
+     -7.7
+    ],
+    "radius": 1.0,
+    "name": "btnPower"
+   },
+   {
+    "type": "text",
+    "text": "power",
+    "size": [
+     14.0,
+     3.0
+    ],
+    "color": "#9a9ca2",
+    "weight": 500,
+    "at": [
+     -170.0,
+     -180.8,
+     -8.95
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     20.0,
+     12.0,
+     2.6
+    ],
+    "mat": "btngrey",
+    "at": [
+     -128.0,
+     -172.5,
+     -7.7
+    ],
+    "radius": 1.0,
+    "name": "btn33"
+   },
+   {
+    "type": "text",
+    "text": "33",
+    "size": [
+     6.0,
+     3.6
+    ],
+    "color": "#9a9ca2",
+    "weight": 600,
+    "at": [
+     -128.0,
+     -180.8,
+     -8.95
+    ],
+    "name": "txt33"
+   },
+   {
+    "type": "box",
+    "size": [
+     5.0,
+     2.0,
+     0.6
+    ],
+    "mat": "ledoff",
+    "at": [
+     -128.0,
+     -183.0,
+     -8.9
+    ],
+    "name": "led33"
+   },
+   {
+    "type": "box",
+    "size": [
+     20.0,
+     12.0,
+     2.6
+    ],
+    "mat": "btngrey",
+    "at": [
+     -102.0,
+     -172.5,
+     -7.7
+    ],
+    "radius": 1.0,
+    "name": "btn45"
+   },
+   {
+    "type": "text",
+    "text": "45",
+    "size": [
+     6.0,
+     3.6
+    ],
+    "color": "#9a9ca2",
+    "weight": 600,
+    "at": [
+     -102.0,
+     -180.8,
+     -8.95
+    ],
+    "name": "txt45"
+   },
+   {
+    "type": "box",
+    "size": [
+     5.0,
+     2.0,
+     0.6
+    ],
+    "mat": "ledoff",
+    "at": [
+     -102.0,
+     -183.0,
+     -8.9
+    ],
+    "name": "led45"
+   },
+   {
+    "type": "text",
+    "text": "pitch adj",
+    "size": [
+     20.0,
+     3.4
+    ],
+    "color": "#9a9ca2",
+    "weight": 500,
+    "at": [
+     -57.0,
+     -181.0,
+     -8.95
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     36.0,
+     5.0,
+     0.8
+    ],
+    "mat": "matblack",
+    "at": [
+     -57.0,
+     -172.5,
+     -8.6
+    ],
+    "radius": 1.0
+   },
+   {
+    "type": "box",
+    "size": [
+     8.0,
+     9.0,
+     3.4
+    ],
+    "mat": "btngrey",
+    "at": [
+     -57.0,
+     -172.5,
+     -7.3
+    ],
+    "radius": 1.0
+   },
+   {
+    "type": "text",
+    "text": "50Hz 60Hz",
+    "size": [
+     16.0,
+     3.0
+    ],
+    "color": "#7d8087",
+    "weight": 500,
+    "at": [
+     -24.0,
+     -181.0,
+     -8.95
+    ]
+   },
+   {
+    "type": "text",
+    "text": "repeat",
+    "size": [
+     14.0,
+     3.0
+    ],
+    "color": "#9a9ca2",
+    "weight": 500,
+    "at": [
+     56.0,
+     -181.0,
+     -8.95
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     20.0,
+     12.0,
+     2.6
+    ],
+    "mat": "btngrey",
+    "at": [
+     56.0,
+     -172.5,
+     -7.7
+    ],
+    "radius": 1.0,
+    "name": "btnRepeat"
+   },
+   {
+    "type": "box",
+    "size": [
+     5.0,
+     2.0,
+     0.6
+    ],
+    "mat": "ledredoff",
+    "at": [
+     56.0,
+     -183.0,
+     -8.9
+    ],
+    "name": "ledRepeat"
+   },
+   {
+    "type": "text",
+    "text": "cueing",
+    "size": [
+     14.0,
+     3.0
+    ],
+    "color": "#9a9ca2",
+    "weight": 500,
+    "at": [
+     90.0,
+     -181.0,
+     -8.95
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     20.0,
+     12.0,
+     2.6
+    ],
+    "mat": "btngrey",
+    "at": [
+     90.0,
+     -172.5,
+     -7.7
+    ],
+    "radius": 1.0,
+    "name": "btnCue"
+   },
+   {
+    "type": "text",
+    "text": "start",
+    "size": [
+     14.0,
+     3.0
+    ],
+    "color": "#9a9ca2",
+    "weight": 500,
+    "at": [
+     134.0,
+     -181.0,
+     -8.95
+    ],
+    "name": "txtStart"
+   },
+   {
+    "type": "box",
+    "size": [
+     36.0,
+     12.0,
+     3.0
+    ],
+    "mat": "btngrey",
+    "at": [
+     134.0,
+     -172.5,
+     -7.5
+    ],
+    "radius": 1.0,
+    "name": "btnStart"
+   },
+   {
+    "type": "text",
+    "text": "stop",
+    "size": [
+     14.0,
+     3.0
+    ],
+    "color": "#9a9ca2",
+    "weight": 500,
+    "at": [
+     176.0,
+     -181.0,
+     -8.95
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     36.0,
+     12.0,
+     3.0
+    ],
+    "mat": "btngrey",
+    "at": [
+     176.0,
+     -172.5,
+     -7.5
+    ],
+    "radius": 1.0,
+    "name": "btnStop"
+   },
+   {
+    "type": "text",
+    "text": "Technics",
+    "size": [
+     44.0,
+     9.0
+    ],
+    "color": "#c7cad0",
+    "weight": 700,
+    "at": [
+     -150.0,
+     108.0,
+     37.05
+    ]
+   },
+   {
+    "type": "text",
+    "text": "DIRECT DRIVE AUTOMATIC TURNTABLE SYSTEM   SL-DL1",
+    "size": [
+     96.0,
+     3.0
+    ],
+    "color": "#9da0a8",
+    "weight": 500,
+    "at": [
+     -10.0,
+     100.0,
+     37.05
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     116.0,
+     11.0,
+     0.5
+    ],
+    "mat": "white",
+    "at": [
+     92.0,
+     122.0,
+     37.2
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.5,
+     11.0,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     146.0,
+     122.0,
+     37.55
+    ]
+   },
+   {
+    "type": "text",
+    "text": "30",
+    "size": [
+     6.0,
+     4.0
+    ],
+    "color": "#202024",
+    "weight": 700,
+    "at": [
+     142.0,
+     122.0,
+     37.55
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.5,
+     11.0,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     125.0,
+     122.0,
+     37.55
+    ]
+   },
+   {
+    "type": "text",
+    "text": "25",
+    "size": [
+     6.0,
+     4.0
+    ],
+    "color": "#202024",
+    "weight": 700,
+    "at": [
+     121.0,
+     122.0,
+     37.55
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.5,
+     11.0,
+     0.3
+    ],
+    "mat": "matblack",
+    "at": [
+     85.0,
+     122.0,
+     37.55
+    ]
+   },
+   {
+    "type": "text",
+    "text": "17",
+    "size": [
+     6.0,
+     4.0
+    ],
+    "color": "#202024",
+    "weight": 700,
+    "at": [
+     81.0,
+     122.0,
+     37.55
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Technics   MODEL SL-DL1   DIRECT DRIVE AUTOMATIC TURNTABLE SYSTEM",
+    "size": [
+     120.0,
+     5.0
+    ],
+    "color": "#8d9098",
+    "weight": 500,
+    "at": [
+     0.0,
+     166.06,
+     10.0
+    ],
+    "face": "+y"
+   },
+   {
+    "type": "box",
+    "size": [
+     46.0,
+     2.0,
+     12.0
+    ],
+    "mat": "btndark",
+    "at": [
+     95.0,
+     166.9,
+     -27.0
+    ],
+    "radius": 0.8
+   }
+  ],
+  "platter": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      4.0,
+      -22.0
+     ],
+     [
+      150.0,
+      -22.0
+     ],
+     [
+      154.0,
+      -20.0
+     ],
+     [
+      156.0,
+      -17.0
+     ],
+     [
+      156.0,
+      -4.6
+     ],
+     [
+      155.2,
+      -4.0
+     ],
+     [
+      4.0,
+      -4.0
+     ]
+    ],
+    "segments": 200,
+    "mat": "platter",
+    "at": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 152.0,
+    "r2": 156.0,
+    "h": 1.2,
+    "segments": 200,
+    "mat": "polished",
+    "at": [
+     0,
+     0,
+     -4.4
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 4.0,
+    "r2": 40.0,
+    "h": 3.0,
+    "segments": 64,
+    "mat": "matblack",
+    "at": [
+     0,
+     0,
+     -23.0
+    ]
+   }
+  ],
+  "mat": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      4.0,
+      -4.0
+     ],
+     [
+      152.0,
+      -4.0
+     ],
+     [
+      152.0,
+      -2.0
+     ],
+     [
+      150.0,
+      -2.0
+     ],
+     [
+      149.8,
+      -3.0
+     ],
+     [
+      147.0,
+      -3.0
+     ],
+     [
+      146.8,
+      -2.0
+     ],
+     [
+      140.4,
+      -2.0
+     ],
+     [
+      140.2,
+      -3.0
+     ],
+     [
+      137.4,
+      -3.0
+     ],
+     [
+      137.2,
+      -2.0
+     ],
+     [
+      130.8,
+      -2.0
+     ],
+     [
+      130.6,
+      -3.0
+     ],
+     [
+      127.8,
+      -3.0
+     ],
+     [
+      127.6,
+      -2.0
+     ],
+     [
+      121.2,
+      -2.0
+     ],
+     [
+      121.0,
+      -3.0
+     ],
+     [
+      118.2,
+      -3.0
+     ],
+     [
+      118.0,
+      -2.0
+     ],
+     [
+      111.6,
+      -2.0
+     ],
+     [
+      111.4,
+      -3.0
+     ],
+     [
+      108.6,
+      -3.0
+     ],
+     [
+      108.4,
+      -2.0
+     ],
+     [
+      102.0,
+      -2.0
+     ],
+     [
+      101.8,
+      -3.0
+     ],
+     [
+      99.0,
+      -3.0
+     ],
+     [
+      98.8,
+      -2.0
+     ],
+     [
+      92.4,
+      -2.0
+     ],
+     [
+      92.2,
+      -3.0
+     ],
+     [
+      89.4,
+      -3.0
+     ],
+     [
+      89.2,
+      -2.0
+     ],
+     [
+      82.8,
+      -2.0
+     ],
+     [
+      82.6,
+      -3.0
+     ],
+     [
+      79.8,
+      -3.0
+     ],
+     [
+      79.6,
+      -2.0
+     ],
+     [
+      73.2,
+      -2.0
+     ],
+     [
+      73.0,
+      -3.0
+     ],
+     [
+      70.2,
+      -3.0
+     ],
+     [
+      70.0,
+      -2.0
+     ],
+     [
+      63.6,
+      -2.0
+     ],
+     [
+      63.4,
+      -3.0
+     ],
+     [
+      60.6,
+      -3.0
+     ],
+     [
+      60.4,
+      -2.0
+     ],
+     [
+      54.0,
+      -2.0
+     ],
+     [
+      53.8,
+      -3.0
+     ],
+     [
+      51.0,
+      -3.0
+     ],
+     [
+      50.8,
+      -2.0
+     ],
+     [
+      44.4,
+      -2.0
+     ],
+     [
+      44.2,
+      -3.0
+     ],
+     [
+      41.4,
+      -3.0
+     ],
+     [
+      41.2,
+      -2.0
+     ],
+     [
+      34.8,
+      -2.0
+     ],
+     [
+      34.6,
+      -3.0
+     ],
+     [
+      31.8,
+      -3.0
+     ],
+     [
+      31.6,
+      -2.0
+     ],
+     [
+      25.2,
+      -2.0
+     ],
+     [
+      25.0,
+      -3.0
+     ],
+     [
+      22.2,
+      -3.0
+     ],
+     [
+      22.0,
+      -2.0
+     ],
+     [
+      22.0,
+      -2.0
+     ],
+     [
+      22.0,
+      -3.0
+     ],
+     [
+      4.0,
+      -3.0
+     ]
+    ],
+    "segments": 200,
+    "mat": "rubber",
+    "at": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "spindle": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -3.0
+     ],
+     [
+      3.6,
+      -3.0
+     ],
+     [
+      3.6,
+      8.0
+     ],
+     [
+      2.7,
+      10.5
+     ],
+     [
+      0.0,
+      11.0
+     ]
+    ],
+    "segments": 40,
+    "mat": "chrome",
+    "at": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ }
+}

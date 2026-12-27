@@ -1,0 +1,2972 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "turntable",
+ "id": "wilson-benesch-prime-meridian",
+ "name": "Wilson Benesch Prime Meridian (chassis, OMEGA Drive, R1 Rack)",
+ "notes": "OMEGA Drive: a 15″ (381 mm) slotless synchronous direct-drive motor (ALPHA Drive = a three-phase Class-A supply with a silicon crystal), a platter Ø ≈ 333 mm of clear acrylic with 24 weights around the circumference, the FrACTaL damping system (an upper cabinet with the motor, the arm and the VTA control hung on four springs above the lower cabinet) and the R1 Carbon Rack (carbon shelves, composite columns) - according to the Wilson Benesch technical pages and the HiFi Statement test. The total weight 369 kg is from the HiFi Statement test. The manufacturer does not publish the dimensions: the glass plate 660 × 500 mm, the record plane height above the floor ≈ 880 mm, the dimensions of the cabinets, the stand, the platter (the weight 10 kg), the window, the four clamps on the glass and the W&F / signal-to-noise values (0.01 % / 90 dB) are an estimate from photographs, not the manufacturer's data. In 3D there is a clear mat with a brass center; the stator (copper coils) is visible through a window in the front panel. The cable to the socket runs from the ALPHA Drive in the middle of the stand.",
+ "sources": [
+  "wilson-benesch.com - Prime Meridian Turntable (the technical pages, the photo gallery)",
+  "HiFi Statement - Wilson Benesch Prime Meridian System (test, 2026)",
+  "Analog Planet / Stereonet / The Absolute Sound - Wilson Benesch Greenwich / GMT One",
+  "the product photographs (wilson-benesch.com)"
+ ],
+ "specs": {
+  "Drive": "OMEGA Drive, a direct, slotless synchronous motor Ø 381 mm",
+  "Electronics": "ALPHA Drive (3 phases, Class-A, a silicon crystal)",
+  "Platter": "clear acrylic Ø ≈ 333 mm, 24 weights around the circumference (an estimate)",
+  "Cabinet": "FrACTaL: aluminum + carbon + laminated glass, an upper cabinet on 4 springs",
+  "Stand": "R1 Carbon Rack (carbon)",
+  "VTA": "PIEZO VTA Control System (v cene)",
+  "Controls": "WB GMT Control App",
+  "System weight": "≈ 369 kg (HiFi Statement)"
+ },
+ "physics": {
+  "platterDiameter": 333,
+  "platterRadius": 166.5,
+  "platterMass_kg": 10.0,
+  "wf_pct": 0.01,
+  "speedTol_pct": 0.005,
+  "snr_db": 90,
+  "floorZ": -880.0,
+  "deckZ": -32.0,
+  "matThickness": 1.5,
+  "recordThickness": 2.0,
+  "tiltCenter": [
+   60.0,
+   15.0
+  ],
+  "drive": "direct",
+  "pivotAzimuthDeg": 28.0,
+  "platterHeight": 33.0,
+  "platterBaseHeight": 23.0,
+  "anchors": {
+   "acIn": [
+    180.0,
+    188.0,
+    -494.0
+   ]
+  },
+  "room": {
+   "socketX": 520,
+   "floorSize": [
+    1500,
+    1090
+   ],
+   "floorCenter": [
+    60.0,
+    45.0
+   ],
+   "wallHeight": 2300,
+   "wallCenterZ": 720
+  },
+  "view": {
+   "overview": {
+    "eye": [
+     -1050.0,
+     -1700.0,
+     700.0
+    ],
+    "target": [
+     60.0,
+     10.0,
+     -380.0
+    ]
+   },
+   "top": {
+    "target": [
+     60.0,
+     20.0,
+     -32.0
+    ],
+    "height": 1200
+   }
+  },
+  "spin": {
+   "up33": 2.5,
+   "up45": 3.5,
+   "curve": "linear",
+   "stop": 10
+  }
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "rubber": {
+   "color": "#101012",
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "felt": {
+   "color": "#2b2b2e",
+   "metalness": 0.0,
+   "roughness": 1.0
+  },
+  "beltblack": {
+   "color": "#0c0c0d",
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "carbon": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#15161a",
+   "hi": "#5d616b",
+   "tile": 4.6,
+   "bump": 0.9,
+   "metalness": 0.25,
+   "roughness": 0.32,
+   "clearcoat": 1.0
+  },
+  "cwblack": {
+   "color": "#17171a",
+   "metalness": 0.55,
+   "roughness": 0.45
+  },
+  "thread": {
+   "color": "#e8e4d8",
+   "metalness": 0.0,
+   "roughness": 0.9
+  },
+  "white": {
+   "color": "#f2f2f2",
+   "roughness": 0.5
+  },
+  "blue": {
+   "color": "#1f4fd0",
+   "roughness": 0.5
+  },
+  "red": {
+   "color": "#c8231e",
+   "roughness": 0.5
+  },
+  "green": {
+   "color": "#1c8a3a",
+   "roughness": 0.5
+  },
+  "gold": {
+   "color": "#e0b24a",
+   "metalness": 1.0,
+   "roughness": 0.22
+  },
+  "ti": {
+   "color": "#9a9da3",
+   "metalness": 1.0,
+   "roughness": 0.5
+  },
+  "tipolished": {
+   "color": "#d6d9de",
+   "metalness": 1.0,
+   "roughness": 0.15
+  },
+  "pmblack": {
+   "color": "#16171a",
+   "metalness": 0.55,
+   "roughness": 0.42
+  },
+  "pmblack2": {
+   "color": "#222327",
+   "metalness": 0.6,
+   "roughness": 0.5
+  },
+  "blackglass": {
+   "color": "#08090b",
+   "metalness": 0.2,
+   "roughness": 0.03,
+   "clearcoat": 1.0
+  },
+  "acrylic": {
+   "color": "#dce9f2",
+   "metalness": 0.0,
+   "roughness": 0.04,
+   "clearcoat": 1.0,
+   "opacity": 0.42
+  },
+  "coilcu": {
+   "color": "#c0763a",
+   "metalness": 0.9,
+   "roughness": 0.38
+  },
+  "darksteel": {
+   "color": "#3a3d42",
+   "metalness": 0.9,
+   "roughness": 0.45
+  },
+  "tubesteel": {
+   "color": "#cfd2d7",
+   "metalness": 1.0,
+   "roughness": 0.22
+  },
+  "brass": {
+   "color": "#d9b25a",
+   "metalness": 1.0,
+   "roughness": 0.25
+  },
+  "carbonrod": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#121317",
+   "hi": "#4c4f58",
+   "tile": 5.0,
+   "bump": 0.8,
+   "metalness": 0.3,
+   "roughness": 0.32,
+   "clearcoat": 1.0
+  },
+  "helix": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#0f1013",
+   "hi": "#5a5e68",
+   "tile": 2.6,
+   "bump": 1.0,
+   "metalness": 0.3,
+   "roughness": 0.3,
+   "clearcoat": 1.0
+  },
+  "ceramic": {
+   "color": "#f1f1ee",
+   "metalness": 0.0,
+   "roughness": 0.3,
+   "clearcoat": 0.6
+  }
+ },
+ "groups": {
+  "plinth": [
+   {
+    "type": "extrude",
+    "plane": "xy",
+    "depth": 12.0,
+    "outline": [
+     [
+      390.0,
+      245.0
+     ],
+     [
+      389.499,
+      249.45
+     ],
+     [
+      388.019,
+      253.678
+     ],
+     [
+      385.637,
+      257.47
+     ],
+     [
+      382.47,
+      260.637
+     ],
+     [
+      378.678,
+      263.019
+     ],
+     [
+      374.45,
+      264.499
+     ],
+     [
+      370.0,
+      265.0
+     ],
+     [
+      -250.0,
+      265.0
+     ],
+     [
+      -254.45,
+      264.499
+     ],
+     [
+      -258.678,
+      263.019
+     ],
+     [
+      -262.47,
+      260.637
+     ],
+     [
+      -265.637,
+      257.47
+     ],
+     [
+      -268.019,
+      253.678
+     ],
+     [
+      -269.499,
+      249.45
+     ],
+     [
+      -270.0,
+      245.0
+     ],
+     [
+      -270.0,
+      -215.0
+     ],
+     [
+      -269.499,
+      -219.45
+     ],
+     [
+      -268.019,
+      -223.678
+     ],
+     [
+      -265.637,
+      -227.47
+     ],
+     [
+      -262.47,
+      -230.637
+     ],
+     [
+      -258.678,
+      -233.019
+     ],
+     [
+      -254.45,
+      -234.499
+     ],
+     [
+      -250.0,
+      -235.0
+     ],
+     [
+      370.0,
+      -235.0
+     ],
+     [
+      374.45,
+      -234.499
+     ],
+     [
+      378.678,
+      -233.019
+     ],
+     [
+      382.47,
+      -230.637
+     ],
+     [
+      385.637,
+      -227.47
+     ],
+     [
+      388.019,
+      -223.678
+     ],
+     [
+      389.499,
+      -219.45
+     ],
+     [
+      390.0,
+      -215.0
+     ]
+    ],
+    "bevel": 0.8,
+    "holes": [
+     {
+      "circle": [
+       0,
+       0,
+       173.0
+      ]
+     }
+    ],
+    "mat": "blackglass",
+    "at": [
+     0.0,
+     0.0,
+     -38.0
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      17.0,
+      0.0
+     ],
+     [
+      18.2,
+      1.6
+     ],
+     [
+      18.2,
+      7.0
+     ],
+     [
+      15.4,
+      9.6
+     ],
+     [
+      0.0,
+      10.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "tipolished",
+    "at": [
+     -141.0,
+     -141.0,
+     -32.0
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      17.0,
+      0.0
+     ],
+     [
+      18.2,
+      1.6
+     ],
+     [
+      18.2,
+      7.0
+     ],
+     [
+      15.4,
+      9.6
+     ],
+     [
+      0.0,
+      10.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "tipolished",
+    "at": [
+     -141.0,
+     141.0,
+     -32.0
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      17.0,
+      0.0
+     ],
+     [
+      18.2,
+      1.6
+     ],
+     [
+      18.2,
+      7.0
+     ],
+     [
+      15.4,
+      9.6
+     ],
+     [
+      0.0,
+      10.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "tipolished",
+    "at": [
+     141.0,
+     -141.0,
+     -32.0
+    ]
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      17.0,
+      0.0
+     ],
+     [
+      18.2,
+      1.6
+     ],
+     [
+      18.2,
+      7.0
+     ],
+     [
+      15.4,
+      9.6
+     ],
+     [
+      0.0,
+      10.0
+     ]
+    ],
+    "segments": 64,
+    "mat": "tipolished",
+    "at": [
+     141.0,
+     141.0,
+     -32.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     92.0,
+     46.0,
+     1.2
+    ],
+    "radius": 1.5,
+    "mat": "brushed",
+    "at": [
+     262.0,
+     -150.0,
+     -31.4
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Wilson Benesch",
+    "size": [
+     60.0,
+     6.0
+    ],
+    "color": "#3a3c40",
+    "weight": 600,
+    "at": [
+     262.0,
+     -140.0,
+     -30.75
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Prime Meridian Turntable",
+    "size": [
+     72.0,
+     5.0
+    ],
+    "color": "#3a3c40",
+    "weight": 500,
+    "at": [
+     262.0,
+     -150.0,
+     -30.75
+    ]
+   },
+   {
+    "type": "text",
+    "text": "HANDCRAFTED BY WILSON BENESCH",
+    "size": [
+     76.0,
+     3.4
+    ],
+    "color": "#3a3c40",
+    "weight": 600,
+    "at": [
+     262.0,
+     -162.0,
+     -30.75
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     115.0,
+     476.0,
+     120.0
+    ],
+    "radius": 3.0,
+    "mat": "pmblack",
+    "at": [
+     322.5,
+     15.0,
+     -104.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     95.0,
+     476.0,
+     120.0
+    ],
+    "radius": 3.0,
+    "mat": "pmblack",
+    "at": [
+     -192.5,
+     15.0,
+     -104.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     412.0,
+     50.0,
+     120.0
+    ],
+    "mat": "pmblack",
+    "at": [
+     60.0,
+     228.0,
+     -104.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     620.0,
+     476.0,
+     26.0
+    ],
+    "radius": 3.0,
+    "mat": "pmblack",
+    "at": [
+     70.0,
+     15.0,
+     -151.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     410.0,
+     36.0,
+     30.0
+    ],
+    "radius": 1.2,
+    "mat": "pmblack2",
+    "at": [
+     60.0,
+     -235.0,
+     -59.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     410.0,
+     36.0,
+     46.0
+    ],
+    "radius": 1.2,
+    "mat": "pmblack2",
+    "at": [
+     60.0,
+     -235.0,
+     -141.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     392.0,
+     1.6,
+     1.0
+    ],
+    "mat": "matblack",
+    "at": [
+     60.0,
+     -218.2,
+     -74.4
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     392.0,
+     1.6,
+     1.0
+    ],
+    "mat": "matblack",
+    "at": [
+     60.0,
+     -218.2,
+     -118.6
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     1.0,
+     1.6,
+     44.0
+    ],
+    "mat": "matblack",
+    "at": [
+     -136.0,
+     -218.2,
+     -96.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     1.0,
+     1.6,
+     44.0
+    ],
+    "mat": "matblack",
+    "at": [
+     256.0,
+     -218.2,
+     -96.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     392.0,
+     0.8,
+     44.0
+    ],
+    "mat": "acrylic",
+    "at": [
+     60.0,
+     -217.6,
+     -96.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     410.0,
+     0.6,
+     0.9
+    ],
+    "mat": "matblack",
+    "at": [
+     60.0,
+     -218.5,
+     -96.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 200.0,
+    "h": 6.0,
+    "segments": 160,
+    "mat": "darksteel",
+    "at": [
+     0.0,
+     0.0,
+     -121.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 150.0,
+    "r2": 191.0,
+    "h": 28.0,
+    "segments": 160,
+    "mat": "coilcu",
+    "at": [
+     0.0,
+     0.0,
+     -104.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 148.0,
+    "r2": 150.0,
+    "h": 30.0,
+    "segments": 160,
+    "mat": "darksteel",
+    "at": [
+     0.0,
+     0.0,
+     -104.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     170.5,
+     0.0,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     167.91,
+     29.607,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     10.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     160.218,
+     58.314,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     20.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     147.657,
+     85.25,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     30.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     130.611,
+     109.595,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     40.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     109.595,
+     130.611,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     50.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     85.25,
+     147.657,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     60.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     58.314,
+     160.218,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     70.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     29.607,
+     167.91,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     80.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     0.0,
+     170.5,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     90.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -29.607,
+     167.91,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     100.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -58.314,
+     160.218,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     110.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -85.25,
+     147.657,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     120.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -109.595,
+     130.611,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     130.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -130.611,
+     109.595,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     140.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -147.657,
+     85.25,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     150.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -160.218,
+     58.314,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     160.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -167.91,
+     29.607,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     170.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -170.5,
+     0.0,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     180.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -167.91,
+     -29.607,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     190.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -160.218,
+     -58.314,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     200.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -147.657,
+     -85.25,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     210.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -130.611,
+     -109.595,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     220.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -109.595,
+     -130.611,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     230.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -85.25,
+     -147.657,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     240.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -58.314,
+     -160.218,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     250.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -29.607,
+     -167.91,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     260.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     -0.0,
+     -170.5,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     270.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     29.607,
+     -167.91,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     280.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     58.314,
+     -160.218,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     290.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     85.25,
+     -147.657,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     300.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     109.595,
+     -130.611,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     310.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     130.611,
+     -109.595,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     320.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     147.657,
+     -85.25,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     330.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     160.218,
+     -58.314,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     340.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     2.2,
+     40.0,
+     28.4
+    ],
+    "mat": "coilcu",
+    "at": [
+     167.91,
+     -29.607,
+     -104.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     350.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 9.0,
+    "h": 18.0,
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -170.0,
+     -145.0,
+     -173.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 8.2,
+    "r2": 11.0,
+    "h": 2.0,
+    "segments": 32,
+    "mat": "darksteel",
+    "at": [
+     -170.0,
+     -145.0,
+     -168.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 9.0,
+    "h": 18.0,
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -170.0,
+     175.0,
+     -173.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 8.2,
+    "r2": 11.0,
+    "h": 2.0,
+    "segments": 32,
+    "mat": "darksteel",
+    "at": [
+     -170.0,
+     175.0,
+     -168.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 9.0,
+    "h": 18.0,
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     290.0,
+     -145.0,
+     -173.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 8.2,
+    "r2": 11.0,
+    "h": 2.0,
+    "segments": 32,
+    "mat": "darksteel",
+    "at": [
+     290.0,
+     -145.0,
+     -168.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 9.0,
+    "h": 18.0,
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     290.0,
+     175.0,
+     -173.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 8.2,
+    "r2": 11.0,
+    "h": 2.0,
+    "segments": 32,
+    "mat": "darksteel",
+    "at": [
+     290.0,
+     175.0,
+     -168.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     600.0,
+     440.0,
+     64.0
+    ],
+    "radius": 3.0,
+    "mat": "pmblack",
+    "at": [
+     60.0,
+     15.0,
+     -214.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     60.0,
+     80.0,
+     600.0
+    ],
+    "radius": 4.0,
+    "mat": "pmblack",
+    "at": [
+     -190.0,
+     -160.0,
+     -546.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 15.0,
+    "h": 34.0,
+    "r2": 7.0,
+    "segments": 40,
+    "mat": "tubesteel",
+    "at": [
+     -190.0,
+     -160.0,
+     -863.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -221.5,
+     -160.0,
+     -286.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     -221.0,
+     -160.0,
+     -286.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -221.5,
+     -160.0,
+     -574.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     -221.0,
+     -160.0,
+     -574.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -221.5,
+     -160.0,
+     -854.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     -221.0,
+     -160.0,
+     -854.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     60.0,
+     80.0,
+     600.0
+    ],
+    "radius": 4.0,
+    "mat": "pmblack",
+    "at": [
+     -190.0,
+     190.0,
+     -546.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 15.0,
+    "h": 34.0,
+    "r2": 7.0,
+    "segments": 40,
+    "mat": "tubesteel",
+    "at": [
+     -190.0,
+     190.0,
+     -863.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -221.5,
+     190.0,
+     -286.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     -221.0,
+     190.0,
+     -286.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -221.5,
+     190.0,
+     -574.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     -221.0,
+     190.0,
+     -574.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -221.5,
+     190.0,
+     -854.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     -221.0,
+     190.0,
+     -854.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     60.0,
+     80.0,
+     600.0
+    ],
+    "radius": 4.0,
+    "mat": "pmblack",
+    "at": [
+     310.0,
+     -160.0,
+     -546.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 15.0,
+    "h": 34.0,
+    "r2": 7.0,
+    "segments": 40,
+    "mat": "tubesteel",
+    "at": [
+     310.0,
+     -160.0,
+     -863.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     341.5,
+     -160.0,
+     -286.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     341.0,
+     -160.0,
+     -286.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     341.5,
+     -160.0,
+     -574.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     341.0,
+     -160.0,
+     -574.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     341.5,
+     -160.0,
+     -854.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     341.0,
+     -160.0,
+     -854.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     60.0,
+     80.0,
+     600.0
+    ],
+    "radius": 4.0,
+    "mat": "pmblack",
+    "at": [
+     310.0,
+     190.0,
+     -546.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 15.0,
+    "h": 34.0,
+    "r2": 7.0,
+    "segments": 40,
+    "mat": "tubesteel",
+    "at": [
+     310.0,
+     190.0,
+     -863.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     341.5,
+     190.0,
+     -286.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     341.0,
+     190.0,
+     -286.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     341.5,
+     190.0,
+     -574.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     341.0,
+     190.0,
+     -574.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.0,
+    "h": 6.0,
+    "axis": "x",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     341.5,
+     190.0,
+     -854.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 7.0,
+    "axis": "x",
+    "segments": 6,
+    "mat": "matblack",
+    "at": [
+     341.0,
+     190.0,
+     -854.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 12.0,
+    "h": 440.0,
+    "axis": "x",
+    "segments": 48,
+    "mat": "carbonrod",
+    "at": [
+     60.0,
+     -160.0,
+     -276.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 12.0,
+    "h": 440.0,
+    "axis": "x",
+    "segments": 48,
+    "mat": "carbonrod",
+    "at": [
+     60.0,
+     190.0,
+     -276.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     442.0,
+     272.0,
+     12.0
+    ],
+    "radius": 1.5,
+    "mat": "blackglass",
+    "at": [
+     60.0,
+     15.0,
+     -252.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 12.0,
+    "h": 440.0,
+    "axis": "x",
+    "segments": 48,
+    "mat": "carbonrod",
+    "at": [
+     60.0,
+     -160.0,
+     -564.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 12.0,
+    "h": 440.0,
+    "axis": "x",
+    "segments": 48,
+    "mat": "carbonrod",
+    "at": [
+     60.0,
+     190.0,
+     -564.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     442.0,
+     272.0,
+     12.0
+    ],
+    "radius": 1.5,
+    "mat": "blackglass",
+    "at": [
+     60.0,
+     15.0,
+     -540.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 12.0,
+    "h": 440.0,
+    "axis": "x",
+    "segments": 48,
+    "mat": "carbonrod",
+    "at": [
+     60.0,
+     -160.0,
+     -844.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 12.0,
+    "h": 440.0,
+    "axis": "x",
+    "segments": 48,
+    "mat": "carbonrod",
+    "at": [
+     60.0,
+     190.0,
+     -844.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     442.0,
+     272.0,
+     12.0
+    ],
+    "radius": 1.5,
+    "mat": "blackglass",
+    "at": [
+     60.0,
+     15.0,
+     -820.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     420.0,
+     330.0,
+     110.0
+    ],
+    "radius": 4.0,
+    "mat": "pmblack",
+    "at": [
+     60.0,
+     23.0,
+     -479.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     300.0,
+     1.2,
+     52.0
+    ],
+    "mat": "pmblack2",
+    "at": [
+     60.0,
+     -142.3,
+     -472.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.5,
+    "h": 5.0,
+    "axis": "y",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -70.0,
+     -144.4,
+     -472.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.5,
+    "h": 5.0,
+    "axis": "y",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -40.0,
+     -144.4,
+     -472.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.5,
+    "h": 5.0,
+    "axis": "y",
+    "segments": 32,
+    "mat": "tubesteel",
+    "at": [
+     -10.0,
+     -144.4,
+     -472.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "GMT  ALPHA  DRIVE",
+    "size": [
+     60.0,
+     4.0
+    ],
+    "color": "#9ca0a6",
+    "face": "-y",
+    "weight": 500,
+    "at": [
+     130.0,
+     -142.6,
+     -472.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     34.0,
+     6.0,
+     22.0
+    ],
+    "radius": 2.0,
+    "mat": "matblack",
+    "at": [
+     180.0,
+     189.0,
+     -494.0
+    ]
+   }
+  ],
+  "platter": [
+   {
+    "type": "cylinder",
+    "r": 152.6,
+    "h": 31.5,
+    "segments": 180,
+    "mat": "acrylic",
+    "at": [
+     0.0,
+     0.0,
+     -19.25
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 153.0,
+    "r2": 167.0,
+    "h": 36.5,
+    "segments": 180,
+    "mat": "acrylic",
+    "at": [
+     0.0,
+     0.0,
+     -16.75
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 60.0,
+    "h": 40.0,
+    "segments": 100,
+    "mat": "acrylic",
+    "at": [
+     0.0,
+     0.0,
+     -55.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 152.0,
+    "r2": 191.0,
+    "h": 14.0,
+    "segments": 160,
+    "mat": "darksteel",
+    "at": [
+     0.0,
+     0.0,
+     -77.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 195.0,
+    "h": 3.0,
+    "segments": 160,
+    "mat": "darksteel",
+    "at": [
+     0.0,
+     0.0,
+     -70.5
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     160.0,
+     0.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     160.0,
+     0.0,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     154.548,
+     41.411,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     154.548,
+     41.411,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     138.564,
+     80.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     138.564,
+     80.0,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     113.137,
+     113.137,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     113.137,
+     113.137,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     80.0,
+     138.564,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     80.0,
+     138.564,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     41.411,
+     154.548,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     41.411,
+     154.548,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     0.0,
+     160.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     160.0,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -41.411,
+     154.548,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -41.411,
+     154.548,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -80.0,
+     138.564,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -80.0,
+     138.564,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -113.137,
+     113.137,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -113.137,
+     113.137,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -138.564,
+     80.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -138.564,
+     80.0,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -154.548,
+     41.411,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -154.548,
+     41.411,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -160.0,
+     0.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -160.0,
+     0.0,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -154.548,
+     -41.411,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -154.548,
+     -41.411,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -138.564,
+     -80.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -138.564,
+     -80.0,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -113.137,
+     -113.137,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -113.137,
+     -113.137,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -80.0,
+     -138.564,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -80.0,
+     -138.564,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -41.411,
+     -154.548,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -41.411,
+     -154.548,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     -0.0,
+     -160.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -0.0,
+     -160.0,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     41.411,
+     -154.548,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     41.411,
+     -154.548,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     80.0,
+     -138.564,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     80.0,
+     -138.564,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     113.137,
+     -113.137,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     113.137,
+     -113.137,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     138.564,
+     -80.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     138.564,
+     -80.0,
+     1.7
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.3,
+    "h": 31.0,
+    "segments": 24,
+    "mat": "tubesteel",
+    "at": [
+     154.548,
+     -41.411,
+     -14.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 4.1,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     154.548,
+     -41.411,
+     1.7
+    ]
+   }
+  ],
+  "mat": [
+   {
+    "type": "ring",
+    "r1": 48.0,
+    "r2": 150.5,
+    "h": 1.5,
+    "segments": 160,
+    "mat": "acrylic",
+    "at": [
+     0.0,
+     0.0,
+     -2.75
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 48.0,
+    "h": 1.5,
+    "segments": 100,
+    "mat": "brass",
+    "at": [
+     0.0,
+     0.0,
+     -2.75
+    ]
+   }
+  ],
+  "spindle": [
+   {
+    "type": "cylinder",
+    "r": 3.4,
+    "h": 14.0,
+    "mat": "brass",
+    "at": [
+     0.0,
+     0.0,
+     5.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.0,
+    "h": 6.0,
+    "mat": "chrome",
+    "at": [
+     0.0,
+     0.0,
+     9.0
+    ]
+   },
+   {
+    "type": "sphere",
+    "r": 3.4,
+    "mat": "brass",
+    "at": [
+     0.0,
+     0.0,
+     12.0
+    ]
+   }
+  ]
+ }
+}

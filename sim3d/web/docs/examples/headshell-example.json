@@ -1,0 +1,240 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "headshell",
+ "id": "example-headshell",
+ "name": "Example - a headshell (a template)",
+ "notes": "A template: a flat plate 38 × 18 mm with two slots with a spacing of 12.7 mm (the standard 1/2″), the weight 8 g.",
+ "sources": [
+  "the app's own example (not a real product)"
+ ],
+ "specs": {
+  "Hole spacing": "12,7 mm",
+  "Weight": "8 g"
+ },
+ "physics": {
+  "mountingFaceZ": -4.0,
+  "holeX": 21.5,
+  "holeSpacing": 12.7,
+  "slotTravel_mm": 4.5,
+  "mass_g": 8.0
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "carbon": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#15161a",
+   "hi": "#5d616b",
+   "tile": 4.6,
+   "bump": 0.9,
+   "metalness": 0.25,
+   "roughness": 0.32,
+   "clearcoat": 1.0
+  }
+ },
+ "groups": {
+  "shell": [
+   {
+    "type": "extrude",
+    "plane": "xy",
+    "depth": 2.4,
+    "outline": [
+     [
+      38.0,
+      6.0
+     ],
+     [
+      37.898,
+      6.776
+     ],
+     [
+      37.598,
+      7.5
+     ],
+     [
+      37.121,
+      8.121
+     ],
+     [
+      36.5,
+      8.598
+     ],
+     [
+      35.776,
+      8.898
+     ],
+     [
+      35.0,
+      9.0
+     ],
+     [
+      2.0,
+      9.0
+     ],
+     [
+      1.224,
+      8.898
+     ],
+     [
+      0.5,
+      8.598
+     ],
+     [
+      -0.121,
+      8.121
+     ],
+     [
+      -0.598,
+      7.5
+     ],
+     [
+      -0.898,
+      6.776
+     ],
+     [
+      -1.0,
+      6.0
+     ],
+     [
+      -1.0,
+      -6.0
+     ],
+     [
+      -0.898,
+      -6.776
+     ],
+     [
+      -0.598,
+      -7.5
+     ],
+     [
+      -0.121,
+      -8.121
+     ],
+     [
+      0.5,
+      -8.598
+     ],
+     [
+      1.224,
+      -8.898
+     ],
+     [
+      2.0,
+      -9.0
+     ],
+     [
+      35.0,
+      -9.0
+     ],
+     [
+      35.776,
+      -8.898
+     ],
+     [
+      36.5,
+      -8.598
+     ],
+     [
+      37.121,
+      -8.121
+     ],
+     [
+      37.598,
+      -7.5
+     ],
+     [
+      37.898,
+      -6.776
+     ],
+     [
+      38.0,
+      -6.0
+     ]
+    ],
+    "holes": [
+     {
+      "slot": [
+       15.15,
+       0,
+       7.1,
+       2.6,
+       0
+      ]
+     },
+     {
+      "slot": [
+       27.85,
+       0,
+       7.1,
+       2.6,
+       0
+      ]
+     }
+    ],
+    "mat": "carbon",
+    "at": [
+     0,
+     0,
+     -2.8
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     14,
+     2.0,
+     2.4
+    ],
+    "radius": 0.6,
+    "at": [
+     24,
+     10.0,
+     -2.8
+    ],
+    "mat": "carbon"
+   }
+  ],
+  "screws": [
+   {
+    "type": "screw",
+    "r": 1.3,
+    "at": [
+     -6.35,
+     0,
+     2.85
+    ],
+    "mat": "polished"
+   },
+   {
+    "type": "screw",
+    "r": 1.3,
+    "at": [
+     6.35,
+     0,
+     2.85
+    ],
+    "mat": "polished"
+   }
+  ]
+ }
+}

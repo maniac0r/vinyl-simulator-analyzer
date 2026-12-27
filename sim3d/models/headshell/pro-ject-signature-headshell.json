@@ -1,0 +1,57 @@
+{
+  "format": "vsa3d-model/1",
+  "category": "headshell",
+  "id": "pro-ject-signature-headshell",
+  "name": "Pro-Ject Signature headshell (polished aluminum)",
+  "notes": "The shape follows the owner's photographs: a square plate above the arm axis (≈ 53.5 × 21 × 2.4 mm), two slots for the screws at the front, a lifting finger on the outer side, a connector block at the back. The dimensions are measured from photographs (the accuracy ≈ 1 mm), the leads: white L+, blue L−, red R+, green R−.",
+  "sources": ["photographs of the owner's headshell (12/2026)", "Pro-Ject Signature 12 User Guide (PJAASIG12)"],
+  "specs": { "Material": "non-magnetic aluminum, polished", "Plate dimensions": "≈ 53.5 × 21 × 2.4 mm (from photographs); the drawing in the manual: width 21, length 48.5 (to the end of the plate), the slots from 39.5 mm from the connector, the height with the lever 51.5", "Weight": "≈ 12 g (included in the effective mass of the arm)", "Connector": "SME" },
+  "physics": { "mountingFaceZ": 6.0, "holeX": 42.1, "holeSpacing": 12.7, "slotTravel_mm": 4.5, "mass_g": 12, "wiresFollowPins": true, "wireClipOverlap": 3.45 },
+  "materials": {
+    "polished": { "color": "#e4e7ea", "metalness": 1.0, "roughness": 0.1 },
+    "chrome": { "color": "#eef1f4", "metalness": 1.0, "roughness": 0.05 },
+    "dark": { "color": "#18181a", "metalness": 0.3, "roughness": 0.5 },
+    "gold": { "color": "#e0b24a", "metalness": 1.0, "roughness": 0.22 },
+    "white": { "color": "#f2f2f2", "roughness": 0.5 },
+    "blue": { "color": "#1f4fd0", "roughness": 0.5 },
+    "red": { "color": "#c8231e", "roughness": 0.5 },
+    "green": { "color": "#1c8a3a", "roughness": 0.5 }
+  },
+  "groups": {
+    "shell": [
+      { "type": "extrude", "plane": "xy", "depth": 2.4, "at": [0, 0, 7.2], "bevel": 0.2, "mat": "polished",
+        "outline": [[0, -10.5], [53.5, -10.5], [53.5, 10.5], [0, 10.5]],
+        "holes": [ { "slot": [44.75, 6.35, 11.5, 2.8, 0] }, { "slot": [44.75, -6.35, 11.5, 2.8, 0] } ] },
+      { "type": "extrude", "plane": "xz", "depth": 3.0, "at": [0, 9.0, 0], "bevel": 0.2, "mat": "polished",
+        "outline": [[0, -6.6], [6.4, -6.6], [6.4, -1.6], [14.5, 6.2], [0, 6.2]] },
+      { "type": "extrude", "plane": "xz", "depth": 3.0, "at": [0, -9.0, 0], "bevel": 0.2, "mat": "polished",
+        "outline": [[0, -6.6], [6.4, -6.6], [6.4, -1.6], [14.5, 6.2], [0, 6.2]] },
+      { "type": "box", "size": [5.6, 15.2, 12.8], "at": [2.8, 0, -0.2], "mat": "polished" },
+      { "type": "cylinder", "r": 4.2, "h": 1.0, "axis": "x", "at": [5.8, 0, 0], "mat": "dark" },
+      { "type": "screw", "r": 1.7, "axis": "y", "at": [3.9, 10.7, -0.3], "mat": "chrome" },
+      { "type": "screw", "r": 1.7, "axis": "y", "at": [3.9, -10.7, -0.3], "rot": [0, 0, 0], "mat": "chrome" },
+      { "type": "cylinder", "r": 1.0, "r2": 1.5, "h": 13, "axis": "y", "at": [44, 17.0, 7.2], "mat": "polished" },
+      { "type": "sphere", "r": 1.5, "at": [44, 23.5, 7.2], "mat": "polished" }
+    ],
+    "screws": [
+      { "type": "ring", "r1": 1.4, "r2": 2.9, "h": 0.4, "at": [42.1, 6.35, 8.6], "mat": "chrome" },
+      { "type": "ring", "r1": 1.4, "r2": 2.9, "h": 0.4, "at": [42.1, -6.35, 8.6], "mat": "chrome" },
+      { "type": "screw", "r": 2.4, "at": [42.1, 6.35, 9.9], "mat": "chrome" },
+      { "type": "screw", "r": 2.4, "at": [42.1, -6.35, 9.9], "mat": "chrome" }
+    ],
+    "wires": [
+      { "type": "tube", "r": 0.42, "mat": "red", "points": [[6.3, 3.0, 1.8], [11, 4.8, 3.4], [16, 4.2, -2.4], [21, 2.3, 1.0]] },
+      { "type": "tube", "r": 0.42, "mat": "green", "points": [[6.3, 3.2, -3.0], [11.5, 4.6, -4.8], [16.5, 3.6, -2.6], [21, 2.3, -3.6]] },
+      { "type": "tube", "r": 0.42, "mat": "white", "points": [[6.3, -3.0, 1.8], [11, -4.8, 3.4], [16, -4.2, -2.4], [21, -2.3, 1.0]] },
+      { "type": "tube", "r": 0.42, "mat": "blue", "points": [[6.3, -3.2, -3.0], [11.5, -4.6, -4.8], [16.5, -3.6, -2.6], [21, -2.3, -3.6]] },
+      { "type": "cylinder", "r": 1.15, "h": 6, "axis": "x", "at": [23.8, 2.3, 1.0], "mat": "red" },
+      { "type": "cylinder", "r": 1.15, "h": 6, "axis": "x", "at": [23.8, 2.3, -3.6], "mat": "green" },
+      { "type": "cylinder", "r": 1.15, "h": 6, "axis": "x", "at": [23.8, -2.3, 1.0], "mat": "white" },
+      { "type": "cylinder", "r": 1.15, "h": 6, "axis": "x", "at": [23.8, -2.3, -3.6], "mat": "blue" },
+      { "type": "cylinder", "r": 0.85, "h": 3.4, "axis": "x", "at": [28.3, 2.3, 1.0], "mat": "gold" },
+      { "type": "cylinder", "r": 0.85, "h": 3.4, "axis": "x", "at": [28.3, 2.3, -3.6], "mat": "gold" },
+      { "type": "cylinder", "r": 0.85, "h": 3.4, "axis": "x", "at": [28.3, -2.3, 1.0], "mat": "gold" },
+      { "type": "cylinder", "r": 0.85, "h": 3.4, "axis": "x", "at": [28.3, -2.3, -3.6], "mat": "gold" }
+    ]
+  }
+}

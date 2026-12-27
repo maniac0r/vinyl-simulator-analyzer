@@ -1,0 +1,17 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "setup",
+ "id": "continuum-caliburn-cobra-lyra-atlas-lambda",
+ "name": "Continuum Caliburn + Cobra + Castellon (Minus K) + Lyra Atlas Lambda",
+ "default": false,
+ "calibrator": false,
+ "summary": "Caliburn (O-ring, separate battery-powered motor, vacuum), Cobra 9.4″, Castellon stand with Minus K 250BM-1C, Lyra Atlas Lambda (MC); mains cable from the control unit in the stand",
+ "slots": {
+  "turntable": "continuum-caliburn-castellon-minusk",
+  "tonearm": "continuum-cobra",
+  "headshell": "continuum-cobra-headshell",
+  "cartridge": "lyra-atlas-lambda",
+  "psu": "none",
+  "socket": "wall-socket-type-e"
+ }
+}

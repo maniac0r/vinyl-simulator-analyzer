@@ -1,0 +1,133 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "headshell",
+ "id": "technics-sl-dl1-t4p",
+ "name": "Technics SL-DL1 T4P mount",
+ "notes": "The T4P (P-mount) plug-in cartridge socket: the cartridge is pushed into the end of the arm and secured by one screw; the pins connect it with the internal wiring of the arm. The SL-DL1 arm has no separate headshell and no overhang/angle adjustment - the overhang and angle sliders in the app serve only to simulate an inaccurate mounting. The socket shape is an estimate according to photographs; the socket weight is included in the effective mass of the arm.",
+ "sources": [
+  "photographs of the product from the user (2026-12-21)"
+ ],
+ "specs": {
+  "Type": "T4P / P-mount, plug-in",
+  "Mounting": "pushing in + 1 screw (M2.6)",
+  "Hole spacing": "not applicable (T4P) - 12.7 mm is only a formal value of the model"
+ },
+ "physics": {
+  "mountingFaceZ": -2.0,
+  "holeX": 7.0,
+  "holeSpacing": 12.7,
+  "slotTravel_mm": 0.0,
+  "mass_g": 1.0,
+  "integrated": true,
+  "mountType": "t4p"
+ },
+ "materials": {
+  "btndark": {
+   "color": "#34353a",
+   "metalness": 0.3,
+   "roughness": 0.5
+  },
+  "btngrey": {
+   "color": "#7b7e85",
+   "metalness": 0.4,
+   "roughness": 0.45,
+   "clearcoat": 0.3
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  }
+ },
+ "groups": {
+  "shell": [
+   {
+    "type": "box",
+    "size": [
+     22.0,
+     19.6,
+     4.4
+    ],
+    "mat": "btndark",
+    "at": [
+     6.0,
+     0.0,
+     0.1
+    ],
+    "radius": 1.0
+   },
+   {
+    "type": "box",
+    "size": [
+     20.0,
+     1.6,
+     8.2
+    ],
+    "mat": "btndark",
+    "at": [
+     6.0,
+     9.9,
+     -3.7
+    ],
+    "radius": 0.5
+   },
+   {
+    "type": "box",
+    "size": [
+     20.0,
+     1.6,
+     8.2
+    ],
+    "mat": "btndark",
+    "at": [
+     6.0,
+     -9.9,
+     -3.7
+    ],
+    "radius": 0.5
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     12.0,
+     6.0
+    ],
+    "mat": "btngrey",
+    "at": [
+     -3.0,
+     0.0,
+     -1.0
+    ],
+    "radius": 1.0
+   },
+   {
+    "type": "text",
+    "text": "T4P",
+    "size": [
+     6.0,
+     2.4
+    ],
+    "color": "#aeb1b8",
+    "weight": 600,
+    "at": [
+     8.0,
+     0.0,
+     2.35
+    ]
+   }
+  ],
+  "screws": [
+   {
+    "type": "screw",
+    "r": 1.6,
+    "mat": "chrome",
+    "at": [
+     7.0,
+     0.0,
+     2.4
+    ]
+   }
+  ]
+ }
+}

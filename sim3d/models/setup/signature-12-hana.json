@@ -1,0 +1,17 @@
+{
+  "format": "vsa3d-model/1",
+  "category": "setup",
+  "id": "signature-12-hana",
+  "name": "Pro-Ject Signature 12 + Signature headshell + Hana Umami Blue",
+  "default": false,
+  "calibrator": true,
+  "summary": "Your turntable: the data and history from the calibrator apply to this setup",
+  "slots": {
+    "turntable": "pro-ject-signature-12",
+    "tonearm": "pro-ject-signature-12-arm",
+    "headshell": "pro-ject-signature-headshell",
+    "cartridge": "hana-umami-blue",
+    "psu": "pro-ject-power-box-rs-uni-1way-tt",
+    "socket": "wall-socket-type-e"
+  }
+}

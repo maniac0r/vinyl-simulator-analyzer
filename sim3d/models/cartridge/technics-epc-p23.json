@@ -1,0 +1,541 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "cartridge",
+ "id": "technics-epc-p23",
+ "name": "Technics EPC-P23",
+ "notes": "The weight 6 g, the tracking force 1.25 ± 0.25 g, the compliance 12 µm/mN (12 × 10⁻⁶ cm/dyn), the output 2.5 mV (5 cm/s), the separation > 22 dB (1 kHz), the channel balance within 1.8 dB, the load 47 - 100 kΩ, an MM type with a samarium-cobalt magnet and a single-point suspension are from the retailers' data (lpgear.com, audio-database.com). The stylus is bonded (a small diamond on a metal holder). The replacement stylus EPS-23ES is a special elliptical 0.3 × 0.7 mil (≈ 8 × 18 µm) on an aluminum cantilever (the EPS-23CS is conical 0.6 mil). The tracking ability (≈ 70 µm), the cantilever length (4 mm), VTA (22°), SRA (92°) and the body dimensions (≈ 26 × 17 mm, the stylus height 17.3 mm) I estimated from photographs: an amber transparent bottom, a black upper block, a metal stylus holder and 4 gold-plated T4P pins at the back, the inscription “Technics P23” on the side.",
+ "sources": [
+  "lpgear.com - Panasonic/Technics EPC-P23 / EPS-23ES",
+  "audio-database.com - Technics SL-DL1 (the replacement styli)",
+  "photographs of the cartridge from the user (2026-12-21)"
+ ],
+ "specs": {
+  "Type": "MM, T4P (P-mount), a single-point suspension, a samarium-cobalt magnet",
+  "Stylus": "EPS-23ES: special elliptical 0.3 × 0.7 mil (≈ 8 × 18 µm), bonded; the alternative EPS-23CS conical 0.6 mil",
+  "Cantilever": "aluminum (≈ 4 mm effective length - an estimate)",
+  "Weight": "6 g",
+  "Tracking force": "1,25 g (1,0 - 1,5 g)",
+  "Compliance": "12 µm/mN (dynamic, 12 × 10⁻⁶ cm/dyn)",
+  "Output": "2.5 mV at 5 cm/s (1 kHz)",
+  "Channel separation": "> 22 dB (1 kHz); the channel balance ≤ 1.8 dB",
+  "Frequency range": "10 Hz - 40 kHz (±1 dB: 20 Hz - 20 kHz)",
+  "Load@@load": "47 - 100 kΩ"
+ },
+ "physics": {
+  "mass_g": 6.0,
+  "compliance": 12.0,
+  "vtfRec_g": 1.25,
+  "trackability_um": 70,
+  "separation_db": 22,
+  "vtaDeg": 22.0,
+  "sraDeg": 92,
+  "cantileverLen": 4.0,
+  "stylus": {
+   "type": "elliptical",
+   "form": "special-elliptical",
+   "mounting": "bonded",
+   "r_scan_um": 8.0,
+   "r_side_um": 18.0,
+   "published": true,
+   "shank_w_um": 100,
+   "shank_d_um": 100,
+   "shank_len_um": 220,
+   "shank_published": false
+  },
+  "mount": {
+   "tip": [
+    9.6,
+    0.0,
+    -17.3
+   ],
+   "width": 17.0,
+   "length": 26.0,
+   "mountType": "t4p"
+  },
+  "suspension": [
+   5.891,
+   0.0,
+   -15.802
+  ]
+ },
+ "materials": {
+  "blackblock": {
+   "color": "#0e0e10",
+   "metalness": 0.15,
+   "roughness": 0.4,
+   "clearcoat": 0.4
+  },
+  "blackblockhi": {
+   "color": "#1a1a1d",
+   "metalness": 0.2,
+   "roughness": 0.5
+  },
+  "amber": {
+   "color": "#e6a31e",
+   "metalness": 0.0,
+   "roughness": 0.12,
+   "clearcoat": 1.0,
+   "opacity": 0.88
+  },
+  "alu": {
+   "color": "#c3c6cb",
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "silver": {
+   "color": "#c9ccd1",
+   "metalness": 1.0,
+   "roughness": 0.28
+  },
+  "gold": {
+   "color": "#e3b44c",
+   "metalness": 1.0,
+   "roughness": 0.18
+  },
+  "diamond": {
+   "color": "#bfe4ff",
+   "metalness": 0.0,
+   "roughness": 0.02,
+   "clearcoat": 1.0,
+   "opacity": 0.93
+  }
+ },
+ "groups": {
+  "body": [
+   {
+    "type": "box",
+    "size": [
+     16.0,
+     17.0,
+     7.0
+    ],
+    "mat": "blackblock",
+    "at": [
+     -5.0,
+     0.0,
+     -3.5
+    ],
+    "radius": 0.6
+   },
+   {
+    "type": "mesh",
+    "v": [
+     [
+      -13.0,
+      -7.6,
+      -7.0
+     ],
+     [
+      -13.0,
+      -7.6,
+      -14.0
+     ],
+     [
+      1.4,
+      -7.6,
+      -14.4
+     ],
+     [
+      3.0,
+      -7.6,
+      -15.4
+     ],
+     [
+      4.2,
+      -7.6,
+      -15.4
+     ],
+     [
+      4.2,
+      -7.6,
+      -12.0
+     ],
+     [
+      2.6,
+      -7.6,
+      -7.0
+     ],
+     [
+      -13.0,
+      7.6,
+      -7.0
+     ],
+     [
+      -13.0,
+      7.6,
+      -14.0
+     ],
+     [
+      1.4,
+      7.6,
+      -14.4
+     ],
+     [
+      3.0,
+      7.6,
+      -15.4
+     ],
+     [
+      4.2,
+      7.6,
+      -15.4
+     ],
+     [
+      4.2,
+      7.6,
+      -12.0
+     ],
+     [
+      2.6,
+      7.6,
+      -7.0
+     ]
+    ],
+    "f": [
+     [
+      0,
+      1,
+      8
+     ],
+     [
+      0,
+      8,
+      7
+     ],
+     [
+      1,
+      2,
+      9
+     ],
+     [
+      1,
+      9,
+      8
+     ],
+     [
+      2,
+      3,
+      10
+     ],
+     [
+      2,
+      10,
+      9
+     ],
+     [
+      3,
+      4,
+      11
+     ],
+     [
+      3,
+      11,
+      10
+     ],
+     [
+      4,
+      5,
+      12
+     ],
+     [
+      4,
+      12,
+      11
+     ],
+     [
+      5,
+      6,
+      13
+     ],
+     [
+      5,
+      13,
+      12
+     ],
+     [
+      6,
+      0,
+      7
+     ],
+     [
+      6,
+      7,
+      13
+     ],
+     [
+      0,
+      2,
+      1
+     ],
+     [
+      7,
+      8,
+      9
+     ],
+     [
+      0,
+      3,
+      2
+     ],
+     [
+      7,
+      9,
+      10
+     ],
+     [
+      0,
+      4,
+      3
+     ],
+     [
+      7,
+      10,
+      11
+     ],
+     [
+      0,
+      5,
+      4
+     ],
+     [
+      7,
+      11,
+      12
+     ],
+     [
+      0,
+      6,
+      5
+     ],
+     [
+      7,
+      12,
+      13
+     ]
+    ],
+    "mat": "amber"
+   },
+   {
+    "type": "extrude",
+    "plane": "xz",
+    "depth": 7.0,
+    "outline": [
+     [
+      3.4,
+      -16.2
+     ],
+     [
+      6.0,
+      -16.1
+     ],
+     [
+      6.7,
+      -14.9
+     ],
+     [
+      6.0,
+      -12.6
+     ],
+     [
+      5.2,
+      -10.2
+     ],
+     [
+      3.2,
+      -10.2
+     ]
+    ],
+    "mat": "alu",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bevel": 0.2
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     15.0,
+     0.6
+    ],
+    "mat": "blackblockhi",
+    "at": [
+     -2.5,
+     0.0,
+     -0.3
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Technics",
+    "size": [
+     9.0,
+     2.6
+    ],
+    "color": "#3a2a0c",
+    "weight": 700,
+    "at": [
+     -7.6,
+     8.55,
+     -10.2
+    ],
+    "face": "+y"
+   },
+   {
+    "type": "text",
+    "text": "P23",
+    "size": [
+     5.4,
+     2.8
+    ],
+    "color": "#3a2a0c",
+    "weight": 700,
+    "at": [
+     -7.6,
+     8.55,
+     -12.8
+    ],
+    "face": "+y"
+   },
+   {
+    "type": "text",
+    "text": "Technics",
+    "size": [
+     9.0,
+     2.6
+    ],
+    "color": "#3a2a0c",
+    "weight": 700,
+    "at": [
+     -7.6,
+     -8.55,
+     -10.2
+    ],
+    "face": "-y"
+   },
+   {
+    "type": "text",
+    "text": "P23",
+    "size": [
+     5.4,
+     2.8
+    ],
+    "color": "#3a2a0c",
+    "weight": 700,
+    "at": [
+     -7.6,
+     -8.55,
+     -12.8
+    ],
+    "face": "-y"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 4.0,
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -15.0,
+     -2.54,
+     -2.2
+    ],
+    "axis": "x"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 4.0,
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -15.0,
+     -2.54,
+     -5.0
+    ],
+    "axis": "x"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 4.0,
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -15.0,
+     2.54,
+     -2.2
+    ],
+    "axis": "x"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 4.0,
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -15.0,
+     2.54,
+     -5.0
+    ],
+    "axis": "x"
+   }
+  ],
+  "cantilever": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      3.809,
+      0.0,
+      -0.998
+     ]
+    ],
+    "r": 0.15,
+    "straight": true,
+    "caps": true,
+    "mat": "alu"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.27,
+    "h": 0.75,
+    "segments": 48,
+    "mat": "silver",
+    "at": [
+     1.6,
+     0.0,
+     -0.419
+    ],
+    "axis": "x",
+    "rot": [
+     0.0,
+     14.682,
+     0.0
+    ]
+   }
+  ],
+  "stylus": [
+   {
+    "type": "cylinder",
+    "r": 0.045,
+    "h": 0.26,
+    "mat": "silver",
+    "at": [
+     0.0,
+     0.0,
+     0.3
+    ],
+    "name": "stylusPin"
+   }
+  ]
+ }
+}

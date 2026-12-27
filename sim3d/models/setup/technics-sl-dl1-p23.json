@@ -1,0 +1,17 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "setup",
+ "id": "technics-sl-dl1-p23",
+ "name": "Technics SL-DL1 + EPC-P23",
+ "default": false,
+ "calibrator": false,
+ "summary": "SL-DL1 (direct drive, 105 mm linear-tracking arm, fully automatic, cable to the wall socket), Technics EPC-P23 cartridge (MM, T4P)",
+ "slots": {
+  "turntable": "technics-sl-dl1",
+  "tonearm": "technics-sl-dl1-arm",
+  "headshell": "technics-sl-dl1-t4p",
+  "cartridge": "technics-epc-p23",
+  "psu": "none",
+  "socket": "wall-socket-type-e"
+ }
+}

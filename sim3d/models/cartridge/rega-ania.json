@@ -1,0 +1,511 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "cartridge",
+ "id": "rega-ania",
+ "name": "Rega Ania",
+ "notes": "The Rega Ania MC cartridge: a one-piece PPS (glass-filled polyphenylene sulfide) body with transparent protective plates, an undamped aluminum cantilever, an elliptical diamond, the Rega 3-point mounting, a non-replaceable stylus, the output 350 µV (Hi-Fi News measured 0.4 mV), the tracking force 1.75 - 2.0 g, the weight ≈ 6 g are from the data of Rega and the retailers. Rega does not state whether the diamond is bonded or nude - bonded 8 × 18 µm is used (an estimate, like a common elliptical stylus). The compliance (14 µm/mN), the cantilever length (5.0 mm), SRA, the tracking ability and the separation (22 dB according to the Ania Pro measurement) are an estimate. The stylus is bonded (a small diamond on a metal pin).",
+ "sources": [
+  "rega.co.uk - Ania (the technical data)",
+  "Hi-Fi News - Rega Ania (test)"
+ ],
+ "specs": {
+  "Type": "MC, a PPS body with transparent protective plates, the Rega 3-point mounting",
+  "Stylus": "elliptical (bonded - an estimate 8 × 18 µm), non-replaceable",
+  "Cantilever": "aluminum, undamped",
+  "Weight": "6 g",
+  "Tracking force": "1,75 - 2,0 g",
+  "Compliance": "the manufacturer does not state - an estimate 14 µm/mN",
+  "Output": "350 µV (0.4 mV measured)",
+  "Channel separation": "an estimate 22 dB"
+ },
+ "physics": {
+  "mass_g": 6.0,
+  "compliance": 14.0,
+  "vtfRec_g": 1.85,
+  "trackability_um": 80,
+  "separation_db": 22,
+  "vtaDeg": 21.0,
+  "sraDeg": 92,
+  "cantileverLen": 5.0,
+  "stylus": {
+   "type": "elliptical",
+   "form": "elliptical",
+   "mounting": "bonded",
+   "r_scan_um": 8.0,
+   "r_side_um": 18.0,
+   "published": false,
+   "shank_w_um": 100,
+   "shank_d_um": 100,
+   "shank_len_um": 220,
+   "shank_published": false
+  },
+  "mount": {
+   "tip": [
+    9.5,
+    0.0,
+    -18.0
+   ],
+   "holeSpacing": 12.7,
+   "width": 17.0,
+   "length": 22.0,
+   "mountType": "rega3pt"
+  },
+  "suspension": [
+   4.832,
+   0.0,
+   -16.208
+  ]
+ },
+ "materials": {
+  "alu": {
+   "color": "#bfc3c8",
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "clearplate": {
+   "color": "#dfe9ee",
+   "metalness": 0.0,
+   "roughness": 0.08,
+   "clearcoat": 1.0,
+   "opacity": 0.26
+  },
+  "gold": {
+   "color": "#e3b44c",
+   "metalness": 1.0,
+   "roughness": 0.18
+  },
+  "pps": {
+   "color": "#1a1a1d",
+   "metalness": 0.05,
+   "roughness": 0.55
+  },
+  "silver": {
+   "color": "#c9ccd1",
+   "metalness": 1.0,
+   "roughness": 0.28
+  }
+ },
+ "groups": {
+  "body": [
+   {
+    "type": "mesh",
+    "v": [
+     [
+      -14.5,
+      -8.5,
+      0.0
+     ],
+     [
+      -14.5,
+      8.5,
+      0.0
+     ],
+     [
+      6.6,
+      -8.5,
+      0.0
+     ],
+     [
+      6.6,
+      8.5,
+      0.0
+     ],
+     [
+      -14.2,
+      -8.2,
+      -12.2
+     ],
+     [
+      -14.2,
+      8.2,
+      -12.2
+     ],
+     [
+      6.3,
+      -8.2,
+      -12.2
+     ],
+     [
+      6.3,
+      8.2,
+      -12.2
+     ]
+    ],
+    "f": [
+     [
+      3,
+      1,
+      0
+     ],
+     [
+      3,
+      0,
+      2
+     ],
+     [
+      6,
+      2,
+      0
+     ],
+     [
+      6,
+      0,
+      4
+     ],
+     [
+      6,
+      3,
+      2
+     ],
+     [
+      6,
+      7,
+      3
+     ],
+     [
+      5,
+      0,
+      1
+     ],
+     [
+      5,
+      4,
+      0
+     ],
+     [
+      5,
+      1,
+      3
+     ],
+     [
+      5,
+      3,
+      7
+     ],
+     [
+      5,
+      6,
+      4
+     ],
+     [
+      5,
+      7,
+      6
+     ]
+    ],
+    "mat": "pps",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "mesh",
+    "v": [
+     [
+      2.4,
+      -4.3,
+      -12.0
+     ],
+     [
+      2.4,
+      4.3,
+      -12.0
+     ],
+     [
+      7.2,
+      -4.3,
+      -12.0
+     ],
+     [
+      7.2,
+      4.3,
+      -12.0
+     ],
+     [
+      2.9,
+      -3.8,
+      -16.8
+     ],
+     [
+      2.9,
+      3.8,
+      -16.8
+     ],
+     [
+      6.7,
+      -3.8,
+      -16.8
+     ],
+     [
+      6.7,
+      3.8,
+      -16.8
+     ]
+    ],
+    "f": [
+     [
+      3,
+      1,
+      0
+     ],
+     [
+      3,
+      0,
+      2
+     ],
+     [
+      6,
+      2,
+      0
+     ],
+     [
+      6,
+      0,
+      4
+     ],
+     [
+      6,
+      3,
+      2
+     ],
+     [
+      6,
+      7,
+      3
+     ],
+     [
+      5,
+      0,
+      1
+     ],
+     [
+      5,
+      4,
+      0
+     ],
+     [
+      5,
+      1,
+      3
+     ],
+     [
+      5,
+      3,
+      7
+     ],
+     [
+      5,
+      6,
+      4
+     ],
+     [
+      5,
+      7,
+      6
+     ]
+    ],
+    "mat": "pps",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     14.0,
+     0.8,
+     8.6
+    ],
+    "radius": 0.3,
+    "mat": "clearplate",
+    "at": [
+     -5.5,
+     8.85,
+     -5.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     14.0,
+     0.8,
+     8.6
+    ],
+    "radius": 0.3,
+    "mat": "clearplate",
+    "at": [
+     -5.5,
+     -8.85,
+     -5.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Ania",
+    "size": [
+     9.0,
+     2.2
+    ],
+    "color": "#d3d4d8",
+    "face": "+y",
+    "weight": 700,
+    "at": [
+     -3.0,
+     9.35,
+     -5.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Ania",
+    "size": [
+     9.0,
+     2.2
+    ],
+    "color": "#d3d4d8",
+    "face": "-y",
+    "weight": 700,
+    "at": [
+     -3.0,
+     -9.35,
+     -5.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 3.4,
+    "axis": "x",
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -16.2,
+     2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 3.4,
+    "axis": "x",
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -16.2,
+     -2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 3.4,
+    "axis": "x",
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -16.2,
+     2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.5,
+    "h": 3.4,
+    "axis": "x",
+    "segments": 16,
+    "mat": "gold",
+    "at": [
+     -16.2,
+     -2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 1.4,
+    "r2": 2.9,
+    "h": 0.4,
+    "mat": "chrome",
+    "at": [
+     6.5,
+     0.0,
+     2.6
+    ]
+   },
+   {
+    "type": "screw",
+    "r": 2.2,
+    "mat": "chrome",
+    "at": [
+     6.5,
+     0.0,
+     2.8
+    ]
+   }
+  ],
+  "cantilever": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      4.768,
+      0.0,
+      -1.292
+     ]
+    ],
+    "r": 0.2,
+    "straight": true,
+    "caps": true,
+    "mat": "alu"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.27,
+    "h": 0.75,
+    "axis": "x",
+    "mat": "silver",
+    "at": [
+     2.003,
+     0.0,
+     -0.543
+    ],
+    "rot": [
+     0.0,
+     15.162,
+     0.0
+    ]
+   }
+  ],
+  "stylus": [
+   {
+    "type": "cylinder",
+    "r": 0.045,
+    "h": 0.26,
+    "mat": "silver",
+    "at": [
+     0.0,
+     0.0,
+     0.3
+    ],
+    "name": "stylusPin"
+   }
+  ]
+ }
+}

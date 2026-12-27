@@ -1,0 +1,290 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "tonearm",
+ "id": "example-tonearm",
+ "name": "Example - an 8.6″ arm (a template)",
+ "notes": "A template: a unipivot arm with a carbon tube. The effective length 218.5, the spindle-pivot distance 200 and the offset 24.9° are made-up values (the null points ≈ 65 / 119 mm). The anti-skate is automatic (nothing is set).",
+ "sources": [
+  "the app's own example (not a real product)"
+ ],
+ "specs": {
+  "Effective length": "218,5 mm",
+  "Overhang@@short": "18,5 mm",
+  "Effective mass": "10 g"
+ },
+ "physics": {
+  "effLength": 218.5,
+  "mountingDistance": 200.0,
+  "overhang": 18.5,
+  "offsetDeg": 24.9,
+  "effMass_g": 10.0,
+  "pivotHeight": 22.0,
+  "collarToTip": 31.0,
+  "collarZ": 22.0,
+  "bearing": "unipivot",
+  "vtaAdjustable": false,
+  "manufacturer": {
+   "name": "Example 8.6″ (the null points 65.1 / 118.8 mm)",
+   "d": 200.0,
+   "beta": 24.9
+  },
+  "counterweight": {
+   "mass_g": 55,
+   "xAtZeroVtf": -60.0
+  },
+  "tube": {
+   "radius": 7.0,
+   "taper": [
+    7.0,
+    4.2
+   ],
+   "mat": "carbon",
+   "nodes": [
+    {
+     "ref": "pivot",
+     "p": [
+      18.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      55.0,
+      2.802,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      100.0,
+      6.209,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      150.0,
+      9.995,
+      0.0
+     ]
+    },
+    {
+     "ref": "collar",
+     "p": [
+      -13.963,
+      -7.813,
+      0.0
+     ]
+    }
+   ]
+  },
+  "antiSkate": {
+   "mode": "auto"
+  }
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "armblack": {
+   "color": "#1a1a1d",
+   "metalness": 0.45,
+   "roughness": 0.5
+  },
+  "cwblack": {
+   "color": "#17171a",
+   "metalness": 0.55,
+   "roughness": 0.45
+  },
+  "carbon": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#15161a",
+   "hi": "#5d616b",
+   "tile": 4.6,
+   "bump": 0.9,
+   "metalness": 0.25,
+   "roughness": 0.32,
+   "clearcoat": 1.0
+  }
+ },
+ "groups": {
+  "base": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0,
+      0
+     ],
+     [
+      26,
+      0
+     ],
+     [
+      27,
+      1
+     ],
+     [
+      27,
+      3
+     ],
+     [
+      26,
+      4
+     ],
+     [
+      0,
+      4
+     ]
+    ],
+    "segments": 96,
+    "mat": "armblack",
+    "at": [
+     0,
+     0,
+     -24.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 12,
+    "h": 19,
+    "at": [
+     0,
+     0,
+     -14.5
+    ],
+    "mat": "armblack",
+    "segments": 48
+   }
+  ],
+  "pillar": [
+   {
+    "type": "cylinder",
+    "r": 10,
+    "h": 28,
+    "at": [
+     0,
+     0,
+     9
+    ],
+    "mat": "brushed",
+    "segments": 48
+   }
+  ],
+  "pivot": [
+   {
+    "type": "cylinder",
+    "r": 8.9,
+    "h": 40,
+    "axis": "x",
+    "at": [
+     -1.5,
+     0,
+     0
+    ],
+    "mat": "armblack",
+    "segments": 48
+   },
+   {
+    "type": "ring",
+    "r1": 8.9,
+    "r2": 9.7,
+    "h": 0.8,
+    "axis": "x",
+    "at": [
+     -20.5,
+     0,
+     0
+    ],
+    "mat": "matblack"
+   },
+   {
+    "type": "ring",
+    "r1": 8.9,
+    "r2": 9.7,
+    "h": 0.8,
+    "axis": "x",
+    "at": [
+     17.5,
+     0,
+     0
+    ],
+    "mat": "matblack"
+   }
+  ],
+  "counterweight": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0,
+      -11
+     ],
+     [
+      16.6,
+      -11
+     ],
+     [
+      18,
+      -9.6
+     ],
+     [
+      18,
+      9.8
+     ],
+     [
+      16.8,
+      11
+     ],
+     [
+      0,
+      11
+     ]
+    ],
+    "segments": 72,
+    "axis": "x",
+    "mat": "cwblack",
+    "at": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "collar": [
+   {
+    "type": "sphere",
+    "r": 0.4,
+    "mat": "carbon",
+    "at": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ }
+}

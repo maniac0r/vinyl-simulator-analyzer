@@ -1,0 +1,373 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "tonearm",
+ "id": "technics-sl-dl1-arm",
+ "name": "Technics SL-DL1 linear tracking arm",
+ "notes": "A linear-tracking arm: a short arm (the effective length 105 mm, the tracking error within ±0.1°, the effective mass 9 g including the cartridge, a gimbal bearing with a 4-point bearing) hangs from a carriage that moves along a rail in the rear box. The arm has a gimbal bearing - in the model the frame turns only around the vertical axis and the tube tilts in it. An optical sensor at the stylus detects the deflection of the arm from the groove and the carriage motor corrects it, so the arm stays perpendicular to the rail and the stylus follows the groove along a straight line through the spindle. In the simulation it is the “linear arm” mode: the carriage position is always computed so that the stylus lies on the selected radius; the “rail distance from the spindle” is the perpendicular distance of the rail from the track line (the ideal = the effective length 105 mm, overhang 0), the overhang and the cartridge angle then determine the tangential error δ = asin(overhang / r) − β. There is no anti-skate (the arm is perpendicular to the groove). The arm height (≈ 19 mm above the record), the shape of the carriage and the gimbal, and the effective mass of the arm alone (≈ 3 g = 9 g − 6 g cartridge) I estimated.",
+ "sources": [
+  "audio-database.com - Technics SL-DL1 (the arm specification)",
+  "photographs of the product from the user (2026-12-21)"
+ ],
+ "specs": {
+  "Type": "a linear-tracking (tangential) arm, a dynamic balance",
+  "Bearing": "a gimbal, a 4-point bearing",
+  "Effective length": "105 mm",
+  "Tracking error": "do ±0,1°",
+  "Effective mass": "9 g including the cartridge (the arm alone ≈ 3 g - an estimate)",
+  "Arm resonance": "12 Hz (the manufacturer's value with the EPC-P23)",
+  "Carriage drive": "a DC motor, an optical deflection sensor at the stylus",
+  "Tracking force": "set by a spring/dynamically (1.25 g according to the cartridge)",
+  "Anti-skate": "not needed (the arm is perpendicular to the groove)"
+ },
+ "physics": {
+  "linear": true,
+  "effLength": 105.0,
+  "mountingDistance": 105.0,
+  "overhang": 0.0,
+  "offsetDeg": 0.0,
+  "effMass_g": 3.0,
+  "pivotHeight": 19.0,
+  "collarToTip": 16.6,
+  "collarZ": 19.3,
+  "kappa": 0.0,
+  "bearing": "gimbal",
+  "vtaAdjustable": false,
+  "manufacturer": {
+   "name": "Technics SL-DL1 (linear-tracking arm, 105 mm)",
+   "d": 105.0,
+   "beta": 0.0
+  },
+  "antiSkate": {
+   "mode": "none"
+  },
+  "tube": {
+   "radius": 3.6,
+   "taper": [
+    4.4,
+    3.4
+   ],
+   "mat": "tubegrey",
+   "nodes": [
+    {
+     "ref": "pivot",
+     "p": [
+      6.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      30.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      60.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      80.4,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "ref": "collar",
+     "p": [
+      -5.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "ref": "collar",
+     "p": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  }
+ },
+ "materials": {
+  "alu": {
+   "color": "#c3c6cb",
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "polished": {
+   "color": "#e2e5e9",
+   "metalness": 1.0,
+   "roughness": 0.14
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "silverdark": {
+   "color": "#8e939b",
+   "metalness": 0.9,
+   "roughness": 0.4
+  },
+  "matblack": {
+   "color": "#0d0d0f",
+   "metalness": 0.1,
+   "roughness": 0.75
+  },
+  "carriage": {
+   "color": "#202125",
+   "metalness": 0.3,
+   "roughness": 0.45
+  },
+  "tubegrey": {
+   "color": "#a3a7ad",
+   "metalness": 0.85,
+   "roughness": 0.5
+  },
+  "btndark": {
+   "color": "#34353a",
+   "metalness": 0.3,
+   "roughness": 0.5
+  },
+  "frame": {
+   "color": "#0f0f11",
+   "metalness": 0.2,
+   "roughness": 0.35,
+   "clearcoat": 0.5
+  },
+  "btngrey": {
+   "color": "#7b7e85",
+   "metalness": 0.4,
+   "roughness": 0.45,
+   "clearcoat": 0.3
+  },
+  "white": {
+   "color": "#ecebe6",
+   "roughness": 0.5
+  },
+  "ledgreen": {
+   "color": "#8cf0a8",
+   "emissive": "#22d65c",
+   "roughness": 0.4
+  },
+  "gold": {
+   "color": "#e3b44c",
+   "metalness": 1.0,
+   "roughness": 0.18
+  }
+ },
+ "groups": {
+  "base": [
+   {
+    "type": "box",
+    "size": [
+     30.0,
+     20.0,
+     16.0
+    ],
+    "mat": "carriage",
+    "at": [
+     0.0,
+     14.0,
+     19.5
+    ],
+    "radius": 1.5
+   },
+   {
+    "type": "cylinder",
+    "r": 3.7,
+    "h": 28.0,
+    "segments": 32,
+    "mat": "silverdark",
+    "at": [
+     0.0,
+     13.0,
+     22.0
+    ],
+    "axis": "x"
+   },
+   {
+    "type": "box",
+    "size": [
+     30.0,
+     2.0,
+     12.0
+    ],
+    "mat": "matblack",
+    "at": [
+     0.0,
+     4.0,
+     19.5
+    ],
+    "radius": 0.5
+   },
+   {
+    "type": "box",
+    "size": [
+     8.0,
+     3.0,
+     4.0
+    ],
+    "mat": "ledgreen",
+    "at": [
+     -6.0,
+     2.2,
+     19.5
+    ]
+   }
+  ],
+  "yoke": [
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 15.0,
+    "segments": 32,
+    "mat": "alu",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     22.0,
+     2.4
+    ],
+    "mat": "btngrey",
+    "at": [
+     -2.0,
+     0.0,
+     -7.6
+    ],
+    "radius": 0.8
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     2.2,
+     15.0
+    ],
+    "mat": "btngrey",
+    "at": [
+     -2.0,
+     10.0,
+     0.0
+    ],
+    "radius": 0.6
+   },
+   {
+    "type": "box",
+    "size": [
+     6.0,
+     2.2,
+     15.0
+    ],
+    "mat": "btngrey",
+    "at": [
+     -2.0,
+     -10.0,
+     0.0
+    ],
+    "radius": 0.6
+   },
+   {
+    "type": "cylinder",
+    "r": 1.0,
+    "h": 22.0,
+    "segments": 16,
+    "mat": "chrome",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "axis": "y"
+   }
+  ],
+  "pivot": [
+   {
+    "type": "cylinder",
+    "r": 4.4,
+    "h": 10.0,
+    "segments": 32,
+    "mat": "tubegrey",
+    "at": [
+     4.0,
+     0.0,
+     0.0
+    ],
+    "axis": "x"
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 16.0,
+    "segments": 24,
+    "mat": "btndark",
+    "at": [
+     -8.0,
+     0.0,
+     0.0
+    ],
+    "axis": "x"
+   },
+   {
+    "type": "box",
+    "size": [
+     5.0,
+     3.0,
+     3.0
+    ],
+    "mat": "matblack",
+    "at": [
+     -17.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.2,
+    "h": 12.0,
+    "segments": 16,
+    "mat": "chrome",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "axis": "y"
+   }
+  ],
+  "collar": [
+   {
+    "type": "cylinder",
+    "r": 4.3,
+    "h": 5.0,
+    "segments": 32,
+    "mat": "silverdark",
+    "at": [
+     -2.5,
+     0.0,
+     0.0
+    ],
+    "axis": "x"
+   }
+  ]
+ }
+}

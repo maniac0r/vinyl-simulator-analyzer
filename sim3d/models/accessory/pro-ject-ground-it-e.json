@@ -1,0 +1,171 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "accessory",
+ "role": "platform",
+ "id": "pro-ject-ground-it-e",
+ "name": "Pro-Ject Ground it E (turntable base)",
+ "notes": "A heavy MDF board on four conical feet with damping rings, height adjustable. Dimensions and weight: as specified by the user (manufacturer data). The shape is a simplified model; vibration damping is not computed in the simulation yet (only the height and the look). The manufacturer states neither the damping in dB nor the resonance frequency.",
+ "sources": [
+  "Pro-Ject Audio Systems - Ground it E (as specified)"
+ ],
+ "specs": {
+  "Dimensions (W × D × H)": "480 × 390 × 51 mm (with the feet too)",
+  "Weight": "≈ 4 kg",
+  "Material": "MDF, conical feet with damping rings",
+  "Damping": "not stated by the manufacturer",
+  "Intended use": "turntables with a low to medium weight"
+ },
+ "physics": {
+  "height": 51,
+  "footprint": [
+   480,
+   390
+  ],
+  "mass_kg": 4.0,
+  "isolation": {
+   "points": [],
+   "source": "not stated by the manufacturer"
+  }
+ },
+ "materials": {
+  "mdf": {
+   "color": "#1c1c1f",
+   "roughness": 0.55,
+   "clearcoat": 0.15
+  },
+  "foot": {
+   "color": "#aeb3bc",
+   "metalness": 1.0,
+   "roughness": 0.35
+  },
+  "damp": {
+   "color": "#0b0b0d",
+   "roughness": 0.8
+  }
+ },
+ "groups": {
+  "board": [
+   {
+    "type": "box",
+    "size": [
+     480,
+     390,
+     30
+    ],
+    "at": [
+     0,
+     0,
+     36.0
+    ],
+    "mat": "mdf",
+    "radius": 2
+   }
+  ],
+  "feet": [
+   {
+    "type": "cylinder",
+    "r": 2.5,
+    "h": 21,
+    "at": [
+     -205,
+     -155,
+     10.5
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 10
+   },
+   {
+    "type": "ring",
+    "r1": 10.2,
+    "r2": 15,
+    "h": 3,
+    "at": [
+     -205,
+     -155,
+     19.5
+    ],
+    "mat": "damp",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 2.5,
+    "h": 21,
+    "at": [
+     -205,
+     155,
+     10.5
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 10
+   },
+   {
+    "type": "ring",
+    "r1": 10.2,
+    "r2": 15,
+    "h": 3,
+    "at": [
+     -205,
+     155,
+     19.5
+    ],
+    "mat": "damp",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 2.5,
+    "h": 21,
+    "at": [
+     205,
+     -155,
+     10.5
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 10
+   },
+   {
+    "type": "ring",
+    "r1": 10.2,
+    "r2": 15,
+    "h": 3,
+    "at": [
+     205,
+     -155,
+     19.5
+    ],
+    "mat": "damp",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 2.5,
+    "h": 21,
+    "at": [
+     205,
+     155,
+     10.5
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 10
+   },
+   {
+    "type": "ring",
+    "r1": 10.2,
+    "r2": 15,
+    "h": 3,
+    "at": [
+     205,
+     155,
+     19.5
+    ],
+    "mat": "damp",
+    "segments": 40
+   }
+  ]
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "cartridge",
+ "id": "example-cartridge",
+ "name": "Example - an MM cartridge (a template)",
+ "notes": "A template: a black body 25.5 × 17.4 mm, a thin cantilever, a nude elliptical diamond 8 × 18 µm. The values are made up.",
+ "sources": [
+  "the app's own example (not a real product)"
+ ],
+ "specs": {
+  "Type": "MM",
+  "Stylus": "elliptical 8 × 18 µm",
+  "Tracking force": "1,8 g"
+ },
+ "physics": {
+  "mass_g": 6.5,
+  "compliance": 20,
+  "vtfRec_g": 1.8,
+  "trackability_um": 70,
+  "separation_db": 25,
+  "vtaDeg": 20,
+  "sraDeg": 92,
+  "cantileverLen": 6.0,
+  "stylus": {
+   "type": "elliptical",
+   "form": "elliptical",
+   "mounting": "nude",
+   "r_scan_um": 8.0,
+   "r_side_um": 18.0,
+   "published": false,
+   "shank_w_um": 100,
+   "shank_d_um": 60,
+   "shank_len_um": 250,
+   "shank_published": false
+  },
+  "mount": {
+   "tip": [
+    9.5,
+    0.0,
+    -18.0
+   ],
+   "holeSpacing": 12.7,
+   "width": 17.4,
+   "length": 25.5
+  },
+  "suspension": [
+   4.304,
+   0.0,
+   -15.0
+  ]
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "body": {
+   "color": "#0d0d10",
+   "metalness": 0.2,
+   "roughness": 0.22,
+   "clearcoat": 0.9
+  },
+  "diamond": {
+   "color": "#bfe4ff",
+   "metalness": 0.0,
+   "roughness": 0.02,
+   "clearcoat": 1.0,
+   "opacity": 0.93
+  }
+ },
+ "groups": {
+  "body": [
+   {
+    "type": "box",
+    "size": [
+     25.5,
+     17.4,
+     14.5
+    ],
+    "radius": 1.2,
+    "at": [
+     2.75,
+     0,
+     -7.25
+    ],
+    "mat": "body"
+   }
+  ],
+  "cantilever": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0,
+      0,
+      0
+     ],
+     [
+      5.196,
+      0,
+      -3.0
+     ]
+    ],
+    "r": 0.3,
+    "caps": true,
+    "straight": true,
+    "mat": "alu"
+   }
+  ]
+ }
+}

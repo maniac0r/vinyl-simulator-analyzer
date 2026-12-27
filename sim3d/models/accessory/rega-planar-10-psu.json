@@ -1,0 +1,267 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "accessory",
+ "id": "rega-planar-10-psu",
+ "name": "Rega Planar 10 PSU",
+ "notes": "The dimensions 218 × 80 × 320 mm and the weight 3 kg are from the manufacturer's data; the power supply provides a stable low-noise 24 V supply for the motor and switches the speed 33⅓ / 45 (the turntable has no buttons). The look of the front panel (two speed buttons, an LED) is approximate. It has no effect on W&F in the simulation.",
+ "sources": [
+  "rega.co.uk - Planar 10 (power supply)"
+ ],
+ "specs": {
+  "Type": "an external low-noise power supply for the Planar 10 motor (a 33⅓ / 45 speed selector)",
+  "Dimensions": "218 × 80 × 320 mm (w × h × d), 3 kg",
+  "Output": "24 V (an estimate according to the motor)"
+ },
+ "role": "psu",
+ "physics": {
+  "size": [
+   218.0,
+   320.0,
+   80.0
+  ],
+  "mains_v": 230,
+  "mains_hz": 50,
+  "output_v": 24,
+  "anchors": {
+   "dcOut": [
+    -60.0,
+    164.0,
+    40.0
+   ],
+   "acIn": [
+    60.0,
+    164.0,
+    40.0
+   ]
+  }
+ },
+ "materials": {
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "led": {
+   "color": "#9fdcff",
+   "emissive": "#2f8cff",
+   "roughness": 0.4
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "psubody": {
+   "color": "#1a1b1e",
+   "metalness": 0.5,
+   "roughness": 0.45
+  },
+  "psupanel": {
+   "color": "#c6c9ce",
+   "metalness": 0.9,
+   "roughness": 0.35
+  },
+  "santoprene": {
+   "color": "#2b2c2f",
+   "metalness": 0.0,
+   "roughness": 0.85
+  }
+ },
+ "groups": {
+  "body": [
+   {
+    "type": "box",
+    "size": [
+     218.0,
+     312.0,
+     72.0
+    ],
+    "radius": 3.0,
+    "mat": "psubody",
+    "at": [
+     0.0,
+     4.0,
+     40.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     218.0,
+     6.0,
+     72.0
+    ],
+    "radius": 2.0,
+    "mat": "psupanel",
+    "at": [
+     0.0,
+     -157.0,
+     40.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 11.0,
+    "h": 4.0,
+    "segments": 32,
+    "mat": "santoprene",
+    "at": [
+     -87.0,
+     -130.0,
+     2.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 11.0,
+    "h": 4.0,
+    "segments": 32,
+    "mat": "santoprene",
+    "at": [
+     -87.0,
+     130.0,
+     2.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 11.0,
+    "h": 4.0,
+    "segments": 32,
+    "mat": "santoprene",
+    "at": [
+     87.0,
+     -130.0,
+     2.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 11.0,
+    "h": 4.0,
+    "segments": 32,
+    "mat": "santoprene",
+    "at": [
+     87.0,
+     130.0,
+     2.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Rega",
+    "size": [
+     60.0,
+     14.0
+    ],
+    "color": "#202124",
+    "face": "-y",
+    "weight": 700,
+    "at": [
+     0.0,
+     -160.05,
+     50.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.5,
+    "h": 4.0,
+    "axis": "y",
+    "segments": 40,
+    "mat": "brushed",
+    "at": [
+     -52.0,
+     -162.0,
+     26.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 7.5,
+    "h": 4.0,
+    "axis": "y",
+    "segments": 40,
+    "mat": "brushed",
+    "at": [
+     52.0,
+     -162.0,
+     26.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "33",
+    "size": [
+     12.0,
+     6.0
+    ],
+    "color": "#202124",
+    "face": "-y",
+    "weight": 600,
+    "at": [
+     -52.0,
+     -164.1,
+     26.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "45",
+    "size": [
+     12.0,
+     6.0
+    ],
+    "color": "#202124",
+    "face": "-y",
+    "weight": 600,
+    "at": [
+     52.0,
+     -164.1,
+     26.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.0,
+    "h": 1.0,
+    "axis": "y",
+    "segments": 20,
+    "mat": "led",
+    "at": [
+     0.0,
+     -160.6,
+     26.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 6.0,
+    "h": 6.0,
+    "axis": "y",
+    "segments": 32,
+    "mat": "matblack",
+    "at": [
+     -60.0,
+     161.0,
+     40.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     30.0,
+     6.0,
+     20.0
+    ],
+    "radius": 2.0,
+    "mat": "matblack",
+    "at": [
+     60.0,
+     161.0,
+     40.0
+    ]
+   }
+  ]
+ }
+}

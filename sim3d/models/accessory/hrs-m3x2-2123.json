@@ -1,0 +1,215 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "accessory",
+ "role": "platform",
+ "id": "hrs-m3x2-2123",
+ "name": "HRS M3X2-2123 (584 × 533 mm)",
+ "notes": "Reference Series M3X2 stand: more than 70 parts, six materials, two polymer layers for damping resonances, aluminum and polished black granite. Dimensions and weight: as specified by the user (manufacturer data). The shape is a simplified model; vibration damping is not computed in the simulation yet (only the height and the look). The manufacturer does not state a universal damping in dB.",
+ "sources": [
+  "HRS (Harmonic Resolution Systems) - M3X2 (as specified)"
+ ],
+ "specs": {
+  "Dimensions (W × D × H)": "584 × 533 × 76 mm",
+  "Weight": "27,8 kg",
+  "Materials": "6 (aluminum, polished black granite, two polymer layers …)",
+  "Foot variants": "SF (< 20 Hz - 40 kHz), LF (< 10 Hz - 40 kHz; recommended for turntables), G7",
+  "Damping": "no universal dB value is stated"
+ },
+ "physics": {
+  "height": 76,
+  "footprint": [
+   584,
+   533
+  ],
+  "mass_kg": 27.8,
+  "isolation": {
+   "points": [],
+   "source": "not stated by the manufacturer"
+  }
+ },
+ "materials": {
+  "granite": {
+   "color": "#0a0a0c",
+   "roughness": 0.12,
+   "clearcoat": 1.0,
+   "metalness": 0.1
+  },
+  "alu": {
+   "color": "#b4b9c1",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "poly": {
+   "color": "#1d1e21",
+   "roughness": 0.8
+  },
+  "core": {
+   "color": "#2a2c30",
+   "roughness": 0.6
+  },
+  "foot": {
+   "color": "#1a1a1d",
+   "metalness": 0.8,
+   "roughness": 0.4
+  }
+ },
+ "groups": {
+  "feet": [
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 18,
+    "at": [
+     -247.0,
+     -226.5,
+     9.0
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 20
+   },
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 18,
+    "at": [
+     -247.0,
+     226.5,
+     9.0
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 20
+   },
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 18,
+    "at": [
+     247.0,
+     -226.5,
+     9.0
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 20
+   },
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 18,
+    "at": [
+     247.0,
+     226.5,
+     9.0
+    ],
+    "mat": "foot",
+    "segments": 40,
+    "r2": 20
+   }
+  ],
+  "frame": [
+   {
+    "type": "box",
+    "size": [
+     584,
+     533,
+     6
+    ],
+    "at": [
+     0,
+     0,
+     21.0
+    ],
+    "mat": "alu"
+   },
+   {
+    "type": "box",
+    "size": [
+     580,
+     529,
+     3
+    ],
+    "at": [
+     0,
+     0,
+     25.5
+    ],
+    "mat": "poly"
+   },
+   {
+    "type": "box",
+    "size": [
+     580,
+     529,
+     8
+    ],
+    "at": [
+     0,
+     0,
+     31.0
+    ],
+    "mat": "alu",
+    "radius": 1
+   },
+   {
+    "type": "box",
+    "size": [
+     570,
+     519,
+     12
+    ],
+    "at": [
+     0,
+     0,
+     41.0
+    ],
+    "mat": "core"
+   },
+   {
+    "type": "box",
+    "size": [
+     580,
+     529,
+     8
+    ],
+    "at": [
+     0,
+     0,
+     51.0
+    ],
+    "mat": "alu",
+    "radius": 1
+   },
+   {
+    "type": "box",
+    "size": [
+     580,
+     529,
+     3
+    ],
+    "at": [
+     0,
+     0,
+     56.5
+    ],
+    "mat": "poly"
+   },
+   {
+    "type": "box",
+    "size": [
+     584,
+     533,
+     18
+    ],
+    "at": [
+     0,
+     0,
+     67.0
+    ],
+    "mat": "granite",
+    "radius": 1
+   }
+  ]
+ }
+}

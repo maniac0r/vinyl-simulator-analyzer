@@ -1,0 +1,634 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "cartridge",
+ "id": "grado-epoch3",
+ "name": "Grado Epoch3 (MI)",
+ "notes": "The weight 12 g, the tracking force 1.6 - 1.9 g, the compliance 20 µm/mN, the output 1.0 mV (moving iron - MI, not MC), the resistance 91 - 95 Ω, the inductance 8 mH, the channel separation 35 dB on average, and the bonded stylus (a diamond attached to the cantilever) and the body of Honduran kokobolo with a sapphire cantilever and a diamond stylus are from the Grado specification. The cantilever is inserted deep back into the body (Stereophile) - so the stylus is only ≈ 5 mm in front of the mounting holes (an estimate). Grado does not state the stylus radii; I used a typical elliptical 8/18 µm, the cantilever length (6.4 mm), the stylus height (16.6 mm), the shape and dimensions of the body (19 × 23 mm) and the recommended tracking force 1.7 g - all estimated from photographs. I did not take the tracking ability from the catalogue (80 µm is an estimate).",
+ "sources": [
+  "Grado - Lineage Epoch3 (retailers: musicdirect.com, elusivedisc.com, audioadvisor.com)",
+  "Stereophile - Analog Corner 268: Grado Lineage Epoch",
+  "the product photographs (gradolabs.com)"
+ ],
+ "specs": {
+  "Type": "MI (moving iron), a low output 1.0 mV",
+  "Body": "Honduran kokobolo (heat aged)",
+  "Cantilever": "sapphire",
+  "Stylus": "diamond, special elliptical (the dimensions are not published)",
+  "Weight": "12 g",
+  "Tracking force": "1,6 - 1,9 g",
+  "Compliance": "20 µm/mN",
+  "Resistance": "91 - 95 Ω",
+  "Inductance": "8 mH",
+  "Load@@load": "10 - 47 kΩ",
+  "Frequency response": "5 - 70 kHz",
+  "Channel separation": "on average 35 dB (10 Hz - 30 kHz)"
+ },
+ "physics": {
+  "mass_g": 12.0,
+  "compliance": 20,
+  "vtfRec_g": 1.7,
+  "trackability_um": 80,
+  "separation_db": 35,
+  "vtaDeg": 20,
+  "sraDeg": 92,
+  "cantileverLen": 6.4,
+  "stylus": {
+   "type": "elliptical",
+   "form": "special-elliptical",
+   "mounting": "bonded",
+   "r_scan_um": 8.0,
+   "r_side_um": 18.0,
+   "published": false,
+   "shank_w_um": 84,
+   "shank_d_um": 84,
+   "shank_len_um": 190,
+   "shank_published": false
+  },
+  "mount": {
+   "tip": [
+    5.0,
+    0.0,
+    -16.6
+   ],
+   "holeSpacing": 12.7,
+   "width": 19.0,
+   "length": 23.0
+  },
+  "suspension": [
+   -1.014,
+   0.0,
+   -14.411
+  ]
+ },
+ "materials": {
+  "body": {
+   "color": "#0d0d10",
+   "metalness": 0.2,
+   "roughness": 0.22,
+   "clearcoat": 0.9
+  },
+  "holder": {
+   "color": "#2a2b30",
+   "metalness": 0.25,
+   "roughness": 0.4
+  },
+  "silver": {
+   "color": "#c9ccd1",
+   "metalness": 1.0,
+   "roughness": 0.28
+  },
+  "alu": {
+   "color": "#bfc3c8",
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "gold": {
+   "color": "#e3b44c",
+   "metalness": 1.0,
+   "roughness": 0.18
+  },
+  "diamond": {
+   "color": "#bfe4ff",
+   "metalness": 0.0,
+   "roughness": 0.02,
+   "clearcoat": 1.0,
+   "opacity": 0.93
+  },
+  "clear": {
+   "color": "#e2ecf2",
+   "metalness": 0.0,
+   "roughness": 0.1,
+   "clearcoat": 1.0,
+   "opacity": 0.24
+  },
+  "topblock": {
+   "color": "#2b2c30",
+   "metalness": 0.15,
+   "roughness": 0.6
+  },
+  "core": {
+   "color": "#1f2024",
+   "metalness": 0.2,
+   "roughness": 0.62
+  },
+  "plate": {
+   "color": "#0a0a0c",
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "resin": {
+   "color": "#ffffff",
+   "texture": "marble",
+   "base": "#6d0d19",
+   "light": "#c4213a",
+   "dark": "#32050b",
+   "tile": 22.0,
+   "metalness": 0.0,
+   "roughness": 0.2,
+   "clearcoat": 1.0
+  },
+  "label": {
+   "color": "#e6d6a4",
+   "metalness": 0.0,
+   "roughness": 0.55
+  },
+  "sq_blue": {
+   "color": "#1c6fcf",
+   "roughness": 0.5
+  },
+  "sq_green": {
+   "color": "#1fa043",
+   "roughness": 0.5
+  },
+  "sq_white": {
+   "color": "#e8e8ea",
+   "roughness": 0.5
+  },
+  "sq_red": {
+   "color": "#d02a24",
+   "roughness": 0.5
+  },
+  "satin": {
+   "color": "#17171a",
+   "metalness": 0.35,
+   "roughness": 0.38,
+   "clearcoat": 0.5
+  },
+  "cocobolo": {
+   "color": "#ffffff",
+   "texture": "wood",
+   "base": "#6a3320",
+   "grain": "#321408",
+   "roughness": 0.32,
+   "clearcoat": 0.7,
+   "specular": 0.4
+  },
+  "gradosapph": {
+   "color": "#9cc7ec",
+   "metalness": 0.0,
+   "roughness": 0.05,
+   "clearcoat": 1.0,
+   "opacity": 0.5
+  },
+  "gradogold": {
+   "color": "#e8b948",
+   "metalness": 1.0,
+   "roughness": 0.2
+  },
+  "blue": {
+   "color": "#1f4fd0",
+   "roughness": 0.5
+  },
+  "red": {
+   "color": "#c8231e",
+   "roughness": 0.5
+  },
+  "green": {
+   "color": "#1c8a3a",
+   "roughness": 0.5
+  },
+  "white": {
+   "color": "#f2f2f2",
+   "roughness": 0.5
+  }
+ },
+ "groups": {
+  "body": [
+   {
+    "type": "mesh",
+    "v": [
+     [
+      -13.5,
+      -8.7,
+      0.0
+     ],
+     [
+      -13.5,
+      8.7,
+      0.0
+     ],
+     [
+      -12.7,
+      -9.5,
+      0.0
+     ],
+     [
+      -12.7,
+      9.5,
+      0.0
+     ],
+     [
+      8.7,
+      -9.5,
+      0.0
+     ],
+     [
+      8.7,
+      9.5,
+      0.0
+     ],
+     [
+      9.5,
+      -8.7,
+      0.0
+     ],
+     [
+      9.5,
+      8.7,
+      0.0
+     ],
+     [
+      -10.0,
+      -7.5,
+      -13.4
+     ],
+     [
+      -10.0,
+      7.5,
+      -13.4
+     ],
+     [
+      9.0,
+      -7.5,
+      -13.4
+     ],
+     [
+      9.0,
+      7.5,
+      -13.4
+     ],
+     [
+      -13.2,
+      -8.9,
+      -8.0
+     ],
+     [
+      -13.2,
+      8.9,
+      -8.0
+     ]
+    ],
+    "f": [
+     [
+      10,
+      12,
+      8
+     ],
+     [
+      2,
+      0,
+      12
+     ],
+     [
+      13,
+      3,
+      5
+     ],
+     [
+      13,
+      5,
+      11
+     ],
+     [
+      7,
+      11,
+      5
+     ],
+     [
+      4,
+      10,
+      6
+     ],
+     [
+      4,
+      12,
+      10
+     ],
+     [
+      4,
+      2,
+      12
+     ],
+     [
+      9,
+      13,
+      11
+     ],
+     [
+      1,
+      3,
+      13
+     ],
+     [
+      7,
+      6,
+      10
+     ],
+     [
+      7,
+      10,
+      11
+     ],
+     [
+      9,
+      11,
+      10
+     ],
+     [
+      9,
+      10,
+      8
+     ],
+     [
+      9,
+      8,
+      12
+     ],
+     [
+      9,
+      12,
+      13
+     ],
+     [
+      1,
+      4,
+      6
+     ],
+     [
+      1,
+      0,
+      2
+     ],
+     [
+      1,
+      5,
+      3
+     ],
+     [
+      1,
+      6,
+      7
+     ],
+     [
+      1,
+      7,
+      5
+     ],
+     [
+      1,
+      2,
+      4
+     ],
+     [
+      1,
+      13,
+      12
+     ],
+     [
+      1,
+      12,
+      0
+     ]
+    ],
+    "mat": "cocobolo",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     8.0,
+     5.6,
+     0.3
+    ],
+    "radius": 0.4,
+    "mat": "plate",
+    "at": [
+     4.8,
+     0.0,
+     -13.5
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.6,
+    "h": 0.5,
+    "segments": 40,
+    "mat": "gradogold",
+    "at": [
+     3.2,
+     0.0,
+     -13.65
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.4,
+    "h": 0.7,
+    "segments": 24,
+    "mat": "plate",
+    "at": [
+     3.2,
+     0.0,
+     -13.8
+    ]
+   },
+   {
+    "type": "text",
+    "text": "GRADO",
+    "size": [
+     11.0,
+     3.2
+    ],
+    "color": "#241008",
+    "weight": 800,
+    "at": [
+     -1.0,
+     0.0,
+     0.04
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.0,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "plate",
+    "at": [
+     0.0,
+     6.35,
+     0.1
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.0,
+    "h": 0.3,
+    "segments": 20,
+    "mat": "plate",
+    "at": [
+     0.0,
+     -6.35,
+     0.1
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     1.0,
+     11.0,
+     10.0
+    ],
+    "radius": 0.3,
+    "mat": "plate",
+    "at": [
+     -14.0,
+     0.0,
+     -5.65
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.46,
+    "h": 4.0,
+    "axis": "x",
+    "segments": 14,
+    "mat": "gradogold",
+    "at": [
+     -16.1,
+     2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.72,
+    "h": 1.4,
+    "axis": "x",
+    "segments": 14,
+    "mat": "blue",
+    "at": [
+     -15.2,
+     2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.46,
+    "h": 4.0,
+    "axis": "x",
+    "segments": 14,
+    "mat": "gradogold",
+    "at": [
+     -16.1,
+     2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.72,
+    "h": 1.4,
+    "axis": "x",
+    "segments": 14,
+    "mat": "white",
+    "at": [
+     -15.2,
+     2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.46,
+    "h": 4.0,
+    "axis": "x",
+    "segments": 14,
+    "mat": "gradogold",
+    "at": [
+     -16.1,
+     -2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.72,
+    "h": 1.4,
+    "axis": "x",
+    "segments": 14,
+    "mat": "green",
+    "at": [
+     -15.2,
+     -2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.46,
+    "h": 4.0,
+    "axis": "x",
+    "segments": 14,
+    "mat": "gradogold",
+    "at": [
+     -16.1,
+     -2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.72,
+    "h": 1.4,
+    "axis": "x",
+    "segments": 14,
+    "mat": "red",
+    "at": [
+     -15.2,
+     -2.54,
+     -7.9
+    ]
+   }
+  ],
+  "cantilever": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      6.114,
+      0.0,
+      -1.689
+     ]
+    ],
+    "r": 0.15,
+    "straight": true,
+    "caps": true,
+    "mat": "gradosapph"
+   }
+  ],
+  "stylus": [
+   {
+    "type": "cylinder",
+    "r": 0.045,
+    "h": 0.26,
+    "mat": "silver",
+    "at": [
+     0.0,
+     0.0,
+     0.3
+    ],
+    "name": "stylusPin"
+   }
+  ]
+ }
+}

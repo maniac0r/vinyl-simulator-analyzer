@@ -1,0 +1,940 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "cartridge",
+ "id": "wilson-benesch-tessellate-ti-s",
+ "name": "Wilson Benesch Tessellate Ti-S (MC, sapphire)",
+ "notes": "The weight 17.1 g, the tracking force 1.35 g (recommended 1.0 - 1.4 g), the dynamic compliance 15 µm/mN, the output 0.35 mV at 3.54 cm/s, the internal resistance 6 Ω, the tracking ability 80 µm (315 Hz) and the tracking angle 20° are from the Wilson Benesch specification (Tessellate Ti Cartridge Specifications v1.3). The cantilever is hybrid - a sapphire cantilever, a Micro Ridge stylus 3 × 80 µm (bonded) with a carbon (U.D.) damping ring at the root. The body and the headshell are made of titanium printed by laser sintering (SLS) with a tessellated semi-open structure - in 3D it is a block with hexagonal openings across the whole width, through which the coils can be seen. The ellipse radius 5 × 150 µm for the Ti-B is thus stated in the manufacturer's specification (used unchanged). The body dimensions, the cantilever length (6 mm), the stylus height (17.6 mm) and the stylus position in front of the mounting holes (9 mm) the manufacturer does not state - it is an estimate from photographs. The cartridge is intended for the GRAVITON Ti arm, where it is mounted under a carbon headshell with a titanium fin extension (FIN).",
+ "sources": [
+  "Wilson Benesch - GMT Tessellate Ti Cartridge Specifications v1.3 (wilson-benesch.com)",
+  "wilson-benesch.com - Tessellate Ti-B/S/D (the product pages, the technology)",
+  "hifiverse.io - Tessellate Ti",
+  "the product photographs (wilson-benesch.com)"
+ ],
+ "specs": {
+  "Type": "MC, low output",
+  "Cantilever": "a sapphire cantilever, a Micro Ridge stylus 3 × 80 µm (bonded)",
+  "Stylus": "micro-ridge 3 × 80 µm",
+  "Body": "titanium (SLS), a tessellated semi-open structure",
+  "Weight": "17,1 g",
+  "Tracking force": "1,35 g",
+  "Compliance": "15 µm/mN (dynamic)",
+  "Output": "0.35 mV at 3.54 cm/s",
+  "Impedance": "6 Ω",
+  "Load@@load": "100 - 330 Ω",
+  "Tracking ability": "80 µm (315 Hz)",
+  "Tracking angle": "20°",
+  "Channel separation": "more than 30 dB (1 kHz)"
+ },
+ "physics": {
+  "mass_g": 17.1,
+  "compliance": 15,
+  "vtfRec_g": 1.35,
+  "trackability_um": 80,
+  "separation_db": 30,
+  "vtaDeg": 20,
+  "sraDeg": 92,
+  "cantileverLen": 6.0,
+  "stylus": {
+   "type": "microline",
+   "form": "micro-ridge",
+   "mounting": "bonded",
+   "r_scan_um": 3.0,
+   "r_side_um": 80.0,
+   "published": true,
+   "shank_w_um": 84,
+   "shank_d_um": 84,
+   "shank_len_um": 190,
+   "shank_published": false
+  },
+  "mount": {
+   "tip": [
+    9.0,
+    0.0,
+    -17.6
+   ],
+   "holeSpacing": 12.7,
+   "width": 16.8,
+   "length": 23.0
+  },
+  "suspension": [
+   3.362,
+   0.0,
+   -15.548
+  ]
+ },
+ "materials": {
+  "body": {
+   "color": "#0d0d10",
+   "metalness": 0.2,
+   "roughness": 0.22,
+   "clearcoat": 0.9
+  },
+  "holder": {
+   "color": "#2a2b30",
+   "metalness": 0.25,
+   "roughness": 0.4
+  },
+  "silver": {
+   "color": "#c9ccd1",
+   "metalness": 1.0,
+   "roughness": 0.28
+  },
+  "alu": {
+   "color": "#bfc3c8",
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "gold": {
+   "color": "#e3b44c",
+   "metalness": 1.0,
+   "roughness": 0.18
+  },
+  "diamond": {
+   "color": "#bfe4ff",
+   "metalness": 0.0,
+   "roughness": 0.02,
+   "clearcoat": 1.0,
+   "opacity": 0.93
+  },
+  "clear": {
+   "color": "#e2ecf2",
+   "metalness": 0.0,
+   "roughness": 0.1,
+   "clearcoat": 1.0,
+   "opacity": 0.24
+  },
+  "topblock": {
+   "color": "#2b2c30",
+   "metalness": 0.15,
+   "roughness": 0.6
+  },
+  "core": {
+   "color": "#1f2024",
+   "metalness": 0.2,
+   "roughness": 0.62
+  },
+  "plate": {
+   "color": "#0a0a0c",
+   "metalness": 0.1,
+   "roughness": 0.5
+  },
+  "resin": {
+   "color": "#ffffff",
+   "texture": "marble",
+   "base": "#6d0d19",
+   "light": "#c4213a",
+   "dark": "#32050b",
+   "tile": 22.0,
+   "metalness": 0.0,
+   "roughness": 0.2,
+   "clearcoat": 1.0
+  },
+  "label": {
+   "color": "#e6d6a4",
+   "metalness": 0.0,
+   "roughness": 0.55
+  },
+  "sq_blue": {
+   "color": "#1c6fcf",
+   "roughness": 0.5
+  },
+  "sq_green": {
+   "color": "#1fa043",
+   "roughness": 0.5
+  },
+  "sq_white": {
+   "color": "#e8e8ea",
+   "roughness": 0.5
+  },
+  "sq_red": {
+   "color": "#d02a24",
+   "roughness": 0.5
+  },
+  "satin": {
+   "color": "#17171a",
+   "metalness": 0.35,
+   "roughness": 0.38,
+   "clearcoat": 0.5
+  },
+  "ti": {
+   "color": "#9a9da3",
+   "metalness": 1.0,
+   "roughness": 0.5
+  },
+  "tipol": {
+   "color": "#d4d7dc",
+   "metalness": 1.0,
+   "roughness": 0.16
+  },
+  "coil": {
+   "color": "#b46a28",
+   "metalness": 0.85,
+   "roughness": 0.4
+  },
+  "carbonsl": {
+   "color": "#0f1013",
+   "metalness": 0.2,
+   "roughness": 0.35,
+   "clearcoat": 1.0
+  },
+  "sapphire": {
+   "color": "#9cc7ec",
+   "metalness": 0.0,
+   "roughness": 0.05,
+   "clearcoat": 1.0,
+   "opacity": 0.55
+  },
+  "boron": {
+   "color": "#4a4d53",
+   "metalness": 0.5,
+   "roughness": 0.4
+  },
+  "diacant": {
+   "color": "#d7ecff",
+   "metalness": 0.0,
+   "roughness": 0.03,
+   "clearcoat": 1.0,
+   "opacity": 0.5
+  },
+  "blue": {
+   "color": "#1f4fd0",
+   "roughness": 0.5
+  },
+  "red": {
+   "color": "#c8231e",
+   "roughness": 0.5
+  },
+  "green": {
+   "color": "#1c8a3a",
+   "roughness": 0.5
+  },
+  "white": {
+   "color": "#f2f2f2",
+   "roughness": 0.5
+  }
+ },
+ "groups": {
+  "body": [
+   {
+    "type": "extrude",
+    "plane": "xz",
+    "depth": 16.8,
+    "outline": [
+     [
+      -15.0,
+      -1.6
+     ],
+     [
+      -14.9,
+      -0.9
+     ],
+     [
+      -14.6,
+      -0.4
+     ],
+     [
+      -14.1,
+      -0.1
+     ],
+     [
+      -13.4,
+      0.0
+     ],
+     [
+      6.6,
+      0.0
+     ],
+     [
+      7.213,
+      -0.087
+     ],
+     [
+      7.65,
+      -0.35
+     ],
+     [
+      7.912,
+      -0.787
+     ],
+     [
+      8.0,
+      -1.4
+     ],
+     [
+      8.0,
+      -5.3
+     ],
+     [
+      7.974,
+      -5.895
+     ],
+     [
+      7.896,
+      -6.481
+     ],
+     [
+      7.766,
+      -7.058
+     ],
+     [
+      7.583,
+      -7.625
+     ],
+     [
+      5.486,
+      -13.287
+     ],
+     [
+      5.186,
+      -13.862
+     ],
+     [
+      4.772,
+      -14.272
+     ],
+     [
+      4.243,
+      -14.518
+     ],
+     [
+      3.6,
+      -14.6
+     ],
+     [
+      -13.4,
+      -14.6
+     ],
+     [
+      -14.1,
+      -14.5
+     ],
+     [
+      -14.6,
+      -14.2
+     ],
+     [
+      -14.9,
+      -13.7
+     ],
+     [
+      -15.0,
+      -13.0
+     ]
+    ],
+    "bevel": 0.35,
+    "holes": [
+     {
+      "poly": [
+       [
+        -11.48,
+        -3.6
+       ],
+       [
+        -12.34,
+        -2.11
+       ],
+       [
+        -14.06,
+        -2.11
+       ],
+       [
+        -14.92,
+        -3.6
+       ],
+       [
+        -14.06,
+        -5.09
+       ],
+       [
+        -12.34,
+        -5.09
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        -11.48,
+        -7.45
+       ],
+       [
+        -12.34,
+        -5.96
+       ],
+       [
+        -14.06,
+        -5.96
+       ],
+       [
+        -14.92,
+        -7.45
+       ],
+       [
+        -14.06,
+        -8.94
+       ],
+       [
+        -12.34,
+        -8.94
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        -11.48,
+        -11.3
+       ],
+       [
+        -12.34,
+        -9.81
+       ],
+       [
+        -14.06,
+        -9.81
+       ],
+       [
+        -14.92,
+        -11.3
+       ],
+       [
+        -14.06,
+        -12.79
+       ],
+       [
+        -12.34,
+        -12.79
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        -7.93,
+        -5.52
+       ],
+       [
+        -8.79,
+        -4.03
+       ],
+       [
+        -10.51,
+        -4.03
+       ],
+       [
+        -11.37,
+        -5.52
+       ],
+       [
+        -10.51,
+        -7.01
+       ],
+       [
+        -8.79,
+        -7.01
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        -7.93,
+        -9.37
+       ],
+       [
+        -8.79,
+        -7.88
+       ],
+       [
+        -10.51,
+        -7.88
+       ],
+       [
+        -11.37,
+        -9.37
+       ],
+       [
+        -10.51,
+        -10.86
+       ],
+       [
+        -8.79,
+        -10.86
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        -4.38,
+        -3.6
+       ],
+       [
+        -5.24,
+        -2.11
+       ],
+       [
+        -6.96,
+        -2.11
+       ],
+       [
+        -7.82,
+        -3.6
+       ],
+       [
+        -6.96,
+        -5.09
+       ],
+       [
+        -5.24,
+        -5.09
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        -4.38,
+        -7.45
+       ],
+       [
+        -5.24,
+        -5.96
+       ],
+       [
+        -6.96,
+        -5.96
+       ],
+       [
+        -7.82,
+        -7.45
+       ],
+       [
+        -6.96,
+        -8.94
+       ],
+       [
+        -5.24,
+        -8.94
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        -4.38,
+        -11.3
+       ],
+       [
+        -5.24,
+        -9.81
+       ],
+       [
+        -6.96,
+        -9.81
+       ],
+       [
+        -7.82,
+        -11.3
+       ],
+       [
+        -6.96,
+        -12.79
+       ],
+       [
+        -5.24,
+        -12.79
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        -0.83,
+        -5.52
+       ],
+       [
+        -1.69,
+        -4.03
+       ],
+       [
+        -3.41,
+        -4.03
+       ],
+       [
+        -4.27,
+        -5.52
+       ],
+       [
+        -3.41,
+        -7.01
+       ],
+       [
+        -1.69,
+        -7.01
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        -0.83,
+        -9.37
+       ],
+       [
+        -1.69,
+        -7.88
+       ],
+       [
+        -3.41,
+        -7.88
+       ],
+       [
+        -4.27,
+        -9.37
+       ],
+       [
+        -3.41,
+        -10.86
+       ],
+       [
+        -1.69,
+        -10.86
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        2.72,
+        -3.6
+       ],
+       [
+        1.86,
+        -2.11
+       ],
+       [
+        0.14,
+        -2.11
+       ],
+       [
+        -0.72,
+        -3.6
+       ],
+       [
+        0.14,
+        -5.09
+       ],
+       [
+        1.86,
+        -5.09
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        2.72,
+        -7.45
+       ],
+       [
+        1.86,
+        -5.96
+       ],
+       [
+        0.14,
+        -5.96
+       ],
+       [
+        -0.72,
+        -7.45
+       ],
+       [
+        0.14,
+        -8.94
+       ],
+       [
+        1.86,
+        -8.94
+       ]
+      ]
+     },
+     {
+      "poly": [
+       [
+        2.72,
+        -11.3
+       ],
+       [
+        1.86,
+        -9.81
+       ],
+       [
+        0.14,
+        -9.81
+       ],
+       [
+        -0.72,
+        -11.3
+       ],
+       [
+        0.14,
+        -12.79
+       ],
+       [
+        1.86,
+        -12.79
+       ]
+      ]
+     }
+    ],
+    "mat": "ti",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     10.8,
+     9.0,
+     9.6
+    ],
+    "radius": 0.4,
+    "mat": "coil",
+    "at": [
+     -8.8,
+     0.0,
+     -6.9
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     7.5,
+     9.0,
+     2.2
+    ],
+    "radius": 0.3,
+    "mat": "core",
+    "at": [
+     4.0,
+     0.0,
+     -10.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     7.5,
+     7.2,
+     1.6
+    ],
+    "radius": 0.4,
+    "mat": "ti",
+    "at": [
+     3.6,
+     0.0,
+     -15.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.0,
+    "h": 0.5,
+    "segments": 20,
+    "mat": "plate",
+    "at": [
+     0.0,
+     6.35,
+     0.25
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.0,
+    "h": 0.5,
+    "segments": 20,
+    "mat": "plate",
+    "at": [
+     0.0,
+     -6.35,
+     0.25
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     1.0,
+     11.0,
+     10.5
+    ],
+    "radius": 0.3,
+    "mat": "plate",
+    "at": [
+     -15.5,
+     0.0,
+     -5.65
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.46,
+    "h": 4.0,
+    "axis": "x",
+    "segments": 14,
+    "mat": "gold",
+    "at": [
+     -17.6,
+     2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.72,
+    "h": 1.4,
+    "axis": "x",
+    "segments": 14,
+    "mat": "blue",
+    "at": [
+     -16.7,
+     2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.46,
+    "h": 4.0,
+    "axis": "x",
+    "segments": 14,
+    "mat": "gold",
+    "at": [
+     -17.6,
+     2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.72,
+    "h": 1.4,
+    "axis": "x",
+    "segments": 14,
+    "mat": "white",
+    "at": [
+     -16.7,
+     2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.46,
+    "h": 4.0,
+    "axis": "x",
+    "segments": 14,
+    "mat": "gold",
+    "at": [
+     -17.6,
+     -2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.72,
+    "h": 1.4,
+    "axis": "x",
+    "segments": 14,
+    "mat": "green",
+    "at": [
+     -16.7,
+     -2.54,
+     -3.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.46,
+    "h": 4.0,
+    "axis": "x",
+    "segments": 14,
+    "mat": "gold",
+    "at": [
+     -17.6,
+     -2.54,
+     -7.9
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.72,
+    "h": 1.4,
+    "axis": "x",
+    "segments": 14,
+    "mat": "red",
+    "at": [
+     -16.7,
+     -2.54,
+     -7.9
+    ]
+   }
+  ],
+  "cantilever": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      0.0,
+      0.0,
+      0.0
+     ],
+     [
+      5.738,
+      0.0,
+      -1.552
+     ]
+    ],
+    "r": 0.15,
+    "straight": true,
+    "caps": true,
+    "mat": "sapphire"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.34,
+    "h": 1.7,
+    "axis": "x",
+    "mat": "carbonsl",
+    "at": [
+     1.148,
+     0.0,
+     -0.31
+    ],
+    "rot": [
+     0.0,
+     15.136,
+     0.0
+    ]
+   }
+  ],
+  "stylus": [
+   {
+    "type": "cylinder",
+    "r": 0.045,
+    "h": 0.26,
+    "mat": "silver",
+    "at": [
+     0.0,
+     0.0,
+     0.3
+    ],
+    "name": "stylusPin"
+   }
+  ]
+ }
+}

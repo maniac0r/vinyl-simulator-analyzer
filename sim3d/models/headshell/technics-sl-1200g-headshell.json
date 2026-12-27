@@ -1,0 +1,1064 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "headshell",
+ "id": "technics-sl-1200g-headshell",
+ "name": "Technics SL-1200G headshell (JIS)",
+ "notes": "A standard Technics headshell (JIS, the spacing 12.7 mm, 4 pins Ø 1.2 mm), the weight 7.6 g according to the specification. The shape follows photographs: a flat black top with three round windows, a small hole and two long slots in the flange, a U-profile with side walls on BOTH sides, whose lower edge forms a smooth arc (from the rear wall the height ≈ 12 mm falls to the flange), a silver bayonet at half the height of the rear wall (Ø 7.3 mm, the flange Ø 10.5 mm, a black O-ring) and a finger lever with a bent tip. The dimensions are measured from photographs (the scale from the slot spacing); the wall thicknesses are an estimate.",
+ "sources": [
+  "Technics SL-1200G - Specifications (technics.com)",
+  "photographs of the product from the user (2026-12-06)"
+ ],
+ "specs": {
+  "Type": "removable, JIS (pins Ø 1.2 mm)",
+  "Slot spacing": "12,7 mm (½″)",
+  "Weight": "7,6 g",
+  "Compatible cartridges": "5.6 - 12.0 g (without an additional weight)"
+ },
+ "physics": {
+  "mountingFaceZ": 3.6,
+  "holeX": 40.0,
+  "holeSpacing": 12.7,
+  "slotTravel_mm": 4.5,
+  "mass_g": 7.6,
+  "integrated": false,
+  "wiresFollowPins": true,
+  "wireClipOverlap": 1.0
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "rubber": {
+   "color": "#101012",
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "felt": {
+   "color": "#2b2b2e",
+   "metalness": 0.0,
+   "roughness": 1.0
+  },
+  "beltblack": {
+   "color": "#0c0c0d",
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "carbon": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#15161a",
+   "hi": "#5d616b",
+   "tile": 4.6,
+   "bump": 0.9,
+   "metalness": 0.25,
+   "roughness": 0.32,
+   "clearcoat": 1.0
+  },
+  "cwblack": {
+   "color": "#17171a",
+   "metalness": 0.55,
+   "roughness": 0.45
+  },
+  "thread": {
+   "color": "#e8e4d8",
+   "metalness": 0.0,
+   "roughness": 0.9
+  },
+  "white": {
+   "color": "#f2f2f2",
+   "roughness": 0.5
+  },
+  "blue": {
+   "color": "#1f4fd0",
+   "roughness": 0.5
+  },
+  "red": {
+   "color": "#c8231e",
+   "roughness": 0.5
+  },
+  "green": {
+   "color": "#1c8a3a",
+   "roughness": 0.5
+  },
+  "gold": {
+   "color": "#e0b24a",
+   "metalness": 1.0,
+   "roughness": 0.22
+  },
+  "silver": {
+   "color": "#c3c7cd",
+   "metalness": 0.85,
+   "roughness": 0.34
+  },
+  "silverdark": {
+   "color": "#8e939b",
+   "metalness": 0.9,
+   "roughness": 0.4
+  },
+  "satin": {
+   "color": "#d0d3d8",
+   "metalness": 1.0,
+   "roughness": 0.3
+  },
+  "platter": {
+   "color": "#c4c8ce",
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "body": {
+   "color": "#1c1d20",
+   "metalness": 0.35,
+   "roughness": 0.55
+  },
+  "footrubber": {
+   "color": "#141416",
+   "metalness": 0.0,
+   "roughness": 0.8
+  },
+  "strobeblack": {
+   "color": "#17181b",
+   "metalness": 0.6,
+   "roughness": 0.5
+  },
+  "dot": {
+   "color": "#d7dde8",
+   "metalness": 0.9,
+   "roughness": 0.3
+  },
+  "goldring": {
+   "color": "#c9a24f",
+   "metalness": 1.0,
+   "roughness": 0.28
+  },
+  "matrubber": {
+   "color": "#1a1a1d",
+   "metalness": 0.0,
+   "roughness": 0.92
+  },
+  "ledblue": {
+   "color": "#78b8ff",
+   "emissive": "#3a8cff",
+   "roughness": 0.4
+  },
+  "tubegrey": {
+   "color": "#a3a7ad",
+   "metalness": 0.85,
+   "roughness": 0.5
+  },
+  "shellblack": {
+   "color": "#17171a",
+   "metalness": 0.55,
+   "roughness": 0.42
+  }
+ },
+ "groups": {
+  "shell": [
+   {
+    "type": "extrude",
+    "plane": "xy",
+    "depth": 2.5,
+    "outline": [
+     [
+      6.0,
+      -7.05
+     ],
+     [
+      20.0,
+      -7.1
+     ],
+     [
+      26.0,
+      -7.3
+     ],
+     [
+      27.8,
+      -7.5
+     ],
+     [
+      28.8,
+      -7.9
+     ],
+     [
+      29.6,
+      -8.6
+     ],
+     [
+      30.4,
+      -9.5
+     ],
+     [
+      31.2,
+      -9.95
+     ],
+     [
+      32.0,
+      -10.05
+     ],
+     [
+      34.3,
+      -10.2
+     ],
+     [
+      37.8,
+      -10.25
+     ],
+     [
+      42.2,
+      -10.4
+     ],
+     [
+      46.0,
+      -10.5
+     ],
+     [
+      48.0,
+      -10.55
+     ],
+     [
+      48.9,
+      -10.55
+     ],
+     [
+      49.7,
+      -10.45
+     ],
+     [
+      50.25,
+      -10.1
+     ],
+     [
+      50.4,
+      -9.6
+     ],
+     [
+      50.4,
+      9.8
+     ],
+     [
+      50.3,
+      10.5
+     ],
+     [
+      49.9,
+      10.95
+     ],
+     [
+      49.1,
+      11.1
+     ],
+     [
+      46.0,
+      10.9
+     ],
+     [
+      43.4,
+      10.7
+     ],
+     [
+      41.1,
+      10.6
+     ],
+     [
+      38.8,
+      10.5
+     ],
+     [
+      35.3,
+      10.2
+     ],
+     [
+      32.0,
+      9.9
+     ],
+     [
+      31.0,
+      9.8
+     ],
+     [
+      30.4,
+      9.4
+     ],
+     [
+      29.6,
+      8.3
+     ],
+     [
+      28.8,
+      7.3
+     ],
+     [
+      27.5,
+      6.9
+     ],
+     [
+      23.0,
+      6.5
+     ],
+     [
+      6.0,
+      5.5
+     ]
+    ],
+    "bevel": 0.4,
+    "holes": [
+     {
+      "slot": [
+       40.0,
+       6.35,
+       11.0,
+       3.4,
+       0
+      ]
+     },
+     {
+      "slot": [
+       40.0,
+       -6.35,
+       11.0,
+       3.4,
+       0
+      ]
+     },
+     {
+      "circle": [
+       10.85,
+       -0.6,
+       3.05
+      ]
+     },
+     {
+      "circle": [
+       17.9,
+       -0.5,
+       2.9
+      ]
+     },
+     {
+      "circle": [
+       25.5,
+       -0.2,
+       2.85
+      ]
+     },
+     {
+      "circle": [
+       31.4,
+       -0.15,
+       1.4
+      ]
+     }
+    ],
+    "mat": "shellblack",
+    "at": [
+     0.0,
+     0.0,
+     4.85
+    ]
+   },
+   {
+    "type": "extrude",
+    "plane": "xz",
+    "depth": 1.6,
+    "outline": [
+     [
+      6.0,
+      4.3
+     ],
+     [
+      28.4,
+      4.3
+     ],
+     [
+      28.4,
+      0.4
+     ],
+     [
+      27.156,
+      0.399
+     ],
+     [
+      25.911,
+      0.391
+     ],
+     [
+      24.667,
+      0.369
+     ],
+     [
+      23.422,
+      0.328
+     ],
+     [
+      22.178,
+      0.259
+     ],
+     [
+      20.933,
+      0.156
+     ],
+     [
+      19.689,
+      0.012
+     ],
+     [
+      18.444,
+      -0.179
+     ],
+     [
+      17.2,
+      -0.425
+     ],
+     [
+      15.956,
+      -0.732
+     ],
+     [
+      14.711,
+      -1.106
+     ],
+     [
+      13.467,
+      -1.556
+     ],
+     [
+      12.222,
+      -2.086
+     ],
+     [
+      10.978,
+      -2.705
+     ],
+     [
+      9.733,
+      -3.419
+     ],
+     [
+      8.489,
+      -4.235
+     ],
+     [
+      7.244,
+      -5.16
+     ],
+     [
+      6.0,
+      -6.2
+     ]
+    ],
+    "bevel": 0.3,
+    "mat": "shellblack",
+    "at": [
+     0.0,
+     -6.25,
+     0.0
+    ]
+   },
+   {
+    "type": "extrude",
+    "plane": "xz",
+    "depth": 1.6,
+    "outline": [
+     [
+      0.0,
+      4.3
+     ],
+     [
+      22.4,
+      4.3
+     ],
+     [
+      22.4,
+      0.4
+     ],
+     [
+      21.156,
+      0.399
+     ],
+     [
+      19.911,
+      0.391
+     ],
+     [
+      18.667,
+      0.369
+     ],
+     [
+      17.422,
+      0.328
+     ],
+     [
+      16.178,
+      0.259
+     ],
+     [
+      14.933,
+      0.156
+     ],
+     [
+      13.689,
+      0.012
+     ],
+     [
+      12.444,
+      -0.179
+     ],
+     [
+      11.2,
+      -0.425
+     ],
+     [
+      9.956,
+      -0.732
+     ],
+     [
+      8.711,
+      -1.106
+     ],
+     [
+      7.467,
+      -1.556
+     ],
+     [
+      6.222,
+      -2.086
+     ],
+     [
+      4.978,
+      -2.705
+     ],
+     [
+      3.733,
+      -3.419
+     ],
+     [
+      2.489,
+      -4.235
+     ],
+     [
+      1.244,
+      -5.16
+     ],
+     [
+      0.0,
+      -6.2
+     ]
+    ],
+    "bevel": 0.3,
+    "mat": "shellblack",
+    "at": [
+     6.0,
+     4.7,
+     0.0
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     3.366
+    ]
+   },
+   {
+    "type": "extrude",
+    "plane": "yz",
+    "depth": 1.6,
+    "outline": [
+     [
+      -7.05,
+      -6.2
+     ],
+     [
+      5.5,
+      -6.2
+     ],
+     [
+      5.5,
+      5.8
+     ],
+     [
+      -7.05,
+      5.8
+     ]
+    ],
+    "bevel": 0.3,
+    "holes": [
+     {
+      "circle": [
+       -0.5,
+       0.0,
+       3.7
+      ]
+     }
+    ],
+    "mat": "shellblack",
+    "at": [
+     6.8,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.25,
+    "h": 1.5,
+    "axis": "x",
+    "segments": 48,
+    "mat": "chrome",
+    "at": [
+     5.2,
+     -0.5,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 3.65,
+    "r2": 4.5,
+    "h": 0.5,
+    "axis": "x",
+    "segments": 48,
+    "mat": "rubber",
+    "at": [
+     4.25,
+     -0.5,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.65,
+    "h": 9.0,
+    "axis": "x",
+    "segments": 40,
+    "mat": "polished",
+    "at": [
+     0.2,
+     -0.5,
+     0.0
+    ]
+   },
+   {
+    "type": "text",
+    "text": "Technics",
+    "size": [
+     11.6,
+     2.7
+    ],
+    "color": "#b9bcc2",
+    "weight": 700,
+    "at": [
+     48.0,
+     0.45,
+     6.13
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     -90.0
+    ]
+   },
+   {
+    "type": "sweep",
+    "path": [
+     [
+      27.0,
+      3.0,
+      5.0
+     ],
+     [
+      26.7,
+      6.0,
+      5.0
+     ],
+     [
+      25.75,
+      8.5,
+      5.1
+     ],
+     [
+      25.2,
+      11.0,
+      5.35
+     ],
+     [
+      24.85,
+      14.0,
+      5.6
+     ],
+     [
+      24.55,
+      17.0,
+      5.75
+     ],
+     [
+      24.35,
+      20.0,
+      5.7
+     ],
+     [
+      24.3,
+      22.5,
+      5.45
+     ],
+     [
+      24.4,
+      24.5,
+      4.95
+     ],
+     [
+      24.55,
+      26.0,
+      4.2
+     ],
+     [
+      24.7,
+      27.0,
+      3.4
+     ],
+     [
+      24.8,
+      27.6,
+      2.7
+     ]
+    ],
+    "secs": [
+     [
+      2.8,
+      1.1,
+      3.0
+     ],
+     [
+      2.8,
+      1.1,
+      3.0
+     ],
+     [
+      1.95,
+      1.0,
+      3.0
+     ],
+     [
+      1.8,
+      0.95,
+      3.0
+     ],
+     [
+      1.7,
+      0.9,
+      3.0
+     ],
+     [
+      1.55,
+      0.85,
+      3.0
+     ],
+     [
+      1.3,
+      0.8,
+      3.0
+     ],
+     [
+      1.1,
+      0.75,
+      3.0
+     ],
+     [
+      0.95,
+      0.7,
+      3.0
+     ],
+     [
+      0.9,
+      0.65,
+      3.0
+     ],
+     [
+      0.85,
+      0.6,
+      3.0
+     ],
+     [
+      0.6,
+      0.45,
+      3.0
+     ]
+    ],
+    "mat": "shellblack",
+    "steps": 90,
+    "radial": 24
+   }
+  ],
+  "screws": [
+   {
+    "type": "ring",
+    "r1": 1.4,
+    "r2": 2.9,
+    "h": 0.4,
+    "mat": "chrome",
+    "at": [
+     40.0,
+     6.35,
+     6.3
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 1.4,
+    "r2": 2.9,
+    "h": 0.4,
+    "mat": "chrome",
+    "at": [
+     40.0,
+     -6.35,
+     6.3
+    ]
+   },
+   {
+    "type": "screw",
+    "r": 2.2,
+    "mat": "chrome",
+    "at": [
+     40.0,
+     6.35,
+     6.5
+    ]
+   },
+   {
+    "type": "screw",
+    "r": 2.2,
+    "mat": "chrome",
+    "at": [
+     40.0,
+     -6.35,
+     6.5
+    ]
+   }
+  ],
+  "wires": [
+   {
+    "type": "cylinder",
+    "r": 0.95,
+    "h": 4.2,
+    "axis": "x",
+    "mat": "blue",
+    "at": [
+     19.5,
+     2.54,
+     0.2
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      17.4,
+      2.54,
+      0.2
+     ],
+     [
+      11.9,
+      1.664,
+      -0.005
+     ],
+     [
+      8.2,
+      0.772,
+      -0.213
+     ],
+     [
+      3.0,
+      0.4,
+      -0.3
+     ]
+    ],
+    "r": 0.42,
+    "mat": "blue"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.95,
+    "h": 4.2,
+    "axis": "x",
+    "mat": "green",
+    "at": [
+     19.5,
+     -2.54,
+     0.2
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      17.4,
+      -2.54,
+      0.2
+     ],
+     [
+      11.9,
+      -2.073,
+      -0.005
+     ],
+     [
+      8.2,
+      -1.598,
+      -0.213
+     ],
+     [
+      3.0,
+      -1.4,
+      -0.3
+     ]
+    ],
+    "r": 0.42,
+    "mat": "green"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.95,
+    "h": 4.2,
+    "axis": "x",
+    "mat": "white",
+    "at": [
+     19.5,
+     2.54,
+     -4.3
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      17.4,
+      2.54,
+      -4.3
+     ],
+     [
+      11.9,
+      1.664,
+      -3.44
+     ],
+     [
+      8.2,
+      0.772,
+      -2.565
+     ],
+     [
+      3.0,
+      0.4,
+      -2.2
+     ]
+    ],
+    "r": 0.42,
+    "mat": "white"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.95,
+    "h": 4.2,
+    "axis": "x",
+    "mat": "red",
+    "at": [
+     19.5,
+     -2.54,
+     -4.3
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      17.4,
+      -2.54,
+      -4.3
+     ],
+     [
+      11.9,
+      -2.073,
+      -3.44
+     ],
+     [
+      8.2,
+      -1.598,
+      -2.565
+     ],
+     [
+      3.0,
+      -1.4,
+      -2.2
+     ]
+    ],
+    "r": 0.42,
+    "mat": "red"
+   },
+   {
+    "type": "cylinder",
+    "r": 0.62,
+    "h": 2.4,
+    "axis": "x",
+    "mat": "gold",
+    "at": [
+     -3.0,
+     -2.3,
+     1.8
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.62,
+    "h": 2.4,
+    "axis": "x",
+    "mat": "gold",
+    "at": [
+     -3.0,
+     -2.3,
+     -1.8
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.62,
+    "h": 2.4,
+    "axis": "x",
+    "mat": "gold",
+    "at": [
+     -3.0,
+     1.3,
+     1.8
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 0.62,
+    "h": 2.4,
+    "axis": "x",
+    "mat": "gold",
+    "at": [
+     -3.0,
+     1.3,
+     -1.8
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,204 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "accessory",
+ "role": "platform",
+ "id": "isohertz-t1",
+ "name": "IsoHertz T1 (turntable base)",
+ "notes": "An MDF board with four two-layer polymer feet; the variants T1/T2/T3 differ in the stiffness of the feet according to the weight of the equipment. Dimensions and weight: as specified by the user (manufacturer data). The shape is a simplified model; vibration damping is not computed in the simulation yet (only the height and the look). The damping table is a manufacturer's study, the dB values are converted from its percentages.",
+ "sources": [
+  "IsoHertz - T (as specified; the T1 table from the manufacturer's model study)"
+ ],
+ "specs": {
+  "Board dimensions": "380 × 480 mm MDF",
+  "Board weight": "≈ 2,2 kg",
+  "Feet": "4 × two-layer polymer pad Ø 37.5 mm",
+  "Isolation": "od ≈ 15 Hz",
+  "Variant": "T1 - for lighter turntables (with a damping table in the materials)",
+  "Height": "≈ 42 mm (a model estimate, the manufacturer does not state it in the materials)",
+  "Published attenuation (T1)": "20 Hz: 64 % (-8.9 dB); 25 Hz: 79 % (-13.3 dB); 31.5 Hz: 87 % (-17.7 dB); 40 Hz: 92 % (-22.1 dB); 50 Hz: 95 % (-26.0 dB); 63 Hz: 96 % (-28.0 dB); 80 Hz: 98 % (-34.0 dB); 100 Hz: 98 % (-34.0 dB)"
+ },
+ "physics": {
+  "height": 42,
+  "footprint": [
+   480,
+   380
+  ],
+  "mass_kg": 2.2,
+  "isolation": {
+   "points": [
+    {
+     "hz": 20,
+     "transmissibility_pct": 64,
+     "db": -8.9
+    },
+    {
+     "hz": 25,
+     "transmissibility_pct": 79,
+     "db": -13.3
+    },
+    {
+     "hz": 31.5,
+     "transmissibility_pct": 87,
+     "db": -17.7
+    },
+    {
+     "hz": 40,
+     "transmissibility_pct": 92,
+     "db": -22.1
+    },
+    {
+     "hz": 50,
+     "transmissibility_pct": 95,
+     "db": -26.0
+    },
+    {
+     "hz": 63,
+     "transmissibility_pct": 96,
+     "db": -28.0
+    },
+    {
+     "hz": 80,
+     "transmissibility_pct": 98,
+     "db": -34.0
+    },
+    {
+     "hz": 100,
+     "transmissibility_pct": 98,
+     "db": -34.0
+    }
+   ],
+   "source": "IsoHertz - the published T1 table (the manufacturer's study, the dB values computed)"
+  }
+ },
+ "materials": {
+  "mdf": {
+   "color": "#d8c9a8",
+   "roughness": 0.7
+  },
+  "pad1": {
+   "color": "#2d3a41",
+   "roughness": 0.9
+  },
+  "pad2": {
+   "color": "#15181b",
+   "roughness": 0.9
+  }
+ },
+ "groups": {
+  "board": [
+   {
+    "type": "box",
+    "size": [
+     480,
+     380,
+     16
+    ],
+    "at": [
+     0,
+     0,
+     34.0
+    ],
+    "mat": "mdf",
+    "radius": 1.5
+   }
+  ],
+  "pads": [
+   {
+    "type": "cylinder",
+    "r": 18.75,
+    "h": 13,
+    "at": [
+     -165,
+     -125,
+     6.5
+    ],
+    "mat": "pad1",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 18.75,
+    "h": 13,
+    "at": [
+     -165,
+     -125,
+     19.5
+    ],
+    "mat": "pad2",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 18.75,
+    "h": 13,
+    "at": [
+     -165,
+     125,
+     6.5
+    ],
+    "mat": "pad1",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 18.75,
+    "h": 13,
+    "at": [
+     -165,
+     125,
+     19.5
+    ],
+    "mat": "pad2",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 18.75,
+    "h": 13,
+    "at": [
+     165,
+     -125,
+     6.5
+    ],
+    "mat": "pad1",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 18.75,
+    "h": 13,
+    "at": [
+     165,
+     -125,
+     19.5
+    ],
+    "mat": "pad2",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 18.75,
+    "h": 13,
+    "at": [
+     165,
+     125,
+     6.5
+    ],
+    "mat": "pad1",
+    "segments": 40
+   },
+   {
+    "type": "cylinder",
+    "r": 18.75,
+    "h": 13,
+    "at": [
+     165,
+     125,
+     19.5
+    ],
+    "mat": "pad2",
+    "segments": 40
+   }
+  ]
+ }
+}

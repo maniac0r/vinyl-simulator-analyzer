@@ -1,0 +1,289 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "turntable",
+ "id": "example-turntable",
+ "name": "Example - a belt-drive turntable (a template)",
+ "notes": "A template of the format vsa3d-model/1: a simple belt-drive turntable from primitives (a box, a lathe, a cylinder, a belt). The dimensions are made up, not according to a real product.",
+ "sources": [
+  "the app's own example (not a real product)"
+ ],
+ "specs": {
+  "Type": "belt, directly from the motor to the sub-platter",
+  "Platter": "Ø 300 mm, aluminum\n",
+  "Chassis": "430 × 330 × 40 mm"
+ },
+ "physics": {
+  "platterDiameter": 300,
+  "platterRadius": 150,
+  "platterMass_kg": 2.0,
+  "wf_pct": 0.15,
+  "speedTol_pct": 0.4,
+  "snr_db": 70,
+  "floorZ": -72.0,
+  "deckZ": -24.0,
+  "matThickness": 3.0,
+  "recordThickness": 2.0,
+  "tiltCenter": [
+   10.0,
+   0.0
+  ],
+  "drive": "belt-direct",
+  "hubRadius": 40,
+  "motorPulleyRadius": 7.0,
+  "motorCenters": [
+   [
+    -150.0,
+    80.0
+   ]
+  ],
+  "pivotAzimuthDeg": 30.0,
+  "platterHeight": 15.0,
+  "platterBaseHeight": 9.0,
+  "view": {
+   "overview": {
+    "eye": [
+     -330.0,
+     -700.0,
+     400.0
+    ],
+    "target": [
+     45.0,
+     10.0,
+     -55.0
+    ]
+   },
+   "top": {
+    "target": [
+     60.0,
+     0.0,
+     -45.0
+    ],
+    "height": 860
+   }
+  }
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "rubber": {
+   "color": "#101012",
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "felt": {
+   "color": "#2b2b2e",
+   "metalness": 0.0,
+   "roughness": 1.0
+  },
+  "beltblack": {
+   "color": "#0c0c0d",
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "platter": {
+   "color": "#1a1a1d",
+   "metalness": 0.5,
+   "roughness": 0.55
+  },
+  "wood": {
+   "color": "#ffffff",
+   "texture": "wood",
+   "base": "#a06c3a",
+   "grain": "#5a381a",
+   "roughness": 0.32,
+   "clearcoat": 0.45,
+   "specular": 0.4
+  }
+ },
+ "groups": {
+  "plinth": [
+   {
+    "type": "box",
+    "size": [
+     430,
+     330,
+     40
+    ],
+    "radius": 3,
+    "at": [
+     10,
+     0,
+     -44
+    ],
+    "mat": "wood"
+   },
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 8,
+    "at": [
+     -180,
+     -140,
+     -68
+    ],
+    "mat": "rubber",
+    "segments": 32
+   },
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 8,
+    "at": [
+     200,
+     -140,
+     -68
+    ],
+    "mat": "rubber",
+    "segments": 32
+   },
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 8,
+    "at": [
+     -180,
+     140,
+     -68
+    ],
+    "mat": "rubber",
+    "segments": 32
+   },
+   {
+    "type": "cylinder",
+    "r": 16,
+    "h": 8,
+    "at": [
+     200,
+     140,
+     -68
+    ],
+    "mat": "rubber",
+    "segments": 32
+   }
+  ],
+  "motor": [
+   {
+    "type": "cylinder",
+    "r": 17,
+    "h": 22,
+    "at": [
+     0,
+     0,
+     -35
+    ],
+    "mat": "matblack",
+    "segments": 48
+   },
+   {
+    "type": "cylinder",
+    "r": 7,
+    "h": 12,
+    "at": [
+     0,
+     0,
+     -23.5
+    ],
+    "mat": "polished",
+    "segments": 32
+   }
+  ],
+  "belts": [
+   {
+    "type": "belt",
+    "a": [
+     -150,
+     80,
+     7
+    ],
+    "b": [
+     0,
+     0,
+     40
+    ],
+    "z": -23.5,
+    "h": 5.0,
+    "t": 0.7,
+    "mat": "beltblack"
+   }
+  ],
+  "platter": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      4.0,
+      -20.0
+     ],
+     [
+      150.0,
+      -20.0
+     ],
+     [
+      150.0,
+      -8.0
+     ],
+     [
+      147.6,
+      -5.0
+     ],
+     [
+      4.0,
+      -5.0
+     ]
+    ],
+    "segments": 160,
+    "mat": "platter",
+    "at": [
+     0,
+     0,
+     0
+    ]
+   }
+  ],
+  "mat": [
+   {
+    "type": "ring",
+    "r1": 4.0,
+    "r2": 146.0,
+    "h": 3.0,
+    "mat": "felt",
+    "at": [
+     0,
+     0,
+     -3.5
+    ]
+   }
+  ],
+  "spindle": [
+   {
+    "type": "cylinder",
+    "r": 3.5,
+    "h": 11.0,
+    "mat": "brushed",
+    "at": [
+     0,
+     0,
+     0.5
+    ]
+   }
+  ]
+ }
+}

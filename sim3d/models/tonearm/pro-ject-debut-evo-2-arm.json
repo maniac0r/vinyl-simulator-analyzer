@@ -1,0 +1,2338 @@
+{
+ "format": "vsa3d-model/1",
+ "category": "tonearm",
+ "id": "pro-ject-debut-evo-2-arm",
+ "name": "Pro-Ject 8.6″ carbon arm (Debut EVO 2)",
+ "notes": "The effective length 218.5 mm, the overhang 18.5 mm and the effective mass 10 g are from the manufacturer's technical information. The manufacturer does not state the offset angle - 24.9° is derived from the assumption of an inner null point ≈ 65 mm. The arm has a fixed height (without VTA adjustment). The anti-skate is according to the manual a weight on a thread from a wire holder (the look is shown, but its force is modelled in the simulation as adaptive - it changes with the stylus position). The bearing is a gimbal - a multi-bearing: according to the manufacturer a CNC-milled aluminum block with a 4-point (pinpoint) low-friction bearing; in the model the block turns only around the vertical axis and the tube tilts in it on horizontal pivots. The shape of the base (a flat round disc Ø ≈ 55 mm, a “drop-shaped” plate with a lifter column and a lever, the neck, an octagonal milled bearing block with bevelled edges, an azimuth screw at the back, an anti-skate spindle with three grooves, the counterweight no. 00 with a VTF scale) follows the pictures in the manual and the product photographs; the dimensions are an estimate from the pictures. The tube axis is straight from the pivot to the center of the headshell screws (the axis height 14.8 mm above the record).",
+ "sources": [
+  "Pro-Ject Debut EVO 2 - Product Information (Pro-Ject, 2024)",
+  "Debut EVO 2 - User Guide (Pro-Ject, rev. 21.06.2024, the pictures pp. 2, 5-8)",
+  "photographs of the product from the user (2026-12-06)"
+ ],
+ "specs": {
+  "Type": "an 8.6″ one-piece straight carbon tube (Ø ≈ 10.8 mm), a gimbal bearing",
+  "Bearing": "a gimbal, a 4-point pinpoint bearing in a CNC block",
+  "Effective length": "218,5 mm",
+  "Mounting distance": "200,0 mm (218,5 − 18,5)",
+  "Overhang@@short": "18,5 mm",
+  "Offset": "24.9° (derived)",
+  "Effective mass": "10,0 g",
+  "Anti-skate": "a weight on a wire (an adaptive approach in the simulation)",
+  "VTA adjustment": "none"
+ },
+ "physics": {
+  "effLength": 218.5,
+  "mountingDistance": 200.0,
+  "overhang": 18.5,
+  "offsetDeg": 24.9,
+  "effMass_g": 10.0,
+  "pivotHeight": 14.8,
+  "collarToTip": 31.0,
+  "collarZ": 14.8,
+  "kappa": 0.0,
+  "bearing": "gimbal",
+  "vtaAdjustable": false,
+  "manufacturer": {
+   "name": "Pro-Ject 8.6″ (null points 65.1 / 118.8 mm)",
+   "d": 200.0,
+   "beta": 24.9
+  },
+  "counterweight": {
+   "mass_g": 55,
+   "xAtZeroVtf": -60.0
+  },
+  "liftLever": {
+   "pivot": [
+    -3.415,
+    -29.771,
+    -4.819
+   ],
+   "downDeg": 105
+  },
+  "liftPiston": {
+   "radius": 37.0,
+   "gap": 3.0
+  },
+  "tube": {
+   "radius": 5.4,
+   "mat": "carbon",
+   "nodes": [
+    {
+     "ref": "pivot",
+     "p": [
+      18.0,
+      0.343,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      55.0,
+      1.048,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      100.0,
+      1.906,
+      0.0
+     ]
+    },
+    {
+     "ref": "pivot",
+     "p": [
+      150.0,
+      2.859,
+      0.0
+     ]
+    },
+    {
+     "ref": "collar",
+     "p": [
+      -14.454,
+      -17.53,
+      0.0
+     ]
+    }
+   ]
+  },
+  "antiSkate": {
+   "mode": "auto"
+  }
+ },
+ "materials": {
+  "alu": {
+   "color": "#c6cacf",
+   "metalness": 1.0,
+   "roughness": 0.36
+  },
+  "brushed": {
+   "color": "#b4b8be",
+   "metalness": 1.0,
+   "roughness": 0.4
+  },
+  "polished": {
+   "color": "#dfe2e6",
+   "metalness": 1.0,
+   "roughness": 0.12
+  },
+  "chrome": {
+   "color": "#eef1f4",
+   "metalness": 1.0,
+   "roughness": 0.05
+  },
+  "matblack": {
+   "color": "#141416",
+   "metalness": 0.1,
+   "roughness": 0.7
+  },
+  "rubber": {
+   "color": "#101012",
+   "metalness": 0.0,
+   "roughness": 0.95
+  },
+  "felt": {
+   "color": "#2b2b2e",
+   "metalness": 0.0,
+   "roughness": 1.0
+  },
+  "beltblack": {
+   "color": "#0c0c0d",
+   "metalness": 0.0,
+   "roughness": 0.6
+  },
+  "carbon": {
+   "color": "#ffffff",
+   "texture": "carbon",
+   "base": "#15161a",
+   "hi": "#5d616b",
+   "tile": 4.6,
+   "bump": 0.9,
+   "metalness": 0.25,
+   "roughness": 0.32,
+   "clearcoat": 1.0
+  },
+  "cwblack": {
+   "color": "#17171a",
+   "metalness": 0.55,
+   "roughness": 0.45
+  },
+  "thread": {
+   "color": "#e8e4d8",
+   "metalness": 0.0,
+   "roughness": 0.9
+  },
+  "white": {
+   "color": "#f2f2f2",
+   "roughness": 0.5
+  },
+  "blue": {
+   "color": "#1f4fd0",
+   "roughness": 0.5
+  },
+  "red": {
+   "color": "#c8231e",
+   "roughness": 0.5
+  },
+  "green": {
+   "color": "#1c8a3a",
+   "roughness": 0.5
+  },
+  "gold": {
+   "color": "#e0b24a",
+   "metalness": 1.0,
+   "roughness": 0.22
+  },
+  "bearing": {
+   "color": "#bfc3c8",
+   "metalness": 1.0,
+   "roughness": 0.34
+  },
+  "armblack": {
+   "color": "#1a1a1d",
+   "metalness": 0.45,
+   "roughness": 0.5
+  }
+ },
+ "groups": {
+  "base": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      26.2,
+      0.0
+     ],
+     [
+      27.4,
+      0.9
+     ],
+     [
+      27.5,
+      1.6
+     ],
+     [
+      27.5,
+      3.0
+     ],
+     [
+      26.4,
+      4.0
+     ],
+     [
+      0.0,
+      4.0
+     ]
+    ],
+    "segments": 96,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -24.0
+    ]
+   },
+   {
+    "type": "extrude",
+    "plane": "xy",
+    "depth": 12.0,
+    "outline": [
+     [
+      -41.745,
+      -17.226
+     ],
+     [
+      -41.635,
+      -18.634
+     ],
+     [
+      -41.305,
+      -20.007
+     ],
+     [
+      -40.764,
+      -21.312
+     ],
+     [
+      -40.026,
+      -22.516
+     ],
+     [
+      -39.109,
+      -23.59
+     ],
+     [
+      -38.035,
+      -24.507
+     ],
+     [
+      -36.831,
+      -25.245
+     ],
+     [
+      -35.526,
+      -25.786
+     ],
+     [
+      -34.153,
+      -26.115
+     ],
+     [
+      -32.745,
+      -26.226
+     ],
+     [
+      -31.337,
+      -26.115
+     ],
+     [
+      -29.964,
+      -25.786
+     ],
+     [
+      5.099,
+      -15.692
+     ],
+     [
+      7.491,
+      -14.702
+     ],
+     [
+      9.698,
+      -13.349
+     ],
+     [
+      11.667,
+      -11.667
+     ],
+     [
+      13.349,
+      -9.698
+     ],
+     [
+      14.702,
+      -7.491
+     ],
+     [
+      15.692,
+      -5.099
+     ],
+     [
+      16.297,
+      -2.581
+     ],
+     [
+      16.5,
+      0.0
+     ],
+     [
+      16.297,
+      2.581
+     ],
+     [
+      15.692,
+      5.099
+     ],
+     [
+      14.702,
+      7.491
+     ],
+     [
+      13.349,
+      9.698
+     ],
+     [
+      11.667,
+      11.667
+     ],
+     [
+      9.698,
+      13.349
+     ],
+     [
+      7.491,
+      14.702
+     ],
+     [
+      5.099,
+      15.692
+     ],
+     [
+      2.581,
+      16.297
+     ],
+     [
+      0.0,
+      16.5
+     ],
+     [
+      -2.581,
+      16.297
+     ],
+     [
+      -5.099,
+      15.692
+     ],
+     [
+      -7.491,
+      14.702
+     ],
+     [
+      -9.698,
+      13.349
+     ],
+     [
+      -38.035,
+      -9.945
+     ],
+     [
+      -39.109,
+      -10.862
+     ],
+     [
+      -40.026,
+      -11.936
+     ],
+     [
+      -40.764,
+      -13.14
+     ],
+     [
+      -41.305,
+      -14.445
+     ],
+     [
+      -41.635,
+      -15.818
+     ]
+    ],
+    "bevel": 0.9,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -14.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 16.2,
+    "r2": 17.0,
+    "h": 0.4,
+    "segments": 72,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     -17.0
+    ]
+   }
+  ],
+  "pillar": [
+   {
+    "type": "cylinder",
+    "r": 11.0,
+    "h": 12.4,
+    "segments": 64,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -9.2
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 11.0,
+    "r2": 13.0,
+    "h": 1.8,
+    "segments": 64,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     -14.2
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 12.4,
+    "h": 1.4,
+    "segments": 64,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -3.9
+    ]
+   }
+  ],
+  "lift": [
+   {
+    "type": "cylinder",
+    "r": 3.1,
+    "h": 13.419,
+    "mat": "armblack",
+    "at": [
+     -19.745,
+     -31.291,
+     -7.11
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 2.6,
+    "h": 36.0,
+    "mat": "matblack",
+    "at": [
+     -19.745,
+     -31.291,
+     -14.4
+    ],
+    "name": "cueBar"
+   },
+   {
+    "type": "extrude",
+    "plane": "xy",
+    "depth": 1.6,
+    "outline": [
+     [
+      -28.912,
+      -27.642
+     ],
+     [
+      -28.342,
+      -28.226
+     ],
+     [
+      -27.76,
+      -28.799
+     ],
+     [
+      -27.166,
+      -29.36
+     ],
+     [
+      -26.562,
+      -29.908
+     ],
+     [
+      -25.946,
+      -30.444
+     ],
+     [
+      -25.319,
+      -30.967
+     ],
+     [
+      -24.681,
+      -31.477
+     ],
+     [
+      -24.034,
+      -31.975
+     ],
+     [
+      -23.376,
+      -32.458
+     ],
+     [
+      -22.709,
+      -32.929
+     ],
+     [
+      -22.032,
+      -33.385
+     ],
+     [
+      -21.346,
+      -33.828
+     ],
+     [
+      -20.651,
+      -34.257
+     ],
+     [
+      -19.948,
+      -34.671
+     ],
+     [
+      -19.236,
+      -35.071
+     ],
+     [
+      -18.516,
+      -35.456
+     ],
+     [
+      -17.789,
+      -35.827
+     ],
+     [
+      -17.054,
+      -36.182
+     ],
+     [
+      -16.312,
+      -36.523
+     ],
+     [
+      -15.563,
+      -36.848
+     ],
+     [
+      -14.808,
+      -37.158
+     ],
+     [
+      -14.046,
+      -37.453
+     ],
+     [
+      -13.279,
+      -37.732
+     ],
+     [
+      -12.506,
+      -37.995
+     ],
+     [
+      -10.63,
+      -32.296
+     ],
+     [
+      -11.287,
+      -32.072
+     ],
+     [
+      -11.939,
+      -31.835
+     ],
+     [
+      -12.587,
+      -31.584
+     ],
+     [
+      -13.229,
+      -31.321
+     ],
+     [
+      -13.865,
+      -31.044
+     ],
+     [
+      -14.496,
+      -30.755
+     ],
+     [
+      -15.12,
+      -30.453
+     ],
+     [
+      -15.739,
+      -30.138
+     ],
+     [
+      -16.351,
+      -29.81
+     ],
+     [
+      -16.956,
+      -29.47
+     ],
+     [
+      -17.554,
+      -29.118
+     ],
+     [
+      -18.144,
+      -28.754
+     ],
+     [
+      -18.727,
+      -28.378
+     ],
+     [
+      -19.303,
+      -27.989
+     ],
+     [
+      -19.87,
+      -27.59
+     ],
+     [
+      -20.429,
+      -27.178
+     ],
+     [
+      -20.979,
+      -26.756
+     ],
+     [
+      -21.521,
+      -26.322
+     ],
+     [
+      -22.054,
+      -25.877
+     ],
+     [
+      -22.577,
+      -25.422
+     ],
+     [
+      -23.091,
+      -24.956
+     ],
+     [
+      -23.596,
+      -24.479
+     ],
+     [
+      -24.091,
+      -23.993
+     ],
+     [
+      -24.575,
+      -23.496
+     ]
+    ],
+    "bevel": 0.3,
+    "mat": "matblack",
+    "at": [
+     0.0,
+     0.0,
+     5.6
+    ],
+    "name": "cueBar"
+   },
+   {
+    "type": "cylinder",
+    "r": 4.3,
+    "h": 11.0,
+    "segments": 32,
+    "mat": "armblack",
+    "at": [
+     -3.415,
+     -29.771,
+     -9.319
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.3,
+    "h": 9.0,
+    "axis": "x",
+    "segments": 28,
+    "mat": "armblack",
+    "at": [
+     -3.415,
+     -29.771,
+     -4.819
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -3.415,
+      -29.771,
+      -4.819
+     ],
+     [
+      -3.415,
+      -24.771,
+      41.181
+     ]
+    ],
+    "r": 1.25,
+    "straight": true,
+    "mat": "matblack",
+    "name": "liftLever"
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -3.415,
+      -26.371,
+      26.181
+     ],
+     [
+      -3.415,
+      -24.771,
+      41.181
+     ]
+    ],
+    "r": 3.9,
+    "straight": true,
+    "caps": true,
+    "mat": "matblack",
+    "name": "liftLever"
+   }
+  ],
+  "yoke": [
+   {
+    "type": "extrude",
+    "plane": "yz",
+    "depth": 26.0,
+    "outline": [
+     [
+      -13.0,
+      -18.0
+     ],
+     [
+      13.0,
+      -18.0
+     ],
+     [
+      23.0,
+      -8.0
+     ],
+     [
+      23.0,
+      11.0
+     ],
+     [
+      16.0,
+      18.0
+     ],
+     [
+      -16.0,
+      18.0
+     ],
+     [
+      -23.0,
+      11.0
+     ],
+     [
+      -23.0,
+      -8.0
+     ]
+    ],
+    "bevel": 1.2,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 12.4,
+    "h": 1.2,
+    "segments": 48,
+    "mat": "armblack",
+    "at": [
+     0.0,
+     0.0,
+     -18.6
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 9.6,
+    "r2": 12.6,
+    "h": 0.5,
+    "axis": "x",
+    "segments": 64,
+    "mat": "matblack",
+    "at": [
+     13.05,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 9.6,
+    "r2": 12.6,
+    "h": 0.5,
+    "axis": "x",
+    "segments": 64,
+    "mat": "matblack",
+    "at": [
+     -13.05,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 3.4,
+    "r2": 4.7,
+    "h": 0.6,
+    "axis": "y",
+    "segments": 32,
+    "mat": "matblack",
+    "at": [
+     6.0,
+     23.05,
+     -3.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.4,
+    "h": 0.5,
+    "axis": "y",
+    "segments": 32,
+    "mat": "rubber",
+    "at": [
+     6.0,
+     23.12,
+     -3.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.1,
+    "h": 0.7,
+    "axis": "y",
+    "segments": 16,
+    "mat": "rubber",
+    "at": [
+     6.0,
+     23.35,
+     -3.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 3.4,
+    "r2": 4.7,
+    "h": 0.6,
+    "axis": "y",
+    "segments": 32,
+    "mat": "matblack",
+    "at": [
+     6.0,
+     -23.05,
+     -3.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.4,
+    "h": 0.5,
+    "axis": "y",
+    "segments": 32,
+    "mat": "rubber",
+    "at": [
+     6.0,
+     -23.12,
+     -3.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.1,
+    "h": 0.7,
+    "axis": "y",
+    "segments": 16,
+    "mat": "rubber",
+    "at": [
+     6.0,
+     -23.35,
+     -3.0
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      -5.0,
+      -22.0,
+      9.0
+     ],
+     [
+      -5.0,
+      -26.0,
+      9.0
+     ],
+     [
+      -6.0,
+      -27.3,
+      9.0
+     ],
+     [
+      -8.6,
+      -27.5,
+      9.0
+     ],
+     [
+      -26.0,
+      -27.5,
+      9.0
+     ]
+    ],
+    "r": 1.35,
+    "mat": "matblack"
+   },
+   {
+    "type": "ring",
+    "r1": 1.3,
+    "r2": 1.95,
+    "h": 1.0,
+    "axis": "x",
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -14.0,
+     -27.5,
+     9.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 1.3,
+    "r2": 1.95,
+    "h": 1.0,
+    "axis": "x",
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -18.6,
+     -27.5,
+     9.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 1.3,
+    "r2": 1.95,
+    "h": 1.0,
+    "axis": "x",
+    "segments": 20,
+    "mat": "matblack",
+    "at": [
+     -23.2,
+     -27.5,
+     9.0
+    ]
+   }
+  ],
+  "pivot": [
+   {
+    "type": "cylinder",
+    "r": 8.9,
+    "h": 42.0,
+    "axis": "x",
+    "segments": 48,
+    "mat": "armblack",
+    "at": [
+     -1.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 8.9,
+    "r2": 9.7,
+    "h": 0.8,
+    "axis": "x",
+    "segments": 48,
+    "mat": "matblack",
+    "at": [
+     -22.1,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 8.9,
+    "r2": 9.7,
+    "h": 0.8,
+    "axis": "x",
+    "segments": 48,
+    "mat": "matblack",
+    "at": [
+     19.1,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.6,
+    "h": 0.4,
+    "axis": "x",
+    "segments": 32,
+    "mat": "rubber",
+    "at": [
+     -22.7,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.3,
+    "h": 1.0,
+    "axis": "x",
+    "segments": 16,
+    "mat": "rubber",
+    "at": [
+     -22.9,
+     0.0,
+     4.4
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 6.6,
+    "h": 3.8,
+    "axis": "x",
+    "segments": 40,
+    "mat": "armblack",
+    "at": [
+     -24.6,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 6.6,
+    "r2": 7.3,
+    "h": 0.7,
+    "axis": "x",
+    "segments": 40,
+    "mat": "matblack",
+    "at": [
+     -23.4,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 5.0,
+    "h": 49.0,
+    "axis": "x",
+    "segments": 36,
+    "mat": "matblack",
+    "at": [
+     -50.8,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     11.0,
+     0.7,
+     0.5
+    ],
+    "mat": "rubber",
+    "at": [
+     -33.0,
+     0.0,
+     5.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 5.0,
+    "r2": 6.0,
+    "h": 1.4,
+    "axis": "x",
+    "segments": 36,
+    "mat": "matblack",
+    "at": [
+     -74.2,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "counterweight": [
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      -11.0
+     ],
+     [
+      16.6,
+      -11.0
+     ],
+     [
+      18.0,
+      -9.6
+     ],
+     [
+      18.0,
+      9.8
+     ],
+     [
+      16.8,
+      11.0
+     ],
+     [
+      0.0,
+      11.0
+     ]
+    ],
+    "segments": 72,
+    "axis": "x",
+    "mat": "cwblack",
+    "at": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "ring",
+    "r1": 10.6,
+    "r2": 11.3,
+    "h": 0.5,
+    "axis": "x",
+    "segments": 48,
+    "mat": "matblack",
+    "at": [
+     -10.9,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 10.5,
+    "h": 0.3,
+    "axis": "x",
+    "segments": 48,
+    "mat": "armblack",
+    "at": [
+     -11.05,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 3.0,
+    "h": 1.8,
+    "axis": "x",
+    "segments": 6,
+    "mat": "armblack",
+    "at": [
+     -11.9,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "knurl",
+    "r": 14.4,
+    "h": 4.4,
+    "n": 80,
+    "depth": 0.5,
+    "axis": "x",
+    "mat": "armblack",
+    "at": [
+     13.2,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 13.3,
+    "h": 4.8,
+    "axis": "x",
+    "segments": 64,
+    "mat": "matblack",
+    "at": [
+     17.8,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -0.0,
+     11.9
+    ],
+    "rot": [
+     0.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -1.488,
+     11.302
+    ],
+    "rot": [
+     7.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -2.951,
+     11.012
+    ],
+    "rot": [
+     15.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -4.363,
+     10.532
+    ],
+    "rot": [
+     22.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -5.95,
+     10.306
+    ],
+    "rot": [
+     30.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -6.94,
+     9.044
+    ],
+    "rot": [
+     37.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -8.061,
+     8.061
+    ],
+    "rot": [
+     45.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -9.044,
+     6.94
+    ],
+    "rot": [
+     52.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -10.306,
+     5.95
+    ],
+    "rot": [
+     60.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -10.532,
+     4.363
+    ],
+    "rot": [
+     67.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -11.012,
+     2.951
+    ],
+    "rot": [
+     75.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -11.302,
+     1.488
+    ],
+    "rot": [
+     82.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -11.9,
+     0.0
+    ],
+    "rot": [
+     90.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -11.302,
+     -1.488
+    ],
+    "rot": [
+     97.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -11.012,
+     -2.951
+    ],
+    "rot": [
+     105.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -10.532,
+     -4.363
+    ],
+    "rot": [
+     112.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -10.306,
+     -5.95
+    ],
+    "rot": [
+     120.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -9.044,
+     -6.94
+    ],
+    "rot": [
+     127.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -8.061,
+     -8.061
+    ],
+    "rot": [
+     135.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -6.94,
+     -9.044
+    ],
+    "rot": [
+     142.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -5.95,
+     -10.306
+    ],
+    "rot": [
+     150.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -4.363,
+     -10.532
+    ],
+    "rot": [
+     157.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -2.951,
+     -11.012
+    ],
+    "rot": [
+     165.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -1.488,
+     -11.302
+    ],
+    "rot": [
+     172.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     -0.0,
+     -11.9
+    ],
+    "rot": [
+     180.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     1.488,
+     -11.302
+    ],
+    "rot": [
+     187.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     2.951,
+     -11.012
+    ],
+    "rot": [
+     195.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     4.363,
+     -10.532
+    ],
+    "rot": [
+     202.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     5.95,
+     -10.306
+    ],
+    "rot": [
+     210.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     6.94,
+     -9.044
+    ],
+    "rot": [
+     217.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     8.061,
+     -8.061
+    ],
+    "rot": [
+     225.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     9.044,
+     -6.94
+    ],
+    "rot": [
+     232.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     10.306,
+     -5.95
+    ],
+    "rot": [
+     240.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     10.532,
+     -4.363
+    ],
+    "rot": [
+     247.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     11.012,
+     -2.951
+    ],
+    "rot": [
+     255.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     11.302,
+     -1.488
+    ],
+    "rot": [
+     262.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     11.9,
+     -0.0
+    ],
+    "rot": [
+     270.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     11.302,
+     1.488
+    ],
+    "rot": [
+     277.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     11.012,
+     2.951
+    ],
+    "rot": [
+     285.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     10.532,
+     4.363
+    ],
+    "rot": [
+     292.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     10.306,
+     5.95
+    ],
+    "rot": [
+     300.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     9.044,
+     6.94
+    ],
+    "rot": [
+     307.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     8.061,
+     8.061
+    ],
+    "rot": [
+     315.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     6.94,
+     9.044
+    ],
+    "rot": [
+     322.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     2.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     5.95,
+     10.306
+    ],
+    "rot": [
+     330.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     4.363,
+     10.532
+    ],
+    "rot": [
+     337.5,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     2.951,
+     11.012
+    ],
+    "rot": [
+     345.0,
+     0.0,
+     0.0
+    ]
+   },
+   {
+    "type": "box",
+    "size": [
+     0.3,
+     0.5,
+     1.6
+    ],
+    "mat": "chrome",
+    "at": [
+     20.25,
+     1.488,
+     11.302
+    ],
+    "rot": [
+     352.5,
+     0.0,
+     0.0
+    ]
+   }
+  ],
+  "antiskate": [
+   {
+    "type": "tube",
+    "points": [
+     [
+      21.9,
+      38.1,
+      -22.0
+     ],
+     [
+      21.9,
+      38.1,
+      23.8
+     ],
+     [
+      20.5,
+      37.1,
+      28.8
+     ],
+     [
+      15.9,
+      33.7,
+      32.0
+     ],
+     [
+      8.9,
+      29.1,
+      31.4
+     ],
+     [
+      8.9,
+      29.1,
+      31.4
+     ],
+     [
+      8.477,
+      28.807,
+      32.814
+     ],
+     [
+      7.405,
+      28.065,
+      33.567
+     ],
+     [
+      6.187,
+      27.222,
+      33.305
+     ],
+     [
+      5.391,
+      26.671,
+      32.152
+     ],
+     [
+      5.391,
+      26.671,
+      30.648
+     ],
+     [
+      6.187,
+      27.222,
+      29.495
+     ],
+     [
+      7.405,
+      28.065,
+      29.233
+     ],
+     [
+      8.477,
+      28.807,
+      29.986
+     ],
+     [
+      8.9,
+      29.1,
+      31.4
+     ]
+    ],
+    "r": 0.75,
+    "mat": "matblack"
+   },
+   {
+    "type": "lathe",
+    "profile": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      3.6,
+      0.0
+     ],
+     [
+      3.6,
+      1.2
+     ],
+     [
+      2.4,
+      2.2
+     ],
+     [
+      0.0,
+      2.2
+     ]
+    ],
+    "segments": 32,
+    "mat": "armblack",
+    "at": [
+     21.9,
+     38.1,
+     -24.0
+    ]
+   },
+   {
+    "type": "cylinder",
+    "r": 1.5,
+    "h": 2.6,
+    "segments": 16,
+    "mat": "matblack",
+    "at": [
+     21.9,
+     38.1,
+     -22.0
+    ]
+   },
+   {
+    "type": "tube",
+    "points": [
+     [
+      8.9,
+      29.1,
+      31.2
+     ],
+     [
+      8.9,
+      29.1,
+      8.8
+     ]
+    ],
+    "r": 0.2,
+    "straight": true,
+    "mat": "thread"
+   },
+   {
+    "type": "cylinder",
+    "r": 3.4,
+    "h": 8.0,
+    "r2": 3.0,
+    "segments": 24,
+    "mat": "matblack",
+    "at": [
+     8.9,
+     29.1,
+     4.8
+    ]
+   }
+  ]
+ }
+}

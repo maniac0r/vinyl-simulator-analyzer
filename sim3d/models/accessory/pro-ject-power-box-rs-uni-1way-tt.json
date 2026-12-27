@@ -1,0 +1,38 @@
+{
+  "format": "vsa3d-model/1",
+  "category": "accessory",
+  "id": "pro-ject-power-box-rs-uni-1way-tt",
+  "name": "Pro-Ject Power Box RS Uni 1-way TT (linear power supply)",
+  "role": "psu",
+  "notes": "The dimensions and parameters are from the specification, the look of the front panel is approximate. It has no effect on W&F in the simulation - there are no measured data for it; the app compares the W&F values from your measurements according to the notes.",
+  "sources": ["Pro-Ject Power Box RS Uni 1-way specification"],
+  "specs": {
+    "Type": "a linear power supply with a toroidal transformer in a shield",
+    "Output": "15 V DC, mini-XLR → 2.1 mm connector",
+    "Warp suppression": "> 75 dB",
+    "Dimensions": "201 × 72 × 195 mm (w × h × d), 4.8 kg"
+  },
+  "physics": { "size": [201, 195, 72], "mains_v": 230, "mains_hz": 50, "output_v": 15, "anchors": { "dcOut": [-50, 98, 36], "acIn": [55, 98, 30] } },
+  "materials": {
+    "silver": { "color": "#c9ccd1", "metalness": 1.0, "roughness": 0.3 },
+    "black": { "color": "#101013", "metalness": 0.6, "roughness": 0.45 },
+    "chrome": { "color": "#eef1f4", "metalness": 1.0, "roughness": 0.08 },
+    "led": { "color": "#3aa8ff", "emissive": "#2a90ff", "roughness": 0.3 }
+  },
+  "groups": {
+    "body": [
+      { "type": "box", "size": [201, 187, 64], "at": [0, 2, 40], "radius": 3, "mat": "black" },
+      { "type": "box", "size": [201, 8, 68], "at": [0, -93.5, 40], "radius": 2.5, "mat": "silver" },
+      { "type": "cylinder", "r": 9, "h": 8, "at": [-75, -70, 4], "mat": "chrome" },
+      { "type": "cylinder", "r": 9, "h": 8, "at": [75, -70, 4], "mat": "chrome" },
+      { "type": "cylinder", "r": 9, "h": 8, "at": [-75, 75, 4], "mat": "chrome" },
+      { "type": "cylinder", "r": 9, "h": 8, "at": [75, 75, 4], "mat": "chrome" },
+      { "type": "cylinder", "r": 2.2, "h": 2, "axis": "y", "at": [-70, -98, 40], "mat": "led" },
+      { "type": "cylinder", "r": 7, "h": 4, "axis": "y", "at": [68, -99, 40], "mat": "chrome" },
+      { "type": "text", "text": "Pro-Ject  AUDIO SYSTEMS", "size": [92, 11], "at": [0, -97.7, 52], "face": "-y", "color": "#15151a" },
+      { "type": "text", "text": "POWER BOX RS Uni 1-way", "size": [96, 9], "at": [0, -97.7, 30], "face": "-y", "color": "#2a2a30" },
+      { "type": "cylinder", "r": 6, "h": 8, "axis": "y", "at": [-50, 98, 36], "mat": "chrome" },
+      { "type": "box", "size": [28, 6, 20], "at": [55, 97, 30], "radius": 1, "mat": "black" }
+    ]
+  }
+}

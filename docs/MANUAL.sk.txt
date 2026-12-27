@@ -1,0 +1,1399 @@
+Vinyl Setup Analyzer 0.11.1
+====================================================================================================
+
+Aplikácia vyhodnocuje nastavenie gramofónu a prenosky z nahrávok (WAV alebo FLAC) dvoch testovacích
+LP: 'Ultimate Analogue Test LP' (Analogue Productions) a 'Ortofon Test Record'. Môžete analyzovať
+jeden track, alebo naraz celú stranu LP (prípadne obe strany) z jedného dlhého súboru - tracky si
+program nájde sám. Výsledok je vždy PDF report, ktorý sa uloží automaticky vedľa nahrávky: názov
+súboru, verzia programu, dátum a čas, namerané hodnoty, priebehy a spektrogram, zhrnutie, možné
+príčiny a - pri trackoch určených na konkrétne nastavenie (azimut, VTA, anti-skating…) - aj
+odporúčanie, čo a ako doladiť.
+
+ANALÝZA CELEJ STRANY (odporúčaný spôsob)
+----------------------------------------------------------------------------------------------------
+  • V strome vľavo kliknite na názov LP (alebo na jej stranu) a vpravo zvoľte: Strana A, Strana B,
+    Obe strany - jeden súbor (A aj B v jednej nahrávke, strana A prvá) alebo Obe strany - dva
+    súbory.
+  • Vyberte súbor WAV alebo FLAC s nahrávkou celej strany (netreba strihať, súbor môže mať aj >1 GB;
+    číta sa po častiach).
+  • Program prejde nahrávku, rozdelí ju podľa pauzy medzi tracky, každý úsek rozpozná (tón, sweep,
+    šum, ticho) a priradí k očakávanému poradiu trackov LP. Rýchlosť otáčania z Nastavenia sa pri
+    tom zohľadní. Ak niektorý track chýba alebo si nie je istý, uvedie to v súhrne; ak sa nenájde
+    nič použiteľné (napr. nahrávka inej strany/LP, len šum), program to oznámi a PDF nevytvorí.
+  • Na každý nájdený track sa spustí jeho analýza (rovnaká ako pri jednotlivom tracku; páry - L/R,
+    referenčný tón - sa nájdu automaticky v tej istej nahrávke).
+  • PDF report: prvá strana (strany) je súhrn - mapa nahrávky, stav každého tracku, najdôležitejšie
+    zistenia, odporúčania a chyby samotnej LP; potom nasledujú podrobné stránky jednotlivých
+    trackov. PDF sa uloží vedľa nahrávky a (podľa začiarknutia) sa hneď otvorí.
+  • Ak sú kanály L/R v nahrávke vymenené (zapojenie), jednokanálové tracky sa rozpoznajú podľa
+    skutočného signálu a v súhrne je upozornenie.
+
+KONTROLA A RUČNÉ PRIRADENIE TRACKOV
+----------------------------------------------------------------------------------------------------
+  • Pred analýzou strany sa (ak je začiarknuté 'Pred analýzou skontrolovať a prípadne ručne upraviť
+    priradenie trackov') otvorí okno s grafom úrovne nahrávky a tabuľkou: ktorý úsek nahrávky
+    program priradil ktorému tracku (s istotou v %). Zelené úseky sú priradené, sivé sú nájdené, ale
+    nepriradené. Nahrávka nemusí začínať prvým trackom ani obsahovať všetky tracky (napr. ak ihla
+    preskočí drážku) - chýbajúce tracky program vynechá a ostatné správne priradí.
+  • Ak niečo nesedí: vyberte track v ľavej tabuľke a (a) kliknite na úsek v grafe alebo v pravej
+    tabuľke a stlačte 'Priradiť vybraný úsek', alebo (b) zadajte čas začiatku a konca (m:ss alebo
+    sekundy; čas vidno na osi grafu) a stlačte 'Nastaviť čas', alebo (c) stlačte 'Track v nahrávke
+    nie je'. Koliesko myši graf približuje, posuvník ho posúva. 'Späť na automatické priradenie'
+    vráti pôvodný stav.
+  • Ak program spojil dva tracky do jedného úseku (typicky dva po sebe idúce tracky s ružovým šumom
+    - AP Track 12 a 13), vyberte ten úsek a stlačte 'Navrhnúť rez' (program nájde
+    najpravdepodobnejšie miesto medzi trackmi), prípadne zadajte čas rezu ručne alebo ho vyberte
+    kliknutím v grafe ('Z grafu'), a stlačte 'Rozdeliť úsek'. Vzniknuté dva úseky potom priraďte
+    trackom. Opačne, 'Spojiť s nasledujúcim' spojí dva susedné úseky (napr. ak sa jeden track
+    rozpadol pre krátky výpadok signálu).
+  • Začiatok a koniec ktoréhokoľvek tracku môžete nastaviť aj presne ručne ('Ručný čas vybraného
+    tracku'): zadajte čas začiatku a konca a stlačte 'Nastaviť čas' - analyzuje sa presne ten úsek,
+    ktorý ste zadali.
+  • Ručne priradené tracky sa v reporte označia ('track priradený ručne'). Okno môžete vypnúť
+    odškrtnutím políčka - nastavenie si program zapamätá.
+
+ÚPRAVA TRACKOV MYŠOU V GRAFE
+----------------------------------------------------------------------------------------------------
+  • Vybraný track má v grafe rámček (zobrazuje presný výrez, ktorý sa analyzuje - aj s rezervou na
+    okrajoch). Ľavý a pravý okraj rámčika chyťte myšou (kurzor sa zmení na šípky) a potiahnite:
+    zmení sa začiatok, resp. koniec tracku. Počas ťahania vidno čas okraja, po pustení sa uloží
+    (track je potom 'ručne'). Okraje sa nedajú prekrížiť (najmenej ~1 s) ani vytiahnuť mimo
+    nahrávky.
+  • Pravé tlačidlo myši v grafe (na Macu aj Ctrl+klik) otvorí ponuku pre miesto pod kurzorom:
+    'Rozdeliť tu' (rozdelí úsek v mieste kurzora; ľavá časť ostane pôvodnému tracku a pravá sa
+    priradí nasledujúcemu zatiaľ nepriradenému tracku, ak taký je), 'Spojiť s nasledujúcim úsekom',
+    'Začiatok / Koniec tracku sem', 'Priradiť tento úsek vybranému tracku' a 'Track v nahrávke nie
+    je'. Ak je vybraný track bez priradeného úseku, jeho rozsah zadáte ťahaním myšou v grafe.
+
+NÁVRAT K ÚPRAVÁM A PREPOČET LEN ZMENENÝCH TRACKOV
+----------------------------------------------------------------------------------------------------
+  • Po každej analýze celej strany si program uloží nájdené úseky, vaše ručné úpravy aj výsledky
+    jednotlivých trackov (ladiaci súbor '…_detection.npz' vedľa PDF a zoznam v nastavení programu).
+    Ak je niektorý track zle vystrihnutý, vyberte v strome LP (alebo stranu) a stlačte 'Upraviť
+    tracky poslednej analýzy…' - nová nahrávka ani nová detekcia nie je potrebná: otvorí sa kontrola
+    trackov s vašimi predchádzajúcimi úpravami (ak je uložených viac analýz, program sa opýta, ktorú
+    otvoriť).
+  • V tabuľke trackov je stĺpec 'Analýza': 'prepočíta sa' pri tracku, ktorému ste zmenili začiatok
+    alebo koniec (alebo priradenie), inak 'bez zmeny'. Po 'Prepočítať zmenené tracky' sa analyzujú
+    len zmenené tracky; ostatné (výsledky aj ich strany reportu) sa prevezmú z predchádzajúceho PDF
+    a vznikne nový úplný PDF so súhrnom. Ak track patrí do dvojice s doplnkovým súborom (napr. AP
+    Track 2 a 3 - azimut) alebo ide o tracking (9-14), prepočíta sa aj súvisiaci track, lebo jeho
+    výsledok závisí od zmeneného. Opravené meranie nahradí v histórii pôvodné, chybné.
+  • Výsledky sa neprevezmú (prepočítajú sa všetky tracky), ak sa medzitým zmenilo nastavenie
+    gramofónu/prenosky alebo verzia programu, alebo ak pôvodný PDF už neexistuje. Na skladanie PDF
+    je potrebná knižnica pypdf (je v requirements.txt). Ak sa nič nezmenilo, program upozorní, že
+    nie je čo prepočítať. Pôvodnú nahrávku program znova otvorí - ak ste ju presunuli, vypýta si ju.
+
+SWEEPY ORTOFON TRACK 1-4: KONŠTANTNÁ RÝCHLOSŤ REZU A RIAA
+----------------------------------------------------------------------------------------------------
+  • Sweepy Ortofon Test Record (800 Hz - 50 kHz) sú podľa návodu rezané s konštantnou rýchlosťou
+    výchylky, bez predkorekcie RIAA. Fonopredzosilňovač prehráva podľa krivky RIAA, ktorá nad ~2,1
+    kHz klesá o 6 dB/oktávu - nameraný signál preto klesá až na −19,6 dB pri 20 kHz a −27 dB pri 50
+    kHz. Nie je to chyba prenosky.
+  • Program tento pokles z nameraných sweepov odstráni (vydelí krivkou RIAA), takže graf ukazuje
+    skutočnú odozvu prenosky a záťaže voči 1 kHz. V Nastavení ('Korekcia fonopredzosilňovača')
+    môžete korekciu vypnúť, ak váš predzosilňovač nepoužíva RIAA. Použitie korekcie je uvedené v
+    reporte.
+  • Úroveň tracku sa pri týchto sweepoch s frekvenciou znižuje - aj to program pri hľadaní koncov
+    tracku zohľadňuje.
+
+FREKVENČNÁ ODOZVA: ČO JE SKUTOČNÉ A ČO NIE (od verzie 0.5.1, doplnené v 0.5.2)
+----------------------------------------------------------------------------------------------------
+  • Zelený pás tolerancie platí len v pásme, pre ktoré je LP špecifikovaný (koniec pásma je v grafe
+    označený). Nad ním (napr. 20-50 kHz pri sweepe Ortofon) pás neplatí - tam je odozva len
+    informatívna.
+  • Výrazný vrchol okolo 20-25 kHz (+8 až +12 dB voči 1 kHz) je pri MC prenoskách bežná mechanická
+    rezonancia kantilévera, nie chyba programu ani záťaže. Meria sa nezávisle na dvoch LP (Ortofon
+    aj AP Track 6) a program ju hlási zvlášť (frekvencia, výška, šírka). Záťaž MC prenosky ju mení
+    len minimálne.
+  • Samostatný bod sweepu, ktorý sa od susedných líši o viac než 4 dB, program označí ako osamelý
+    (vypadnutie/nečistota) a nezahrnie do hodnotenia pásma.
+  • Vertikálna rezonancia (rameno + prenoska) sa hlási len vtedy, ak je vrchol v očakávanom rozsahu
+    (do ~20 Hz). Vrchol nad 20 Hz sa nepovažuje za rezonanciu ramena a program ho tak aj označí. Ak
+    je priebeh hladký, preloží ho tlmeným rezonančným systémom 2. rádu a uvedie f0 a Q (od 0.5.2);
+    pôvod vrcholu pomôže overiť spektrum vertikálneho ružového šumu (AP Track 13) oproti lateral
+    (Track 12) pri 20-40 Hz - ak sa vrchol objaví aj tam, je v systéme, ak nie, patrí rezu sweepu na
+    LP. Očakávanú rezonanciu vypočíta z hmotnosti ramena, prenosky a poddajnosti zadaných v
+    Nastavení - tie majú byť vyplnené presne.
+  • Tracking (Track 9-14): prah deformovaného rámca je 5 % (alebo 4× medián, najviac 10 %); ak je
+    medián kanála nad 5 %, ostáva prah 5 % - kanál sa tak už nemôže označiť za 'bez deformácie', keď
+    je deformovaný v celom tracku.
+  • Tracking - ihla vyskočila (od 0.5.2): ak niektorý z trackov 9-14 chýba a na jeho mieste je len
+    krátky hlasný úsek (menej než 1,5 s, potom ticho), program to vyhodnotí ako preskok ihly -
+    prenoska túto úroveň nesleduje - a uvedie to v súhrne namiesto 'nenájdený'. Tracky nad udávanou
+    schopnosťou prenosky (Nastavenie) majú v súhrne neutrálnu ikonu ℹ a vysvetlenie, že zlyhanie je
+    očakávané.
+  • Rýchlosť: ak má rovnaký gramofón v histórii (do 72 hodín) meranie z iného testovacieho LP (aspoň
+    3 tóny) a líši sa o viac než 0,25 %, program upozorní. Príčina môže byť dvojaká: ste medzitým
+    doladili otáčky (platí neskôr nahrané meranie; čas v histórii je čas analýzy, nie nahrávania,
+    preto poradie program nepozná), alebo ide o toleranciu rezu/lisovania LP. Preto neodporúča meniť
+    rýchlosť podľa jediného LP - po poslednej úprave zopakujte meranie aspoň na dvoch LP.
+
+CHYBY SAMOTNÉHO TESTOVACIEHO LP (excentricita, zvlnenie)
+----------------------------------------------------------------------------------------------------
+  • Excentricita (vyosenie stredového otvoru) vyrába kolísanie rýchlosti s periódou jednej otáčky
+    (0,55 Hz) a zlyhania sledovania s rovnakou periódou. Program ju rozpozná z FM spektra tónu a pri
+    kolísaní rýchlosti (W&F) ju z výsledku odpočíta; v reporte uvedie jej veľkosť (% a približne
+    mm).
+  • Zvlnenie (warp) sa prejaví vertikálnymi subsonickými kmitmi na násobkoch otáčkovej frekvencie.
+    Program ho rozpozná a uvedie; vplyv na úroveň a skreslenie nie je opravovaný, len označený.
+  • Rámce, v ktorých sa deformácia tónu opakuje presne s periódou otáčky, sa označia ako
+    chyba/poškodenie LP (nie nastavenia gramofónu).
+  • Povrchové chybičky (prach, škrabance) a šum drážky nemajú veľký vplyv na THD: používa sa medián
+    cez rámce a odpočet šumového pozadia.
+
+
+SCHODOVITÉ SWEEPY (Ultimate Analogue Track 6, 7 a 15)
+----------------------------------------------------------------------------------------------------
+  • Tieto sweepy nie sú plynulé: LP ich prehráva po krokoch (~12 % frekvencie, každý ~1 s, prvý krok
+    pri 1 kHz je dlhší). Program tvar rozpozná (v reporte 'schodovitý (N krokov…)') a úroveň meria v
+    strede každého kroku, nie počas prechodov medzi krokmi. Vďaka tomu sa neobjavujú falošné prepady
+    a výkyvy, ktoré by vznikli meraním počas prechodu medzi krokmi alebo z brumu (50/100 Hz), ktorý
+    môže byť pri nízkych krokoch silnejší než samotný tón.
+  • Frekvencia tónu sa v rámci kroku nedrží pevne: kolísanie rýchlosti (excentricita LP, wow) ju
+    mení o ±0,3-0,5 %, pri 20 kHz je to ±100 Hz. Program preto v každom kroku sleduje skutočný
+    vrchol v krátkych oknách (nemeria na pevnej frekvencii) - inak by úroveň vo výškach a na dlhom
+    prvom kroku (1 kHz) vyšla o 6-20 dB nižšia a vznikli by falošné prepady ('−10 dB pri 18-20 kHz',
+    'prvý bod −8 dB').
+  • Nízke kroky (pod ~30 Hz, kde je rezonancia rameno/prenoska) program doplní z pravidelnej mriežky
+    krokov a každý overí v spektre; ak sa v danom mieste tón nenájde, krok sa nepoužije (a nič sa
+    nedomýšľa).
+  • Rozlíšenie odozvy je dané vzdialenosťou krokov (~12 % frekvencie, teda asi 20 krokov na dekádu),
+    takže polohu rezonancie (Track 7, 15) možno určiť len približne - medzi krokmi odozvu nepoznáme.
+
+TRACK 14 (vertikálny signál, protifáza) - AKO SA ČÍTA VÝSLEDOK
+----------------------------------------------------------------------------------------------------
+  • Signál je rezaný tak, aby bol v oboch kanáloch rovnako veľký, ale opačnej fázy. Ak sa kanály
+    SČÍTAJÚ do mono (L+R), signál sa musí vyrušiť. Program porovnáva zvyšok po sčítaní (L+R) so
+    signálom v rozdielovom kanáli (L−R) - nie s priemerom. −26,9 dB znamená, že zvyšok je 22× menší
+    ako signál.
+  • Zvyšok má dve príčiny, ktoré program rozloží: (1) nevyváženie hlasitosti kanálov (1 dB ≈ −24,8
+    dB zvyšku, 0,5 dB ≈ −31 dB), (2) odchýlka fázy od 180° (1° ≈ −41 dB, 3° ≈ −32 dB, 5° ≈ −27 dB).
+    V reporte je uvedené, koľko pripadá na ktorú príčinu a čo s tým robiť (balans / azimut-
+    vertikálna chyba prenosky).
+  • Hodnotenie: −22 dB a lepšie je v norme, −15 až −22 dB zvýšené, horšie ako −15 dB zlé. Napr.
+    nevyváženie 0,8 dB samo dáva ≈ −26,7 dB, čo je v norme.
+
+AZIMUT: SMER OTÁČANIA PRENOSKY
+----------------------------------------------------------------------------------------------------
+  • Z Track 2 a 3 (AP; Ortofon 5 a 6) program odhadne uhol azimutovej chyby a pri chybe nad ~0,3°
+    napíše, ktorú stranu prenosky zdvihnúť (bližšiu k stredu alebo k okraju platne) a o koľko
+    stupňov (1° ≈ 0,3 mm výšky medzi okrajmi telesa prenosky).
+  • Pri analýze celej strany sa odhad porovná s nezávislým odhadom z vyváženia vertikálneho a
+    laterálneho signálu (Track 1 vs 14). Ak sa oba odhady zhodnú, je smer spoľahlivý; ak nie,
+    program to povie.
+  • Smer je odvodený z modelu stereo drážky 45/45, nie z merania na konkrétnom ramene - preto VŽDY
+    platí: po malej zmene zopakujte Track 2 a 3. Ak chyba klesla, pokračujte; ak vzrástla, otáčajte
+    opačne.
+
+SÚVISLOSTI MEDZI TRACKMI (pri analýze celej strany)
+----------------------------------------------------------------------------------------------------
+  • V súhrne je časť 'Súvislosti medzi tracks': zistenia, ktoré sa dajú posúdiť až porovnaním
+    viacerých trackov a ktoré jednotlivé tracky samy nevedia: skutočná rýchlosť otáčania (medián zo
+    všetkých tónových trackov - rozptyl medzi tracks pochádza z lisovania LP, nie z gramofónu),
+    systematické nevyváženie kanálov (rovnaké vo všetkých trackoch = prenoska/predzosilňovač, nie
+    LP), zhoda dvoch odhadov azimutu, závislosť excentricity od polomeru drážky a pomer
+    párnych/nepárnych harmonických a IMD (párne a IMD ⇒ skôr VTA/SRA; nepárne a pokles pri výškach ⇒
+    skôr tracking/prítlak).
+  • Rovnaké zistenie z viacerých trackov sa v súhrne uvedie jedenkrát ('tracky 1, 4, 5'), nie
+    opakovane. Odporúčania sa zlučujú rovnako a ak jedno odporúčanie nahrádza podrobnejšie, ostane
+    len podrobnejšie.
+  • Porovnanie s predchádzajúcim meraním sa robí len medzi meraniami vytvorenými porovnateľným
+    algoritmom (zmena metódy vo verzii programu nevyrobí falošné 'zhoršenie').
+
+EXCENTRICITA: LP ALEBO GRAMOFÓN? (Nástroje → Excentricita…)
+----------------------------------------------------------------------------------------------------
+  • Excentricita (kolísanie rýchlosti s periódou jednej otáčky, 0,55 Hz) môže pochádzať z (a)
+    vyoseného otvoru v LP, (b) vyoseného taniera alebo ložiska, (c) neokrúhleho talíra/pásu/motora.
+    Z jedného merania sa nedá rozlíšiť, pretože všetky tri dávajú rovnaký signál.
+  • Samostatný nástroj porovná dve až štyri nahrávky toho istého dlhého tónového tracku (AP Track 1,
+    8 alebo 10) s LP otočenou na taniery: časť excentricity, ktorá sa s LP 'otočí' (zmení fázu o
+    uhol otočenia), pochádza z LP; časť, ktorá ostane na mieste, z gramofónu.
+  • ODPORÚČANÝ POSTUP: otočte LP o 180° (zložte ju a znova ju položte tak, aby ste ju na taniery
+    uložili stredovou dierou na rovnaké miesto, ale o pol otáčky inak - hodí sa značka fixkou na
+    etikete). Pri 180° nezáleží na smere otáčania a výsledok je najpresnejší. Otočenie o 90° program
+    tiež vie; vtedy treba zadať smer (proti smeru hodín / v smere hodín). Ak ho nepoznáte, program
+    vyhodnotí obe možnosti a pri nezhode povie 'nie je isté' - radšej to než hádať.
+  • Výsledok je 'LP', 'gramofón', 'zmes' (s odhadom veľkosti oboch zložiek) alebo 'nie je isté' (s
+    dôvodom: slabý signál, nestabilná nahrávka, LP sa pri opakovanom kladení usadila inak). Pri
+    troch a viac meraniach sa porovnáva zhoda všetkých - ak sa merania nezhodujú, dôvodom býva
+    nepresné usadenie LP.
+  • Z jedného merania sa dá excentricita rozlíšiť aj podľa polomeru: pri vyosení LP je výchylka
+    rýchlosti úmerná 1/polomer (rastie ku stredu LP), pri chybe gramofónu je od polomeru nezávislá.
+    Program túto závislosť vyhodnotí pri analýze celej strany (sekcia 'Súvislosti medzi tracks').
+  • Príkazový riadok:  python3 -m vsa eccrot --lp ap --track 10 --side A --angles 0 180 pred.wav
+    po_otoceni.wav
+
+NAHRÁVKA PRI 45 OT./MIN (od verzie 0.6.2)
+----------------------------------------------------------------------------------------------------
+  • Testovacie LP sú vylisované pre 33⅓ ot./min, no dajú sa prehrať aj na 45 ot./min. V hlavnom okne
+    (nad poznámkou k meraniu) je prepínač „Otáčky gramofónu pri nahrávaní“: 33⅓ (predvolené) alebo
+    45. Rovnaké pole je aj v menu Nastavenie; v príkazovom riadku voľba --rpm 45 (neukladá sa). Pri
+    45 ot./min sa nahrávka analyzuje „ako pri 33⅓“ - výsledok vyzerá, akoby ste nahrávali pri 33⅓.
+  • Ako sa to počíta: zvuk sa natiahne ×1,35 (vzorky ostanú rovnaké, mení sa len vzorkovacia
+    frekvencia, ktorú program berie ako fs/1,35 - bez prevzorkovania, bez straty). 1 kHz tón z LP,
+    ktorý pri 45 ot./min v súbore znie ako 1,35 kHz, je opäť 1 kHz; dĺžky trackov, sweepy, hľadanie
+    trackov v nahrávke celej strany, rýchlosť otáčania (0,556 Hz), kolísanie rýchlosti aj
+    excentricita sa vyhodnotia presne ako pri 33⅓. Súbor môže mať akúkoľvek vzorkovaciu frekvenciu
+    (najmä 96 a 192 kHz); časy v reporte sú v natiahnutej osi (pri 33⅓ by boli rovnaké), v súbore sú
+    o 1/1,35 kratšie.
+  • Úroveň: pri 45 ot./min je rýchlosť hrotu 1,35-krát vyššia (prenoska dáva napätie úmerné
+    rýchlosti) a signál s frekvenciou f sa prehráva ako 1,35·f, takže ho fonopredzosilňovač zosilní
+    krivkou RIAA v inom bode. Program to opraví (amplitúda aj fáza: C(f) = H(f) / (1,35·H(1,35·f)),
+    H = RIAA), takže odozva sweepu, tvar obdĺžnika, balans a skreslenie sedia s 33⅓. Korekcia je
+    hladká (−2,5 dB v basoch a stredoch, 0 dB nad ~5 kHz). Klipovanie a špičková úroveň sa posudzujú
+    na pôvodných vzorkách zo súboru - pri 45 ot./min býva úroveň o ~2,6 dB vyššia, preto nahrávajte
+    s o ~3 dB nižším zosilnením.
+  • Čo sa NEprepočíta, lebo je fyzikálne: rezonancia ramena a prenosky v basoch, subsonický filter a
+    rezonancia výšok sa v tabuľkách udávajú v skutočných Hz (os grafu je 1,35-krát nižšia, skutočná
+    = zobrazená × 1,35); sieťový brum sa hľadá na 50/60 Hz (v grafe pri 37/44 Hz); rumble a tichá
+    drážka sa vyhodnotia bez korekcie úrovne. Doba nábehu a zvonenie obdĺžnika sú v natiahnutej osi
+    1,35-krát dlhšie než naozaj.
+  • Tracking: pri rovnakej výchylke v µm je pri 45 ot./min rýchlosť hrotu ×1,35 a zrýchlenie ×1,82 -
+    prenoska to nemusí zvládnuť rovnako ako pri 33⅓, takže výsledok trackingu pri 45 nie je priamo
+    porovnateľný s meraním pri 33⅓. Preto sa história meraní porovnáva len s meraniami pri tej istej
+    rýchlosti (a súhrn trackingu v rámci strany tiež).
+  • Vstupné rozlíšenie: po natiahnutí je pásmo 1,35-krát užšie (192 kHz → virtuálne 142 kHz,
+    využiteľné do ~64 kHz; 96 kHz → 71 kHz, do ~32 kHz), takže sweepy do 50 kHz (Ortofon) treba na
+    45 ot./min nahrávať pri 192 kHz.
+
+TABUĽKA NAMERANÝCH VELIČÍN A POROVNANIE MERANÍ (od verzie 0.7.0)
+----------------------------------------------------------------------------------------------------
+  • Za súhrnom strany LP je tabuľka „Namerané veličiny a zmena oproti predchádzajúcemu meraniu“: pre
+    každý track všetky číselné veličiny (skreslenie, vyváženie, presluch, kolísanie rýchlosti,
+    odozva…) v stĺpcoch Predtým | Teraz | Zmena | Vyhodnotenie. Predtým = predchádzajúce meranie
+    toho istého tracku z histórie (rovnaká rýchlosť otáčania, rovnaká strana LP, porovnateľná verzia
+    programu - rovnaké pravidlá ako veta „Oproti predchádzajúcemu meraniu“ v tracku).
+  • Zelená = zmena k lepšiemu, červená = k horšiemu, sivá = zmena v rámci šumu merania. Šípka ▲/▼
+    ukazuje smer zmeny hodnoty a slovo v poslednom stĺpci hovorí to isté aj bez farieb. Smer
+    „lepšie“: menšie skreslenie, kolísanie rýchlosti a odchýlky, zápornejší presluch (dB), väčšia
+    separácia kanálov a zhoda tvaru L a R, vyváženie, fáza a odchýlka rýchlosti bližšie k nule.
+    Frekvencie a úroveň záznamu sa nehodnotia (len rozdiel). Prah šumu je rovnaký ako pri hlavnej
+    hodnote tracku.
+  • Nástroje → Porovnať dve merania z histórie (alebo tlačidlo „Porovnať merania…“): vyberiete LP,
+    voliteľne jediný track a ľubovoľné dve merania z histórie (A = staršie, B = novšie; meranie =
+    jedna analýza strany alebo tracku, v zozname je čas, strana, súbor, počet trackov a vaša
+    poznámka). Tabuľka ukáže všetky spoločné tracky; uložiť ju možno ako PDF. Hodí sa na porovnanie
+    viacerých nastavení (napr. tri výšky ramena) - do poľa „Poznámka k meraniu“ pri každom meraní
+    napíšte, čo ste nastavili, a poznámka sa zobrazí v zozname. Merania z rôznych rýchlostí (33⅓ a
+    45) program porovná, no upozorní, že nie sú plne porovnateľné.
+  • Obe strany naraz (od 0.8.1): ak ste strany toho istého LP (napr. strana A = 10 trackov a strana
+    B = 6 trackov u Test LP od AP) vyhodnotili za sebou (do 12 hodín, rovnaká rýchlosť), ponúkne sa
+    v zozname popri jednotlivých stranách aj spojené meranie „obe strany“ so všetkými trackmi.
+    Predvolene sa porovná najnovšie spojené meranie s predchádzajúcim spojeným; môžete porovnať aj
+    jednotlivé strany, alebo spojené meranie s jednou stranou (porovnajú sa spoločné tracky). Tá
+    istá strana vyhodnotená dvakrát sa nespája - spoja sa len rôzne strany bez spoločného tracku.
+  • Zmena správania: Ortofon - rovnaký track je na oboch stranách LP; strana A sa teraz porovnáva s
+    predchádzajúcim meraním strany A (predtým sa mohla porovnať so stranou B).
+
+VTA: KTORÝM SMEROM? (čo sa z merania dá zistiť)
+----------------------------------------------------------------------------------------------------
+  • Z JEDNÉHO merania sa smer (vyššie / nižšie) spoľahlivo určiť nedá: IMD a ďalšie veličiny
+    hovoria, ako veľká je chyba, nie na ktorú stranu - príliš vysoké aj príliš nízke rameno dá
+    podobné skreslenie. Smer sa zistí z porovnania meraní pri rôznych výškach.
+  • Postup (AP Track 9, IMD 60 Hz + 4 kHz): zmerajte súčasné nastavenie, potom rameno o ~0,5 mm
+    vyššie a o ~0,5 mm nižšie (pri každom zapíšte do poznámky napr. „VTA +0,5 mm“). V okne Porovnať
+    merania porovnajte dvojice: IMD (priemer L/R) má byť čo najnižšie; podporné veličiny sú „IMD
+    (horší kanál)“ a „Vertikálna (L−R) zložka pri 60 Hz a 4 kHz“ (pri čisto laterálnom signále má
+    byť čo najmenšia). Najlepšia je výška s najnižším IMD; ak je minimum na kraji skúšaného rozsahu,
+    pokračujte tým smerom. Zmeny držte malé (0,25-0,5 mm) a po zmene výšky VŽDY skontrolujte azimut
+    (Track 2 a 3): rameno s prenoskou nie je symetrické voči osi ramena, takže zmena VTA pootočí
+    ihlu aj bokom (AnalogMagik/Richard Mak: „Change the VTA, change the azimuth“). Preto VTA ladíte
+    s azimutom v slučke: VTA → azimut → VTA → azimut, až kým sa obe nezlepšujú. Od verzie 0.8.0 sa
+    IMD rozkladá na amplitúdovú (AM - VTA, sledovanie) a fázovú (PM - tangenciálna chyba) zložku,
+    takže VTA sa posudzuje podľa AM zložky a nepomýli sa s geometriou ramena.
+  • Prítlak a anti-skating po zmene VTA skontrolujte tiež.
+  • Čo meranie nepovie: minimum IMD je SRA, ktoré vyhovuje tomuto testovaciemu LP a hrotu; hrúbka
+    platní, tvar hrotu a rezný uhol pri iných LP sa líšia, preto môže byť najlepšie znejúca výška
+    mierne iná. IMD-minimum je dobrý objektívny začiatok, nie jediný súdok.
+  • Súhrn strany v časti „Súvislosti medzi tracks“ porovnáva párne a nepárne harmonické a IMD:
+    dominancia párnych harmonických spolu s IMD ukazuje skôr na VTA/SRA, nepárne na
+    tracking/prítlak. Je to indícia príčiny, nie smeru.
+
+GEOMETRIA RAMENA Z NAHRÁVKY: MOUNTING DISTANCE A UHOL PRENOSKY (EXTRA, od verzie 0.8.0)
+----------------------------------------------------------------------------------------------------
+  • Čo sa meria: Track 9 (IMD 60 Hz + 4 kHz) obsahuje 4 kHz nosnú vlnu, ktorú 60 Hz výchylka drážky
+    hýbe pod hrotom. Keď je prenoska voči dotyčnici drážky natočená o uhol δ (tangenciálna chyba,
+    tracking angle error), hrot číta drážku s časovým posunom Y·tg δ / v - 4 kHz nosná sa tým fázovo
+    moduluje (PM). Amplitúdová zložka IMD (AM) je iná vec: pochádza z VTA/SRA a sledovania. Program
+    preto IMD rozloží na AM a PM a z PM zložky spočíta |δ| v polomere tracku; fáza PM musí
+    zodpovedať výchylke (nie rýchlosti), čo je kontrola, že ide naozaj o tangenciálnu chybu (pri
+    odchýlke fázy >35° program upozorní, že odhad je len orientačný).
+  • Absolútna hodnota: amplitúda 60 Hz sa berie z Tracku 1 (1 kHz, 7 cm/s) tej istej strany - bez
+    neho sa absolútny uhol nepočíta (PM sa len ukáže). Polomer drážky: pri AP Test LP sa berie z
+    tabuľky zmeranej na fotografiách platne (od 0.9.12, ±1,5 mm → chyba uhla ≈ ±1,5 %; Track 9 leží
+    pri ≈ 101 mm, nie pri 93 mm, ako dával starší odhad z času); pri iných platniach sa odhaduje z
+    polohy tracku v nahrávke (±5 mm → chyba uhla ±5 %).
+  • Samostatný Track 9 (od 0.9.1): aj pri analýze len Tracku 9 (jeden track zo súboru) program
+    uvedie uhol, porovnanie s nastavením a odporúčanie - polomer Tracku 9 a kalibráciu úrovne si
+    vezme z predchádzajúcej analýzy CELEJ strany A v histórii (Track 1 a Track 9 v jednej nahrávke).
+    Z nej sa berie rýchlosť drážky 60 Hz (vlastnosť LP a prenosky, nezávisí od zosilnenia), takže
+    samostatný Track 9 smie mať iné zosilnenie než celá strana. Celú stranu stačí analyzovať raz (po
+    výmene prenosky, fonopredzosilňovača alebo LP znova). Ak v histórii taká analýza nie je, program
+    to napíše a uhol nepočíta (PM zložka sa ukáže aj tak). Tabuľka a história ukladajú aj uhol z
+    týchto samostatných meraní, takže sa dá porovnávať pred/po úprave.
+  • Neistota: systematická (kalibrácia úrovne, polomer) je ≈ 10 % hodnoty; štatistická neistota je
+    pri bežnej nahrávke ≈ 0,005° (v simulácii 24 bit/192 kHz, aj so šumom −80 dBFS a kolísaním
+    rýchlosti, program trafil vložené 0,2°-2° s chybou < 0,02° + 2 %).
+  • Cieľ NIE JE δ = 0 - žiadne štandardné nastavenie nemá nulu vo všetkých polomeroch. Cieľ je zhoda
+    s krivkou zvoleného nastavenia (Baerwald/Löfgren A, Löfgren B, Stevenson alebo vlastné d a β) v
+    polomere Tracku 9 (podľa polohy tracku na strane zhruba 90-120 mm). Program porovná nameranú
+    hodnotu s krivkou pre zadanú geometriu (Nastavenie → Geometria ramena) a ukáže graf: cieľová
+    krivka δ(r), meraný bod s chybovými úsečkami a ako by sa bod posunul po pootočení prenosky
+    (rovnobežne) a po posune základne (sklon).
+  • Čo z JEDNÉHO polomeru nejde a čo z neho vyplýva (od 0.9.1): Track 9 je jediný IMD track LP
+    (strana A, ≈ 93 mm), takže meranie dáva JEDNU rovnicu. Pootočenie prenosky o ε v smere
+    hodinových ručičiek posúva δ o −ε rovnako vo všetkých polomeroch; zmena vzdialenosti os otáčania
+    - tŕň o Δd posúva δ o −k·Δd, kde k ≈ 0,62 °/mm pri 93 mm (0,96 pri 60 mm, 0,40 pri 146 mm - viac
+    pri vnútorných drážkach). Odchýlku „namerané − očakávané“ = D v polomere merania preto odstráni
+    každá dvojica zásahov, pre ktorú platí: natočenie v smere hodinových ručičiek [°] = D − k ×
+    (posun základne od tŕňa [mm]). Program ju uvádza aj s tromi príkladmi: (1) len natočenie, (2)
+    len vzdialenosť, (3) polovica-polovica; ako ďalší ekvivalent posun prenosky v headshelli. Stačí
+    JEDEN. Rozlíšenie „vzdialenosť, alebo natočenie“ je až v ostatných polomeroch, ktoré LP nemá,
+    takže ho elektronicky urobiť nejde. Program ho nehádá, ale dáva (a) najmenší, vratný zásah -
+    natočenie (nezávisí od žiadneho predpokladu o d), (b) kontrolu: vzdialenosť d zmerajte mierkou
+    (stred osi otáčania ramena - stred tŕňa); nastavenie protraktorom býva presné na ±0,5 mm, čo je
+    v δ len ±0,3°, takže odchýlka, ktorú by samotná chyba d musela vysvetliť väčším posunom než ≈ 1
+    mm, je takmer iste natočenie (alebo rozdiel medzi telesom prenosky a skutočným smerom kmitacieho
+    ramienka ihly - protraktor sa opiera o teleso), (c) koľko zostane inde v drážke, keby sa
+    rozdelenie zvolilo zle (v príklade 1,17° pri 93 mm: najviac ≈ 0,34° na každý mm omylu v d,
+    najviac pri vnútorných drážkach). Ak d zmerate a zistíte, že sa líši o ε mm, pripočítajte k
+    natočeniu ε × k° (vzorec vyššie) a zvyšok natočte.
+  • Znamienko: polarita celého reťazca (prenoska → fono → ADC) nie je známa, preto z jedného merania
+    vyjde |δ|. Program znamienko vyberie podľa zadaného nastavenia (ktorá hodnota je
+    pravdepodobnejšia) a povie, či je to jednoznačné. Keď nie je, urobte JEDEN malý známy krok
+    (napr. pootočenie o 0,3° alebo posun mikrometrom o 0,5 mm), zapíšte ho v Nastavení a zopakujte
+    Track 9 (od 0.9.1 stačí samotný) alebo celú stranu: z rozdielu dvoch meraní program určí
+    znamienko (polaritu reťazca) aj skutočnú citlivosť a overí, že nameraná zmena sedí s očakávanou
+    (pomer 0,9-1,1 = v poriadku).
+  • Postup na presné nastavenie: (1) v Nastavení zadajte efektívnu dĺžku, typ nastavenia a prípadné
+    ZÁMERNÉ posuny od neho; (2) zmerajte celú stranu AP (raz - z nej si samostatný Track 9 berie
+    polomer a kalibráciu); (3) ak je odchýlka > 0,25°, urobte navrhnutý zásah - najprv polovicu a
+    zopakujte len Track 9: program napíše, aké |δ| treba čakať pri správnom a pri opačnom znamienku;
+    potom dokončite. Korekciu NEZAPISUJTE do polí „oproti tomuto nastaveniu“: Nastavenie popisuje,
+    aká geometria má byť (východisko + zámerné pokusy), a korekcia k nej skutočný stav len
+    približuje - po zápise by program čakal, že sa zmeria o toľko menej, a odchýlka by tak ostala
+    rovnaká; (4) zopakujte - odchýlka má klesnúť pod ≈ 0,25°. Do polí „oproti tomuto nastaveniu“
+    zapisujte len pokus, ktorým chcete rozlíšiť znamienko (malý známy krok), alebo zmenu, ktorú
+    chcete ponechať ako novú zamýšľanú geometriu. Ak zásahy odchýlku nezmenšujú, rozhoduje mechanika
+    (vôľa v headshelli, ohnutý nosník), nie nastavenie.
+  • Rameno s mikrometrom na pivote: posun základne mení vzdialenosť os ramena - tŕň taniera d (a tým
+    presah L − d), nielen polohu prenosky, takže mení tvar krivky δ(r). Citlivosť je ≈ 0,5-0,6° na 1
+    mm pri 95 mm: ak sa skutočné d líši od toho, z ktorého program vychádza, o 0,3 mm, vyjde
+    odchýlka ≈ 0,2° - rovnako veľká ako typická chyba nastavenia. Preto sa pri takomto ramene oplatí
+    zadať skutočnú geometriu: zvoľte „Vlastné“, d = dĺžka − presah (list výrobcu alebo vaše meranie;
+    napr. 304,8 − 13,2 = 291,6 mm) a β z listu; každý ďalší zásah mikrometrom zapíšte do poľa „Posun
+    základne“. Posun, ktorý nie je zapísaný, program nevie - z jedného polomeru ho nerozlíši od
+    pootočenia prenosky, takže sa prejaví ako odchýlka od krivky nastavenia (pozri tri ekvivalentné
+    zásahy vyššie).
+  • Otáčanie S-ramena namiesto azimutu: os otáčania ramena (spojnica ložisko - headshell) nie je
+    rovnobežná s osou prenosky, ale je s ňou v uhle ofsetu (≈ 18°). Natočenie ramena preto nakloní
+    prenosku hlavne do strany (azimut, ≈ 95 % uhla), ale aj dopredu/dozadu (≈ 30 % uhla = zmena
+    SRA/VTA) a mierne posunie hrot. Tangenciálnu chybu to prakticky nemení (len v druhom ráde),
+    takže overenie geometrie vyššie tým nie je dotknuté. Zasiahnuť to môže azimut (Track 2, 3, 14 -
+    ten sa dá takto nastaviť správne) a VTA/SRA (IMD-AM, Track 9). Či je rameno „rovnobežné s
+    tanierom“ (výška stĺpika = VTA), sa z LP nedá zistiť priamo, len nepriamo z minima IMD-AM.
+    Praktický postup: azimut nastavte po VTA, potom VTA ešte raz overte; ak je azimut „zachránený“
+    otočením ramena, po návrate na headshell s nastaviteľným azimutom (alebo uvoľnením zapečenej
+    skrutky) zopakujte celú stranu.
+  • Limity (všeobecne): odhad je overený na syntetických nahrávkach (simulácia TAE v čase, rôzne
+    polomery, šum, kolísanie), nie na skutočných platniach - skutočná LP má vlastné odchýlky (pri
+    rezaní a lisovaní). Preto je presnosť v praxi horšia než v simulácii, a preto program zámerne
+    udáva neistotu a ťahá závery len podľa nej. Výsledok porovnajte s protraktorom: ak sa zhodujú,
+    geometria je dobre; ak nie, rozhodne opakovanie (diferenčné meranie), nie jedno číslo.
+
+VYHODNOTENIE ZMENY NASTAVENIA - VŠETKY ZLEPŠENIA A ZHORŠENIA DOKOPY (EXTRA, od verzie 0.8.0)
+----------------------------------------------------------------------------------------------------
+  • Po jednej zmene (azimut, VTA, prítlak, anti-skating, geometria, záťaž) sa niektoré veličiny
+    zlepšia a iné zhoršia. Súhrn aj okno Porovnať merania preto za tabuľkou veličín vyhodnotia zmenu
+    ako celok: veličiny sa zoskupia podľa toho, čo ovplyvňujú (azimut a presluch, VTA/IMD-AM,
+    geometria, sledovanie drážky, odozva a záťaž, skreslenie tónov, vyváženie, rýchlosť, šum), každá
+    skupina dostane skóre −1…+1 a z nich sa spraví celkové skóre.
+  • Skóre veličiny: veľkosť zmeny voči šumu merania (3× šum = takmer plné skóre). Zmeny, kde sú
+    predtým aj teraz hodnoty v norme, majú malú váhu (nič sa v praxi nepokazilo ani nezlepšilo);
+    zmena z hodnoty mimo normy má váhu zvýšenú. Rovnaká veličina z viacerých trackov sa počíta raz.
+  • Verdikt: ZMENA SA OSVEDČILA (ponechať) - cieľová skupina sa zlepšila a nič dôležité sa
+    nezhoršilo; ZMENA CELKOVO ZHORŠILA (vrátiť) - skupina, ktorú ste menili, sa zhoršila, alebo
+    škody inde prevážili; ZMENA JE ZMIEŠANÁ - jedna skupina sa zlepšila na úkor druhej (typicky VTA
+    ⇄ azimut) - a program vysvetlí, ktorý parameter dolaďovať ako ďalší; BEZ VÝRAZNEJ ZMENY - krok
+    bol príliš malý.
+  • Čo ste menili, program berie z (1) výberu v okne Porovnať merania („Čo ste medzi A a B menili“),
+    (2) poznámky k meraniu (slová azimut, VTA, prítlak, anti-skating, mikrometer, záťaž…), (3) zmeny
+    geometrie v Nastavení medzi dvoma meraniami. Ak nič z toho nie je, odhadne to z toho, ktorá
+    skupina sa pohla najviac, a výslovne to uvedie - vyhodnotenie s uvedenou zmenou je presnejšie.
+  • Väzby, ktoré program zohľadňuje (všeobecná znalosť, nie dôkaz z jedného merania): VTA ⇄ azimut -
+    zmena výšky ramena pootočí ihlu aj bokom, takže po každej zmene VTA overte azimut a VTA hodnoťte
+    až po jeho opätovnom doladení (AnalogMagik/Richard Mak: „Change the VTA, change the azimuth“);
+    prítlak ⇄ odozva/SRA; anti-skating ⇄ azimut; geometria ⇄ anti-skating. Zhoršenie v prepojenej
+    skupine po zmene sa preto nepovažuje za dôvod vrátiť zmenu, ale za pokyn dolaďovať druhý
+    parameter.
+  • Odporúčané poradie ladenia (aj pre „ďalší krok“): geometria → prítlak → anti-skating → VTA →
+    azimut → VTA a azimut ešte raz. Kroky držte malé (VTA 0,25-0,5 mm, pootočenie 0,3°, prítlak 0,05
+    g) a po každom meranie zopakujte.
+  • Limit: skóre je pomôcka na rozhodovanie, nie fyzikálny dôkaz. Váhy skupín (azimut, VTA,
+    geometria, sledovanie plná; odozva 0,7; šum najmenšia) sú voľba programu. Jedna zmena môže byť
+    zo šumu - pri zmiešanom alebo nejasnom výsledku meranie zopakujte.
+
+POLOHA TRACKU NA PLATNI: POLOMER DRÁŽKY (od verzie 0.9.12)
+----------------------------------------------------------------------------------------------------
+  • Od polomeru závisí rýchlosť drážky (v = 2π·r·n/60), teda aj tangenciálna chyba z Tracku 9 (tg δ
+    ∝ r) a excentricita pri danom polomere. Do 0.9.11 sa polomer tracku odhadoval len z jeho času v
+    nahrávke (konštantná rozteč, koniec drážky pri 70 mm). Fotografie AP Test LP (obe strany, s
+    pravítkom) ukázali, že programová časť končí už pri ≈ 91 mm (strana A) a ≈ 94 mm (strana B) a
+    rozteč drážok sa medzi trackmi líši - vnútorné tracky boli preto posunuté o 8-23 mm k stredu
+    (Track 9: 93 mm namiesto ≈ 101 mm).
+  • Od 0.9.12 (AP) a 0.9.13 (Ortofon) majú test LP tabuľku polomerov (pás každého tracku, vnútorný a
+    vonkajší okraj) zmeranú z fotografií: Track 1 ≈ 141 mm, Track 5 ≈ 122 mm, Track 9 ≈ 101 mm,
+    Track 10 ≈ 93 mm; strana B: Track 11 ≈ 141 mm, Track 13 ≈ 123 mm, Track 16 ≈ 97 mm. Neistota
+    ±1,5 mm. Používa ju analýza geometrie, excentricita podľa polomeru, kalibrácia z histórie aj
+    syntetické testy.
+  • Stará história: záznamy IMD tracku z AP Test LP sa pri načítaní prepočítajú (|δ| a jej neistota
+    úmerne polomeru, odchýlka od nastavenia z uloženej geometrie). Pri prvom zápise sa pôvodný súbor
+    zálohuje ako history.pre-0.9.12.json. Od 0.9.13 je tabuľka aj pre Ortofon Test Record
+    (fotografia strany 1; platí aj pre stranu 2, ktorá nesie rovnakých 15 trackov): sweepy 1-4 pri
+    147-136 mm, nemodulovaná medzera 136-119 mm, tóny 5-8 pri 119-95 mm, tracking 9-14 pri 95-81 mm
+    (po ≈ 2 mm), obdĺžnik 15 pri 81-75 mm. Pre iné platne platí časový odhad ±5 mm.
+
+IKONA APLIKÁCIE (od verzie 0.9.14)
+----------------------------------------------------------------------------------------------------
+  • Okno programu, panel úloh (Windows) a Dock (macOS) majú vlastnú ikonu (vsa/assets/icon.png,
+    icon.ico) namiesto predvolenej ikony Pythonu (na macOS raketa). Nastavuje sa za behu, takže
+    funguje aj pri spustení cez run.sh / run.bat / run_mac.command. Dock na macOS ukáže ikonu až po
+    otvorení okna (krátko predtým je ešte vidieť raketu) a jeho popis ostáva „Python“ - to sa dá
+    zmeniť len samostatnou aplikáciou (build_standalone.sh, ktorý ikonu použije tiež).
+  • Chýbajúci súbor ikony alebo nepodporovaný systém program nezhodia, ikona sa len nenastaví.
+
+NA ČO SA ZAMERAŤ: VPLYV VELIČÍN NA ZVUK, PRESLUCH A IMD (od verzie 0.9.11)
+----------------------------------------------------------------------------------------------------
+  • Aplikácia meria desiatky veličín, no nie všetky sú rovnako počuteľné. Preto sú od 0.9.11
+    rozdelené do troch úrovní a v súhrne (blok „Na čo sa zamerať“), v tabuľkách (značka ★ pred
+    názvom, nízka úroveň sivým písmom), v reporte vývoja (stĺpec „Vplyv na zvuk“) aj v okne programu
+    je vidieť, ktoré rozhodujú: (1) ★ ROZHODUJE O ZVUKU - frekvenčná odozva a záťaž (tonálna
+    vyváženosť), sledovanie drážky a IMD/VTA; ak je mimo normy, je to počuteľné. (2) DÔLEŽITÉ, ALE V
+    NORME NETREBA ĎALEJ LADIŤ - azimut a presluch, balans kanálov, tangenciálna chyba (geometria),
+    skreslenie tónov: do normy patrí a ďalšie zlepšenie o desatiny stupňa či decibelu je pod
+    rozptylom merania aj pod prahom počuteľnosti. (3) INFORMATÍVNE - NEHOŇTE - rýchlosť,
+    excentricita a šum LP, dosadnutie ihly, rozdiel presluchov v dB: nastavením prenosky a ramena sa
+    nezmenia alebo na zvuk takmer nemajú vplyv.
+  • Úrovne neprepisujú skóre ani „váhy“ skupín: váha v skóre vyjadruje, ako dôležitá je skupina pri
+    LADENÍ nastavenia (a ostáva rovnaká, aby boli staré merania porovnateľné), úroveň vyjadruje, ako
+    počuteľná je odchýlka. Skupina „Rýchlosť a kolísanie“ má váhu 0,4, ale úroveň 3 - odchýlka −0,27
+    % je ≈ 5 centov a nepočuť ju.
+  • Hodnotenie zmeny nastavenia (verdikt ponechať / vrátiť / zmiešaná) počíta od 0.9.11 len skupiny,
+    ktoré sa ladia prenoskou a ramenom. Rýchlosť, excentricita a šum LP a rezonancia (dosadnutie
+    ihly) sa vypíšu zvlášť ako „mimo hodnotenia zmeny“: medzi dvoma meraniami sa menia aj bez zásahu
+    (uloženie LP, ruka, motor) a predtým robili zo zmeny „zmiešanú“, hoci sa nič v nastavení
+    nezhoršilo. „Zmiešaná“ teraz znamená, že sa niečo naozaj zhoršilo; ak sa nič nezhoršilo a niečo
+    sa zlepšilo, verdikt je „ponechať“.
+  • Presluch je komplexná veličina. Program z Tracku 2 (len L) a 3 (len R) určí azimutový uhol θ zo
+    súfázovej (reálnej) zložky presluchu; kvadratúrna (imaginárna) zložka sa azimutom nemení -
+    určuje ju prenoska, kábel a záťaž. Preto má správu o presluchu dve zložky: „Presluch - azimutová
+    (súfázová) zložka“ (patrí azimutu) a „Presluch pri ideálnom azimute (L→R / R→L)“ (najlepšie, čo
+    azimut dosiahne). Cieľom je |θ| ≲ 0,5° a lepší presluch v oboch smeroch, NIE nulový rozdiel
+    presluchov v dB: pri θ = 0 môže byť rozdiel dB aj väčší (napr. 3,9 dB oproti 2,8 dB), a pritom
+    je presluch v oboch smeroch lepší. História uchováva θ so znamienkom (+ vrch prenosky k okraju
+    platne, − k stredu), takže je vidieť, či ste azimut prešli cez nulu.
+  • IMD zvlášť v lateral (L+R) a vertikálnej (L−R) zložke (Track 9, EXTRA): postranné pásma v kanáli
+    sú súčet lateral zložky m a vertikálnej zložky s (L = m + s, R = m − s). Ak je s väčšie než m,
+    väčšina IMD je vertikálna (VTA/SRA, azimut, sledovanie, samotná prenoska) a tangenciálna chyba
+    ramena (zenit, posun základne) ju neovplyvní; v jednom kanáli sa obe zložky sčítajú, v druhom
+    čiastočne odčítajú, preto sa L a R líšia. Test: vymeňte L/R na vstupe preampu/ADC - chyba, ktorá
+    ostane v tom istom kanáli prenosky, je v prenoske; ak ide s kanálom, je v reťazci (preamp,
+    kábel, ADC).
+  • Upozornenia (od 0.9.11): (1) ak je zmena azimutu alebo geometrie menšia než ≈ 0,25° (rozptyl
+    ručného nastavenia pri uťahovaní skrutiek; šum merania je ±0,1-0,15°), program upozorní, že
+    nemusí ísť o účinok zásahu - opakujte meranie (Track 2 + 3 dvakrát) alebo urobte väčší krok (≈
+    0,3°, pri azimute ≈ 0,1 mm podložky); to je aj hlavný dôvod, prečo sa pri jemnom ladení „chodí
+    dokola“. (2) Ak skupina Geometria vyjde mimo normy len preto, že nameraná tangenciálna chyba sa
+    líši od geometrie zadanej v Nastavení (prenosku ste fyzicky pootočili, ale v Nastavení to nie je
+    zapísané), program to napíše a poradí zapísať skutočné pootočenie.
+
+LISSAJOUSOV OBRAZEC (L-R) V REPORTE TONOVÝCH TRACKOV (od verzie 0.9.0)
+----------------------------------------------------------------------------------------------------
+  • Je to pohľad ako na osciloskope v režime X-Y: vodorovne ľavý kanál (L), zvisle pravý (R). Vľavo
+    je NAMERANÝ obrazec, vpravo ten istý graf z ideálnych dát pre daný track (mono = čiara /,
+    protifáza = čiara \, len ľavý = vodorovná čiara, len pravý = zvislá čiara). Oba grafy sú
+    normované rovnako, takže sa dajú porovnať priamo.
+  • Odchýlky od ideálu: sklon čiary = rozdielna úroveň kanálov (nevyváženie, azimut); elipsa =
+    fázový/časový rozdiel alebo presluch; hrubá čiara = šum a skreslenie. Pod grafmi sú namerané
+    čísla: sklon hlavnej osi, pomer osí a úroveň R voči L.
+
+DOSADNUTIE IHLY (NEEDLE DROP) AKO TRACK 0 (od verzie 0.9.2)
+----------------------------------------------------------------------------------------------------
+  • Pri analýze celej strany program na jej začiatku sám hľadá okamih, keď prenoska dosadla na
+    platňu (najviac 90 s pred prvým trackom, po konci predchádzajúcej strany). Ak ho nájde, objaví
+    sa v zozname a v PDF ako samostatný Track 0 - „Dosadnutie ihly“ - pred ostatnými trackmi strany.
+    Dosadnutie musí byť ostrý úder (impulz nad 300 Hz aspoň o 30 dB nad šumom a nad −45 dBFS), po
+    ktorom nasleduje nízkofrekvenčné doznievanie ramena (prasknutie platne bez doznievania, koniec
+    hudby alebo úder tesne pred tracku sa nepovažuje za dosadnutie). Ak sa nenájde, v súhrne je len
+    informácia a analýza ostatných trackov sa nemení. Ručne ho možno analyzovať aj zo samostatného
+    súboru (strom trackov → Dosadnutie ihly).
+  • Čo sa z neho zisťuje: rezonancia ramena s prenoskou f₀ (ideál 8-12 Hz, tolerované 7-14 Hz) a jej
+    tlmenie ζ, Q = 1/(2ζ) a útlm na cyklus a doba do −20 dB (Q do 2,5 je dobré, nad 4 je sústava
+    slabo tlmená); rozdiel špičiek a RMS úderu medzi kanálmi L a R v dB; podiel bočného (L+R) a
+    vertikálneho (L−R) pohybu; či ihla dosadla čisto alebo odskočila (druhý zásah po milisekundách)
+    a či sa najprv dotkla povrchu. Grafy: okamih dosadnutia v oboch kanáloch, doznievanie s fitom
+    tlmenej sínusovky, útlm v dB a spektrum doznievania.
+  • Čo z neho NEVYJDE: prítlak (VTF), VTA/SRA, azimut ani anti-skating - údery sú náhodné a tieto
+    nastavenia sa merajú trackmi testovacieho LP. Rozdiel L − R v údere závisí od smeru dopadu,
+    takže jedno dosadnutie nehovorí o vyvážení; berte ho vážne, len ak sa opakuje pri viacerých
+    dosadnutiach (porovnanie v histórii: f₀, Q, rozdiel špičiek a RMS).
+  • Rezonancia ramena nezávisí od otáčok, preto sa dosadnutie pri nahrávke z 45 ot./min vyhodnocuje
+    v skutočnom čase a frekvencii (úroveň sa neupravuje).
+
+ŠUM A BRUM REŤAZCA Z TICHA PRED DOSADNUTÍM (od verzie 0.9.5)
+----------------------------------------------------------------------------------------------------
+  • Kým ihla ešte visí nad platňou, v zázname je len elektrický šum reťazca (prenoska ako zdroj,
+    kábel, phono predzosilňovač, ADC) a prípadný brum siete. Ak je pred úderom aspoň 1,5 s pokojného
+    ticha, program z neho sám vyhodnotí: brum (čiary na násobkoch sieťovej frekvencie z Nastavenia,
+    50 alebo 60 Hz; presná frekvencia siete sa zistí z nahrávky) - úroveň každej zložky aj súčet v
+    dBFS (RMS) osobitne pre L a R; šum bez brumu v pásme 20 Hz - 20 kHz aj A-vážený (dBFS(A));
+    celkový šum vrátane brumu; ďalšie tonálne čiary mimo brumu (napr. spínaný zdroj). Grafy:
+    spektrum ticha s označenými násobkami siete a 1/3-oktávový šum.
+  • Pokojný úsek sa vyberá automaticky: ticho sa rozdelí na bloky po 0,25 s a použije sa najdlhší
+    súvislý úsek bez ruchu (cvaknutie výťahu, dotyk, otras); ruchové bloky sa vynechajú a v grafe
+    priebehu sú označené sivým šrafovaním. Vynecháva sa aj začiatok nahrávky (0,3 s) a posledných
+    0,3 s pred úderom. Analyzuje sa najviac 12 s. Pri analýze celej strany sa ticho berie do 12 s
+    pred úderom; pri samostatnom súbore z neho, čo je pred úderom. Čím viac ticha (3-5 s), tým
+    presnejšie spektrum.
+  • Brum sa z nahrávky NEODFILTROVÁVA - meria sa jeho výkon nad okolitým šumom a z hodnoty „šum bez
+    brumu“ sa vypustí. Úrovne v dBFS závisia od zosilnenia vstupu. Odstup od referencie sa počíta
+    pre predpoklad, že referenčný tón 5 cm/s dáva ≈ −20 dBFS RMS (typické nastavenie): brum ≥ 70 dB
+    pod referenciou je zanedbateľný, 55-70 dB počuteľný len pri tichých pasážach, < 55 dB rušivý;
+    A-vážený šum ≥ 75 dB pod referenciou neprekročí šum drážky LP (rádovo 60-65 dB pod referenciou),
+    < 65 dB je počuť. Čísla sú orientačné.
+  • Do histórie sa ukladá aj gain-nezávislé číslo „brum voči šumu“ (brum − šum bez brumu, dB), ktoré
+    sa hodnotí (nižšie je lepšie), a informatívne úrovne brumu a šumu v dBFS (porovnávať ich má
+    zmysel len pri rovnakom zosilnení). Rozdielny brum v L a R (≥ 6 dB) ukazuje skôr na magnetické
+    rušenie prenosky, rovnaký v oboch kanáloch skôr na slučku zeme.
+
+ÚPRAVY SIGNÁLU PRED ANALÝZOU - AKO SA ZNAČIA V REPORTOCH (od verzie 0.9.2)
+----------------------------------------------------------------------------------------------------
+  • Grafy priebehu a spektrogramu v reporte ukazujú vždy SUROVÝ záznam. Ak sa pred výpočtom signál
+    nejako upravoval, je to značené nenápadne: vpravo nad grafom analýzy je drobný sivý odznak
+    „spracované: …“ (najviac tri hlavné úpravy), v grafoch priebehu sú sivé pásy na vynechaných
+    častiach (okraje bez signálu, nábeh, dozvuk, vynechané okraje), v spektrograme prerušované biele
+    čiary na hraniciach pásma, v ktorom sa analyzovalo. Grafy, ktoré ukazujú nefiltrovaný signál
+    (napr. okamih dosadnutia), odznak nemajú.
+  • Každá úprava je navyše opísaná vetou v časti „Úpravy signálu pred analýzou“ (za tabuľkou
+    nameraných veličín). Uložené sú aj v relácii. Ak sa nič neupravovalo, report to povie.
+  • Čo program robí: vynecháva okraje bez signálu a prechody pri dosadnutí a zdvihu; filtruje do
+    pásma okolo tónu alebo 60-5000 Hz (rámcové analýzy); pri THD odpočítava šum drážky; pri wow &
+    flutter vynecháva prvú a poslednú sekundu a excentricitu odpočítava len v osobitnom údaji; pri
+    sweepoch vyhladzuje na 1/6 oktávy a pri schodovitých sweepoch nezapočíta izolované „zuby“; pri
+    tichej drážke vynecháva dozvuk po predchádzajúcom signáli; pri obdĺžniku nadvzorkováva ×4,
+    priemeruje periódy a pri obrátenej polarite R kanál obráti; pri nahrávke z 45 ot./min natiahne
+    čas.
+  • Čo program NErobí: neodfiltrováva sieťový brum ani jeho harmonické (v spektre ich len označí),
+    nemaskuje jednotlivé prasknutia platne (len ich vplyv potláča mediánom, priemerovaním a odpočtom
+    šumu tam, kde je to uvedené) a neodstraňuje šum drážky zo signálu - ten sa meria.
+
+OBDĹŽNIK (ORTOFON TRACK 15): KEDY JE ⚠ (od verzie 0.9.2)
+----------------------------------------------------------------------------------------------------
+  • Upozornenie „Kanály sa líšia“ sa zobrazí až pri VEĽKOM a ZNAČNOM rozdiele: zhoda tvaru L/R pod
+    0,97 alebo posun R voči L nad 10 µs, ktorý je zároveň štatisticky významný (väčší než 3
+    štandardné chyby priemeru z rozptylu hrán a než rozlíšenie nadvzorkovania). Zhoda tvaru
+    0,97-0,99 alebo posun 5-10 µs je len informácia; nad 0,99 a pod 5 µs je v poriadku.
+  • Test neslúži na azimut ani geometriu ramena: obdĺžnik je vyrezaný bočne a chyba azimutu zmení
+    len pomer amplitúd L/R, geometria ramena pôsobí na oba kanály rovnako. Rozdiel L/R preto
+    hľadajte v elektrike (záťaž, kapacita kábla, vstupy rozhrania/preampu) alebo v prenoske. Ak má
+    jeden kanál opačnú polaritu, program R pred meraním obráti a upozorní na zapojenie.
+
+MENU PARAMETER: KTORÉ TRACKY NA ČO A ČO ZNOVU ZMERAŤ (od verzie 0.9.0)
+----------------------------------------------------------------------------------------------------
+  • Menu Parameter (Geometria, Prítlak, Anti-skating, VTA / SRA, Azimut, Záťaž / kábel, Rezonancia
+    ramena, RIAA / zosilnenie, Rýchlosť, Rumble / brum - v poradí ladenia) ukáže, ktoré tracky
+    vybraného testovacieho LP sa na daný parameter hodia. Každý track má rolu: HLAVNÝ (priamo
+    ukazuje parameter), KONTROLNÝ (parameter ho tiež ovplyvní - overte, že ste nič nepokazili),
+    NEPRIAMY a REFERENCIA (porovnávací track, bez ktorého sa hodnota nedá posúdiť - napr. Track 5
+    potrebuje Track 4, Track 8 potrebuje Track 1). Kliknutím na track program prejde na jeho popis v
+    hlavnom okne a pripomenie, z ktorého parametra ste naň prišli. Položka „Popis, väzby a čo znovu
+    zmerať…“ otvorí okno s vysvetlením.
+  • Čo znovu zmerať po úprave: v okne zaškrtnite, čo ste zmenili (aj viac parametrov naraz). Program
+    navrhne len tracky, ktoré treba znovu nahrať, a ku každému uvedie dôvod, a pridá aj KONTROLNÉ
+    tracky pre parametre, ktoré môže zmena ovplyvniť (VTA mení azimut, prítlak mení odozvu a
+    sledovanie…). Uvedie aj približný čas nahrávania oproti celému LP. Rovnaké odporúčanie je pod
+    každým reportom tracku, vo vyhodnotení zmeny a v súhrne strany.
+  • Nahrávka len s niektorými trackami: do poľa „Nahrávka obsahuje len tracky“ (pod tlačidlami
+    Strana A/B) napíšte čísla trackov (napr. 2, 3, 9 alebo 11-12), tlačidlo „Použiť pri analýze“ v
+    okne ho vyplní samo. Je to potrebné, lebo niektoré tracky majú rovnaký obsah (Ortofon 1≡3, 2≡4,
+    5≡7, 6≡8) a Ultimate Analogue Track 1 a 4 sa líšia len úrovňou - bez čísel by ich program pri
+    čiastočnej nahrávke mohol zameniť. História potom uloží výsledky pod správne čísla trackov.
+  • Ortofon - tracking: po prvej analýze program odporučí znovu zmerať len poslednú úroveň, ktorú
+    ihla ešte zvládla, a prvú, ktorú nezvládla (nie všetkých 6 úrovní). Ortofon Test Record nemá
+    IMD, tichú drážku ani nízkofrekvenčný sweep, takže geometria, VTA, rezonancia ramena a rumble sa
+    na ňom priamo nemerajú.
+  • Limit: väzby medzi parametrami a kontrolné tracky sú všeobecná znalosť o gramofónoch, nie dôkaz
+    z vašich meraní. Časy nahrávania sú približné (dĺžka trackov + medzery + spustenie ihly).
+
+HISTÓRIA MERANÍ: POZNÁMKY A TLAČ DO PDF (Nástroje → História meraní…, od verzie 0.9.0)
+----------------------------------------------------------------------------------------------------
+  • Okno ukáže všetky merania vybraného LP (najnovšie prvé) a ich tracky so stavom a hlavnou
+    hodnotou. Poznámku merania (platí pre všetky tracky) alebo jedného tracku môžete dodatočne
+    pridať, zmeniť alebo zmazať (dvojklik, resp. tlačidlá dole). Upravená poznámka je v zozname
+    modrá; pred prvou úpravou sa uloží záloha history.json.bak.
+  • Poznámka nie je len popis: porovnanie meraní a vyhodnotenie zmeny z nej zisťujú, ČO ste menili
+    („VTA +0,5 mm“, „azimut doľava“, „prítlak 1,9 g“, „anti-skating“, „geometria“, „záťaž“).
+    Dodatočne doplnená poznámka sa preto použije pri ďalšom porovnaní.
+  • „Vytlačiť meranie do PDF…“ vytvorí tlačiteľný report merania: poznámky, geometria ramena,
+    prehľad trackov, namerané veličiny a - ak existuje predchádzajúce porovnateľné meranie - zmena
+    oproti nemu s vyhodnotením. PDF je zostavené z údajov uložených v histórii (čísla, stav,
+    poznámka); grafy a dlhé texty sú len v PDF, ktoré vzniklo pri analýze (vedľa nahrávky).
+
+VYLÚČENIE A ZMAZANIE MERANÍ Z HISTÓRIE (od verzie 0.9.3)
+----------------------------------------------------------------------------------------------------
+  • Ak je v histórii meranie, ktoré nechcete mať v porovnaniach (napr. analýza syntetického
+    ideálneho LP, pokazená nahrávka, skúšobné meranie), otvorte Nástroje → História meraní…, vyberte
+    ho a použite tlačidlá v spodnom riadku:
+  • „Vylúčiť meranie z porovnaní“ - VRATNÉ. Meranie ostane v histórii a v okne (sivé, kurzívou, v
+    poznámke „[VYLÚČENÉ …]“), ale nepoužije sa ako predchádzajúce meranie pri porovnaní nového
+    merania, nezobrazí sa vo vývoji nastavení (zoznam, grafy, tabuľky) ani v reporte porovnania
+    meraní a nebude základom pre vyhodnotenie zmeny. Tým istým tlačidlom („Zahrnúť meranie späť“) ho
+    znova zahrniete. Vylúčiť možno aj len vybraný track merania.
+  • „Zmazať meranie…“ / „Zmazať vybraný track…“ - NEVRATNÉ z programu. Pred každým zmazaním sa uloží
+    samostatná záloha celej histórie do priečinka s históriou (history.json.<dátum-čas>.before-
+    deletion.bak, nikdy sa neprepíše; obnovíte ju premenovaním na history.json). Ak sa záloha
+    nepodarí, nič sa nezmaže.
+  • Report vývoja nastavení uvádza, koľko vylúčených záznamov sa nezapočítalo. Vylúčenie
+    neovplyvňuje meranie, ktoré už bolo vytvorené (PDF pri analýze ostáva, ako bolo).
+
+VÝVOJ NASTAVENÍ V ČASE (Nástroje → Vývoj nastavení…, od verzie 0.9.0)
+----------------------------------------------------------------------------------------------------
+  • Report ukáže namerané veličiny v poradí, ako sa merania robili (čas = čas analýzy záznamu):
+    zoznam meraní s číslami, prehľad „prvé → najlepšie → posledné meranie“ s vyhodnotením (zelená
+    lepšie, červená horšie), grafy (každá veličina má vlastný graf s pásmami „v norme“ a „zvýšené“,
+    čísla pri bodoch = poradie merania, ◇ = meranie s poznámkou), graf nastavenia geometrie v čase a
+    tabuľky po trackoch (farba bunky = zmena oproti predchádzajúcemu meraniu).
+  • Strany: ak sú v histórii LP merania len jednej strany, patria do jedného radu aj merania bez
+    uvedenej strany (staršie záznamy, samostatné tracky) - tá istá veličina má jeden graf a jeden
+    riadok (od verzie 0.9.6). Rady sa delia podľa strany len pri aspoň dvoch rôznych stranách (A a
+    B), merania bez strany majú vtedy vlastné rady.
+  • Filtre: LP, rýchlosť otáčania (33⅓ a 45 sa nemiešajú), strana, od-do dátumu. Os x v grafoch:
+    poradie meraní (rovnaké rozostupy - prehľadnejšie pri nepravidelných termínoch; je predvolené)
+    alebo skutočný čas (zhluk meraní v jeden deň je tesne pri sebe). Graf veličiny sa kreslí od
+    dvoch meraní.
+  • Pozor: zmena veličiny medzi dvoma meraniami nemusí pochádzať z vašej úpravy (šum merania, iná
+    nahrávka, teplota, opotrebenie). Ak ste menili viac vecí naraz, z grafu sa príčina nedá priradiť
+    - poznámky pri bodoch vám pomôžu.
+
+ZHRNUTIE „KTORÉ MERANIE BOLO NAJLEPŠIE“ A STĹPEC GEOM. V REPORTE VÝVOJA (od verzie 0.9.5)
+----------------------------------------------------------------------------------------------------
+  • Za zoznamom meraní sú tri zhrnutia (aj v okne Vývoj nastavení): (1) meranie najbližšie k ideálu,
+    keď sú všetky skupiny veličín (azimút, VTA, sledovanie, tóny, rýchlosť, rezonancia, šum LP …)
+    rovnako dôležité; (2) meranie najlepšie vážené podľa dôležitosti - skupiny majú váhy ako v
+    hodnotení zmeny nastavenia (azimút, VTA, geometria, sledovanie 1,0 … šum LP 0,15), takže zmeny
+    menej dôležitých veličín majú menšiu váhu; (3) meranie najlepšie iba podľa nastavenia (od verzie
+    0.9.9). K tomu: skóre všetkých meraní (0-100, 100 = ideál), pokrytie a najlepšie meranie v
+    každej skupine. Všetky tri skóre sú aj ako grafy v čase na začiatku grafov vývoja (zelený krúžok
+    = najlepšie meranie, prázdny bod = totožná kópia alebo neúplné meranie).
+  • Skóre „iba nastavenie“ (od verzie 0.9.9) je vážené skóre len zo skupín, ktoré sa ladia prenoskou
+    a ramenom: azimút, VTA, geometria, sledovanie, tóny, balans a odozva. Vynecháva rýchlosť (motor,
+    remeň), excentricitu a šum LP (stav a uloženie platne), dosadnutie ihly (závisí od ruky pri
+    spúšťaní) a hodnoty z trackov orezaných na 0 dBFS (špička ≥ −0,3 dBFS; orezaný signál dáva
+    nezmyselné čísla, napr. nábeh obdĺžnika). Slúži na rozhodnutie, či zmena nastavenia pomohla -
+    bežné skóre často ovplyvní niečo, čo s nastavením nesúvisí. V tabuľke skóre sa pri takomto
+    meraní uvedie „orezané: track N“.
+  • Strany A a B tej istej nahrávky (rovnaký súbor a čas do 30 minút, rôzne tracky; napr. jeden
+    súbor Test LP od AP so stranami A aj B) sa v skóre počítajú ako jedno meranie a v zozname sú
+    označené „75+76“. Inak by mala každá strana len časť veličín (nízke pokrytie) a nemohla by byť
+    „najlepšia“. V grafoch jednotlivých veličín a v tabuľkách trackov ostávajú merania samostatné.
+  • Ako sa skóre počíta: každá hodnota dostane odchýlku od ideálu (0 = ideál, 1 = hranica „mimo
+    normy“; pri veličinách bez prahov je ideálom najlepšia hodnota v histórii a rozdiely v rámci
+    šumu merania sa nezväčšujú). Veličina, ktorú meranie nemá (nemerali sa všetky tracky), sa
+    nahradí strednou odchýlkou ostatných meraní - meranie teda nevyhrá len tým, že ťažké tracky
+    vynechalo; meranie s pokrytím pod 60 % najlepšie pokrytého nemôže byť „najlepšie“. Úrovne v dBFS
+    závislé od zosilnenia vstupu (šum, subsonika) sa nehodnotia. Skóre je orientačné a porovnáva len
+    merania toho istého LP medzi sebou.
+  • Totožné merania: ak je tá istá nahrávka analyzovaná viackrát (rovnaké hodnoty), report to ohlási
+    a v hodnotení sa skupina počíta ako jedno meranie. Opakované analýzy môžete vylúčiť v okne
+    História meraní - grafy potom nebudú mať ploché úseky.
+  • Stĺpec „Geom. ° | mm | mm“ ukazuje to, čo ste zadali v Nastavení: pootočenie prenosky (°), posun
+    základne ramena (mm) a posun prenosky v headshelli (mm), vždy ako zmenu oproti základu. „-“ =
+    geometria pri meraní nebola zadaná; „+0,00“ = zadaná, bez zmeny. Program geometriu sám nemeria,
+    preto fyzickú úpravu geometrie treba zapísať do Nastavenia (alebo do poznámky merania). Ak sú vo
+    všetkých meraniach samé nuly, report na to upozorní.
+
+OVERENIE RÝCHLOSTI OTÁČANIA - TÓN Z LP, STROBOSKOP, POČÍTANIE OTÁČOK (od verzie 0.8.2)
+----------------------------------------------------------------------------------------------------
+  • „Odchýlka rýchlosti otáčania“ sa počíta z frekvencie referenčného tónu v drážke. Zmena po úprave
+    otáčok je veľmi presná (≈ 0,05 %: rovnaký LP, rovnaké tracky), ale ABSOLÚTNA hodnota je len taká
+    dobrá ako samotný LP: tracky jedného LP sa medzi sebou líšia až o ≈ 0,6 % a dva LP môžu byť
+    posunuté o ≈ 0,3 %. Preto program hodnotí medián z tracks a pri dvoch LP upozorní na rozdiel.
+  • Stroboskopický disk pri LED/žiarovke na sieť 50 Hz je citlivý na pomalý posun značiek (relatívny
+    údaj), no „stojí“ presne pri 33⅓ ot./min len vtedy, keď svetlo kmitá presne 100 Hz a kruh má
+    presne 180 značiek. LED žiarovky a napájače môžu kmitať inak než sieť, preto sa stroboskop a tón
+    z LP môžu rozísť o desatiny percenta aj pri správne fungujúcom gramofóne. Pri rozdiele nad ≈ 0,3
+    % ani jednému nevierte naslepo.
+  • Nezávislé a jednoduché overenie: počet otáčok za čas. Pri 33⅓ ot./min trvá 60 otáčok presne
+    108,0 s (30 otáčok 54,0 s); 1 % rozdielu je 1,1 s. Na tanieri označte radiálnu čiaru, nahrajte
+    video telefónom a čas odčítajte z videa (30 snímok/s ⇒ presnosť ≈ 0,03 s). Rozdiel 0,5 % je
+    počas 60 otáčok ≈ 0,5 s a je spoľahlivo merateľný. Takto sa dá rozhodnúť, ktorému údaju veriť.
+  • Zvuk: odchýlka rýchlosti do ±0,3 % je pri počúvaní nepočuteľná (≈ 5 centov); dôležitejšie je
+    kolísanie (wow/flutter) a excentricita, ktoré program meria osobitne.
+
+RÝCHLOSŤ ANALÝZY - PARALELNÉ SPRACOVANIE (od verzie 0.6.1)
+----------------------------------------------------------------------------------------------------
+  • Analýza celej strany (alebo oboch strán) využíva všetky jadrá procesora: každý track sa počíta v
+    samostatnom pracovnom procese a po dokončení sa výsledky aj strany reportu poskladajú v pôvodnom
+    poradí. Report, čísla aj história meraní sú rovnaké ako pri výpočte v jednom procese - mení sa
+    len čas. Paralelne sa počíta aj hľadanie trackov v nahrávke (bloky súboru) a kreslenie grafov.
+    Pracovné procesy bežia s nižšou prioritou, takže okno aplikácie zostáva plynulé, a po dokončení
+    analýzy sa zavrú.
+  • Počet procesov: v okne „Paralelná analýza - počet procesov“ (Auto, 1, 2, 3, 4, 6, 8), v
+    príkazovom riadku voľbou --workers N alebo premennou prostredia VSA_WORKERS. Auto = počet jadier
+    (najviac 8), no zníži sa podľa pamäte: jeden proces pri 120 s stereo tracku v 24 bit / 192 kHz
+    potrebuje ≈ 1,4 GB a všetky procesy naraz smú zabrať najviac ≈ 55 % RAM. Ak počítač pri analýze
+    pomaly reaguje alebo sa zaplní pamäť, zvoľte nižší počet (2-3), prípadne 1 = všetko v jednom
+    procese ako dovtedy.
+  • Zrýchlenie závisí od počtu jadier a dĺžky nahrávky: zhruba lineárne pre tracky (AP strana ≈ 10
+    min zvuku v 24/192), pevná réžia ≈ 2-5 s (spustenie procesov, skladanie PDF) sa nemení. Pri
+    analýze jedného tracku zo súboru sa nič paralelne nepočíta.
+  • Ak sa pracovné procesy nepodarí spustiť (napr. obmedzenia systému) alebo nejaký náhle zanikne,
+    program zvyšné tracky dopočíta v hlavnom procese - analýza sa nezastaví, len je pomalšia.
+    Zatvorenie okna počas analýzy procesy okamžite ukončí.
+
+IDEÁLNY TEST LP - REFERENČNÁ NAHRÁVKA (Nástroje → Vygenerovať ideálny Test LP…)
+----------------------------------------------------------------------------------------------------
+  • Vygeneruje súbor FLAC, v ktorom je testovací LP „nahraný“ dokonale: ako by mali vyzerať priebehy
+    a spektrogramy pri ideálnom gramofóne, prenoske a predzosilňovači. Hodí sa na porovnanie s
+    vlastnou nahrávkou (napr. v Audacity vedľa seba) a na ukážku, ako vyzerá report, keď je všetko v
+    poriadku.
+  • Pre každý LP vznikne JEDEN súbor: Analogue Productions - obe strany (A aj B za sebou, 16
+    trackov, ≈ 19,6 min), Ortofon - len strana A (15 trackov, ≈ 9,5 min; strana B je jej kópia).
+    Predvolené nastavenie je 24 bit / 192 kHz; v dialógu možno zvoliť vzorkovaciu frekvenciu 44,1 -
+    192 kHz a rozlíšenie 16 alebo 24 bit. Pri 24/192 má AP ≈ 200 MB a Ortofon ≈ 80 MB, generovanie
+    trvá desiatky sekúnd. Pri nižšej vzorkovacej frekvencii sa sweepy Ortofon (do 50 kHz) zastavia
+    pri ≈ 0,46 × vzorkovacia frekvencia (vyššie frekvencie sa do súboru nedajú uložiť).
+  • Signály sú čisté: bez skreslenia, presluchu, kolísania rýchlosti, brumu a rezonancií. Menovitá
+    rýchlosť 33⅓ ot./min. Referenčná úroveň: tón 1 kHz pri 5 cm/s RMS (Ortofon) = AP „0 VU“ (7 cm/s
+    špička) = −21 dBFS RMS na aktívny kanál (podľa vašich nahrávok cez PS Audio Stellar Phono). AP
+    tracky „−20 dBu“ sú o 24 dB nižšie (0 VU = +4 dBu). Sweepy AP sú rezané s predkorekciou RIAA
+    (schodovité, krok ≈ 12 %, 6 s na začiatku) - v nahrávke sú ploché. Sweepy Ortofon sú rezané s
+    konštantnou rýchlosťou, takže po prehratí cez RIAA klesajú o 6 dB/oktávu (−19,6 dB pri 20 kHz).
+    Úrovne tracking tracku (315 Hz, 50-100 µm) sa počítajú z rýchlosti výchylky 2π·f·x cez RIAA (50
+    µm ≈ 0,32 FS, 100 µm ≈ 0,64 FS). Štvorec Ortofon 2,7 ms, 3:7 má nulovú strednú hodnotu a hrany
+    obmedzené na ≈ 50 kHz. Ružový šum AP je 1/f v pásme 20 Hz - 20 kHz (−36 dBFS RMS), vertikálny je
+    v protifáze. Ticho a medzery sú digitálne ticho s ditherom (TPDF) na úrovni 1 LSB.
+  • Rozloženie, dĺžky trackov a medzery vychádzajú z reálnych nahrávok (±1 s; napr. AP Track 1 = 120
+    s, Track 9 = 120 s, Track 10 = 60 s, Ortofon tóny 60 s, tracking 12 s). Medzi stranami AP je 15
+    s ticha (výbeh, otočenie, nájazd). K FLAC sa uloží aj textový súbor značiek trackov (Audacity:
+    Súbor → Importovať → Značky; dá sa vypnúť).
+  • Skutočný LP nie je ideálny - lisovanie má vlastné odchýlky (napr. AP Track 6 má pri 17,9 kHz
+    prepad a pri 20 kHz skok už v rezaní), takže ani dokonalá aparatúra nedá presne tieto priebehy.
+    Ideálny súbor je referencia pre tvar a pomery úrovní, nie meradlo kvality LP.
+  • Súbor možno analyzovať aj v tejto aplikácii (Analyzovať celú stranu): všetky tracky sa nájdu a
+    všetko vyjde v poriadku (odchýlky 0 dB, presluch na úrovni numerického šumu).
+  • Príkazový riadok:  python3 -m vsa synth ap|ortofon|all --out PRIEČINOK [--rate 192000] [--bits
+    24] [--ref-dbfs -21] [--no-labels]
+
+NAHRÁVACÍ MODUL A LIVE ANALÝZA (Nástroje → Nahrávací modul a live analýza…, od verzie 0.10.0)
+----------------------------------------------------------------------------------------------------
+  • Priamo v aplikácii môžete nahrávať z ADC (zvukové rozhranie / USB ADC / zvuková karta) a už
+    počas nahrávania sledovať úroveň, priebeh, spektrogram a vyhodnotenie zvoleného tracku.
+    Potrebuje knižnicu „sounddevice“ (súčasť requirements.txt; macOS a Windows majú PortAudio v
+    balíku, Linux: sudo apt install libportaudio2). macOS pri prvom nahrávaní vypýta povolenie na
+    mikrofón pre Terminál/Python - povoľte ho. Bez hardvéru sa dá modul vyskúšať so simulovaným ADC
+    (začiarknutie vpravo dole): „prehráva“ ideálny Test LP vrátane šumu reťazca, brumu a dosadnutia
+    ihly.
+  • ADC: zoznam nájdených vstupných zariadení, program si zapamätá naposledy zvolené. Kým modul
+    nenahráva (ani nemá zapnutý náhľad úrovní), prehľadáva zariadenia každú sekundu (nastaviteľné:
+    recorder.json, kľúč rescan_s); keď sa naposledy zvolené ADC objaví, jeho rámik, text „ADC
+    pripravený“ a položka v zozname sa rozsvietia nazeleno (na macOS má natívny zoznam len značku ●,
+    rámik a text sú zelené). Počas náhľadu/nahrávania sa zoznam neobnovuje - PortAudio to pri
+    otvorenom prúde nedovolí. Ak ADC počas nahrávania zmizne, nahrávka sa uloží a modul vás
+    upozorní.
+  • Kanály, vzorkovacia frekvencia a bitová hĺbka: ponúkajú sa len kombinácie, ktoré ADC hlási ako
+    podporované (16 / 24 / 32-bit celé číslo / 32-bit float; 44,1 až 384 kHz). Voľba sa pamätá.
+    Zápis ide v zvolenej hĺbke bez prevodu; FLAC je 16 alebo 24 bit (32-bit sa uloží ako 24).
+  • Merače úrovne L a R: RMS (≈ 300 ms, ako VU) v dBFS, podržaná špička, maximum od začiatku,
+    rozdiel kanálov L − R v dB (RMS aj špičky) a indikácia preťaženia (klik na merač vynuluje).
+    Referenčný tón testovacieho LP má vychádzať okolo −21 dBFS RMS; špičky nad −3 dBFS sú v červenom
+    pásme.
+  • Zosilnenie: hardvérové zosilnenie ADC sa cez PortAudio nedá nastaviť (nastavte ho na zariadení).
+    Slidery v okne nastavujú DIGITÁLNE hlavné zosilnenie (±24 dB) a vyváženie kanálov L/R (±12 dB),
+    ktoré sa použijú pred meračmi, analýzou aj zápisom. Pri 0 dB sa vzorky nemenia ani o bit; po
+    zosilnení sa zaokrúhľujú na bitovú hĺbku súboru. Dvojklik na slider = 0 dB.
+  • Live analýza: vyberte platňu a track (alebo „Len nahrávať“). Každé ≈ 2 s sa spustí rovnaký
+    analyzér ako pri analýze súboru na posledných najviac 30 s tracku (od jeho začiatku). Začiatok
+    tracku program nájde sám (súvislý signál ≥ 1,5 s po tichu); ak sa mýli, stlačte „Track začal
+    teraz“. Niektoré analýzy potrebujú dlhší signál (IMD ≥ 5 s, ostatné ≈ 2 s); dosadnutie ihly sa
+    vyhodnotí až po doznení. V tabuľke sú všetky veličiny, ktoré sa z tracku dajú určiť: ▶ označuje
+    to, na čo je track určený (zvýraznené farbou; primárna veličina tracku je prvá), ★ to, čo
+    rozhoduje o zvuku; farba textu je norma / zvýšené / mimo normy. Pod tabuľkou sú zistenia. Pri
+    dlhých trackoch (120 s) je to priebežný odhad z posledných 30 s; úplné vyhodnotenie celého
+    tracku (história, PDF) spustíte po nahrávaní tlačidlom „Analyzovať v hlavnom okne“.
+  • Poloha ihly: z času od začiatku tracku a tabuľky polomerov z fotografií (pozri „Poloha tracku na
+    platni“) sa odhadne polomer drážky. Zobrazí sa ako značka na krivke tangenciálnej chyby VAŠEHO
+    nastavenia (plná čiara; čiarkovaná je východisková geometria, krúžky sú nulové body; krivka sa
+    kreslí, keď je v Nastavení zadaná efektívna dĺžka ramena) a v pohľade zhora na platňu (s
+    ramenom, ak je geometria známa). Je to orientačný odhad: dĺžky trackov sú nominálne a neistota
+    polomeru je ±1,5 mm; pri 45 ot./min sa čas prepočíta.
+  • Pohľady (zapínajú sa vpravo hore): dva priebehy s nezávislým rozsahom (celá nahrávka, posledných
+    120 / 30 / 10 / 5 / 1 s, osciloskop 200 / 50 / 10 ms so spúšťaním na nulový prechod),
+    spektrogram po pásmach 0-200 Hz, 20 Hz-20 kHz (logaritmická os) a 10-50 kHz (vyžaduje aspoň 88,2
+    kHz) s výberom kanála (L + R, L, R, L − R = vertikálna zložka), rozsahu času a farebnej škály, a
+    živé spektrum FFT (okno 4 096 - 262 144 vzoriek, priemer + podržané špičky). Všetky pásma
+    spektrogramu sa počítajú súčasne po celú nahrávku, takže medzi nimi možno prepínať aj spätne.
+  • Šum: šum nahrávacieho reťazca sa meria zo ticha PRED dosadnutím ihly (ihla vo vzduchu), šum
+    drážky z najtichšieho 2 s úseku po dosadnutí (typicky medzera medzi trackmi); pri každom je
+    celkový šum 20 Hz-20 kHz, A-vážený šum bez brumu a najsilnejší brum siete. Začnite preto
+    nahrávať s ihlou vo vzduchu a ihlu položte až potom; ak nahrávanie začne s ihlou v drážke, šum
+    reťazca sa nedá zmerať (modul to povie).
+  • Nahrávanie: Record spustí nahrávanie (a live analýzu), Pause ho pozastaví (merače bežia ďalej,
+    zápis stojí), STOP ho ukončí. Náhľad úrovní otvorí ADC bez zápisu, aby ste nastavili úroveň.
+    Súbor sa píše priebežne (aj pri páde programu zostane použiteľný) do zvoleného priečinka ako
+    <lp>_track<č>_<dátum>.wav (alebo .flac) a vedľa neho ide <súbor>.vsa.json so zhrnutím (ADC,
+    parametre, zosilnenie, čas dosadnutia a začiatku signálu, šum, výpadky). Bez začiarknutia
+    „Ukladať do súboru“ prebehne len live analýza.
+  • Strih po nahrávaní: nahrávka sa zobrazí ako jediný „track“. Myšou označte úsek (ťahaním; Shift =
+    posun okraja; presné časy v políčkach), koliesko približuje. „Označiť úvod“ / „Označiť dohru“
+    vyberie úsek pred začiatkom / za koncom signálu; okno pri otočení LP z A na B označte myšou.
+    „Uložiť označené“ zapíše výber do nového súboru, „Vystrihnúť označené“ ho odstráni z nahrávky
+    (nedeštruktívne, viac strihov, Späť), „Uložiť nahrávku“ zapíše upravenú nahrávku do nového
+    WAV/FLAC; pôvodný súbor sa nemení. „Analyzovať v hlavnom okne“ pošle (po strihu uloženú)
+    nahrávku na analýzu zvoleného tracku (história + PDF).
+  • Limity: skutočné ADC sa musia vyskúšať na vašom zariadení (modul je overený so simulovaným ADC a
+    náhradným rozhraním sounddevice); digitálne zosilnenie nenahrádza správne nastavenie hardvéru
+    (preťaženie ADC sa tým neodstráni); pri vysokých vzorkovacích frekvenciách a mnohých pohľadoch
+    naraz môže byť okno na pomalšom počítači menej plynulé - vypnite nepotrebné pohľady, nahrávanie
+    to neovplyvní.
+
+DALŠIE POSTUPY NA URČENIE ZDROJA PROBLÉMU
+----------------------------------------------------------------------------------------------------
+  • Rýchlosť: ak je len jeden track mimo normy a ostatné sú v poriadku, ide o lisovanie LP, nie o
+    gramofón - preto program posudzuje rýchlosť mediánom cez tracky.
+  • Rovnaká chyba v oboch kanáloch vs. len v jednom: spoločná = mechanika/LP; len jeden kanál =
+    prenoska, kábel, kontakty, predzosilňovač. Výmena kanálov (prehodenie L/R káblov pri nahrávaní)
+    ukáže, či chyba 'ostala' pri kanáli (elektronika) alebo 'prešla' s prenoskou/LP.
+  • Rovnaká chyba pri zopakovaní toho istého tracku: opakovateľné = nastavenie; náhodné = prach,
+    statika, nestabilný prítlak.
+  • Hum (50/100 Hz): zmena polohy fonopredzosilňovača, kábla alebo napájania ukáže zdroj; ak hum
+    rastie, keď je prenoska nad motorom, ide o magnetický rozptyl motora, nie o LP.
+  • Chyba prítomná len na jednej strane LP: poškodenie alebo lisovanie LP; na oboch stranách
+    rovnako: gramofón/prenoska.
+  • Pre ďalšie rozlíšenie použite druhý (iný) testovací LP alebo iný dobre známy LP - chyba, ktorá
+    ostane, nie je v LP.
+
+OKRAJE TRACKOV A DOZVUK
+----------------------------------------------------------------------------------------------------
+  • Tónové tracky (1 kHz, 10 kHz, 100 Hz, 3150 Hz, vertikálny signál) sa vyhodnocujú len v úseku,
+    kde je tón naozaj prítomný (obálka v úzkom pásme okolo tónu nad −6 dB od mediánu), bez 0,3 s na
+    okrajoch. Praskavý nájazd a výjazd drážky tak nevytvárajú výkyvy v grafe okamžitej rýchlosti.
+  • Anti-skating: v grafoch sa nekreslí úvodný nábeh (prvých 0,5 s) ani dobeh po konci tracku, kde
+    úroveň padne na šum a THD+N by vyskočilo na 100 %.
+  • Tichá drážka: po predchádzajúcom tracku (najmä po sweepe na 10 Hz) rameno a prenoska niekoľko
+    sekúnd dozváňajú. Táto úvodná časť sa z merania rumble a počtu úderov vynechá (v reporte je
+    poznámka, koľko sekúnd).
+
+OZNAČENIE 'EXTRA'
+----------------------------------------------------------------------------------------------------
+Aplikácia pri niektorých trackoch robí aj analýzy, ktoré NIE SÚ v pôvodných pokynoch k LP. Sú vždy
+označené slovom EXTRA (v popise tracku v aplikácii, v tomto texte aj v reporte v časti 'Analýzy
+navyše oproti pôvodným pokynom k LP').
+
+SPUSTENIE A INŠTALÁCIA (macOS, Linux a Windows)
+----------------------------------------------------------------------------------------------------
+  1. Nainštalujte Python 3.10 alebo novší (python.org; obsahuje Tk pre grafické rozhranie). Windows:
+  v inštalátore zapnite „Add python.exe to PATH“ a nechajte zapnuté „tcl/tk and IDLE“. Linux
+  (Debian/Ubuntu): sudo apt install python3 python3-venv python3-pip python3-tk.
+  2. Knižnice (od verzie 0.9.10 skriptom): macOS a Linux ./install.sh, Windows install.bat
+  (dvojklik). Skript skontroluje numpy, scipy, matplotlib, soundfile a pypdf z requirements.txt; ak
+  niečo chýba alebo je staré, doinštaluje to do priečinka .venv v priečinku aplikácie (systémový
+  Python sa nemení, potrebný je internet). Ak je všetko nainštalované, nerobí nič.
+  3. Spustenie: macOS a Linux ./run.sh (alebo dvojklikom na run_mac.command), Windows run.bat
+  (dvojklik). Ak chýbajú knižnice, skript si najprv sám zavolá inštaláciu. Použije sa .venv, ak
+  existuje, inak systémový Python. Parametre sa odovzdajú programu, napr. ./run.sh list alebo
+  run.bat side --lp ap --sides AB oba.wav (relatívne cesty k súborom platia od miesta, odkiaľ skript
+  spúšťate). Konkrétny Python na macOS/Linuxe: PYTHON=/usr/bin/python3.12 ./run.sh. Ak macOS
+  zablokuje dvojklik na run_mac.command, spustite ./run.sh z Terminálu.
+  4. Ručne bez skriptov:  python3 -m pip install -r requirements.txt  a potom  python3 -m vsa   (na
+  Windowse py namiesto python3).
+  5. Bez grafiky (jeden track priamo do PDF):  python3 -m vsa analyze --lp ap --track 10 subor.wav
+  --out report.pdf   (alebo ./run.sh analyze …)
+  6. Bez grafiky (celá strana):  python3 -m vsa side --lp ap --sides A strana_A.flac   alebo
+  --sides AB oba.wav   alebo   --sides AB a.wav b.wav
+  7. Zoznam trackov:  python3 -m vsa list
+  FLAC: potrebná je knižnica soundfile (je v requirements.txt; na Linuxe prípadne apt install
+  libsndfile1). Opätovný prepočet len zmenených trackov používa pypdf (tiež v requirements.txt).
+
+JAZYK PROGRAMU A REPORTOV (od verzie 0.11.0)
+----------------------------------------------------------------------------------------------------
+  Program aj všetky PDF reporty (vrátane textov zistení, odporúčaní a zhrnutia) sú v 14 jazykoch:
+  slovenčina, angličtina, nemčina, španielčina, maďarčina, poľština, ukrajinčina, francúzština,
+  taliančina, japončina, čínština (zjednodušená), chorvátčina, slovinčina a bulharčina. Predvolený
+  jazyk pre nového používateľa je angličtina. Jazyk sa mení v pravom hornom rohu hlavného okna
+  (vlajka a názov jazyka vedľa nápisu „Jazyk:“); po potvrdení program uloží voľbu a sám sa znova
+  spustí. Report vzniká v jazyku, ktorý je zvolený v čase jeho vytvorenia; história meraní sa ukladá
+  jazykovo neutrálne, takže staršie merania sa zobrazia aj vytlačia v práve zvolenom jazyku.
+
+  Pre japončinu a čínštinu sú do programu zabalené písma „VSA Sans JP“ a „VSA Sans SC“ (výrez z Noto
+  Sans CJK, licencia SIL OFL 1.1, text licencie je v priečinku vsa/assets/fonts/), takže PDF sa
+  zobrazí správne aj na počítači bez japonských a čínskych písiem. Text tohto pomocníka je preložený
+  len do angličtiny a slovenčiny (v ostatných jazykoch sa zobrazí anglicky); príkazový riadok
+  (python3 -m vsa …) je len po anglicky. Jazyk možno nastaviť aj premennou prostredia VSA_LANG
+  (napr. VSA_LANG=de) alebo súborom lang.json v priečinku ~/.vinyl-setup-analyzer/.
+
+AKO NAHRÁVAŤ TESTOVACIE TRACKY
+----------------------------------------------------------------------------------------------------
+  • Najjednoduchšie: nahrajte celú stranu LP naraz do jedného WAV/FLAC (stereo, 16 alebo 24 bit,
+    44,1 až 384 kHz) a nechajte ju analyzovať ako stranu. Alebo uložte každý track do samostatného
+    súboru; pred a za signálom nechajte 1-2 s tichej drážky, program si úsek so signálom nájde sám.
+  • Nahrávku nezačínajte príliš skoro pred dosadnutím ihly a nenechávajte v nej dlhé úseky mimo LP
+    (hlučné ticho); nastavenie úrovne vstupu nemeňte počas nahrávania.
+  • Úroveň: špičky odporúčame okolo −12 až −6 dBFS. Klipovanie (plná stupnica) znehodnotí meranie
+    skreslenia; príliš tichý signál zhorší odstup od šumu.
+  • Zosilnenie NEMEŇTE medzi súbormi, ktoré sa porovnávajú navzájom (Track 4 ↔ 5, Track 1 ↔ 8, páry
+    L/R). Aplikácia vás pri nich vyzve na doplnkový súbor.
+  • Nahrávajte cez phono predzosilňovač s RIAA korekciou (v pokynoch oboch LP sa s tým počíta).
+  • Sweepy nad 20 kHz (Ortofon track 1-4 siaha do 50 kHz) vyžadujú vzorkovanie aspoň 96 kHz (lepšie
+    192 kHz). Obdĺžnik (Ortofon 15) tiež odporúčame 96 kHz alebo viac.
+  • Pre meranie rýchlosti a kolísania (wow & flutter) nahrajte aspoň 10-20 s (niekoľko otáčok LP).
+
+ODPORÚČANÝ POSTUP NASTAVENIA (iteratívne - nastavenia sa navzájom ovplyvňujú)
+----------------------------------------------------------------------------------------------------
+  • Rýchlosť a kolísanie: Ultimate Analogue Track 10.
+  • Vyváženie a fáza: Ultimate Analogue Track 1 (potom Track 4 + 5 pre výšky, Track 8 pre basy).
+  • Azimut: Ultimate Analogue Track 2 + 3 (alebo Ortofon 5 + 6).
+  • VTA/SRA: Ultimate Analogue Track 9 - skúšajte výšku ramena po malých krokoch a porovnávajte IMD
+    (aplikácia porovnáva s predchádzajúcim meraním).
+  • Prítlak a anti-skating: Ultimate Analogue Track 11 a Ortofon tracky 9-14.
+  • Rezonancia rameno/prenoska: Ultimate Analogue Track 7 a 15 (zadajte hmotnosť a poddajnosť v
+    Nastavení).
+  • Záťaž prenosky a odozva výšok: Ultimate Analogue Track 5/6, Ortofon 1-4 a 15.
+  • Izolácia a šum: Ultimate Analogue Track 16.
+  • Po každej zmene zopakujte príslušný track. Do poľa 'Poznámka k meraniu' zapíšte, čo ste zmenili
+    (napr. 'VTA +0,5 mm', 'anti-skate 1,2').
+
+ČO PROGRAM POTREBUJE O VAŠOM GRAMOFÓNE (menu Nastavenie)
+----------------------------------------------------------------------------------------------------
+  • Rýchlosť (33⅓ / 45; pri 45 sa nahrávka vyhodnotí ako pri 33⅓ - pozri vyššie) a sieťová
+    frekvencia (50 Hz v Európe) - na rozpoznanie rýchlosti a brumu.
+  • Typ prenosky (MM / MI / MC) - odporúčania pre záťaž výšok sa líšia podľa typu.
+  • Efektívna hmotnosť ramena, hmotnosť prenosky, hmotnosť skrutiek/headshellu a poddajnosť prenosky
+    (v 10⁻⁶ cm/dyn = µm/mN, pri 10 alebo 100 Hz) - z nich sa vypočíta očakávaná rezonancia
+    rameno/prenoska a porovná sa s meraním (Ultimate Analogue Track 7 a 15).
+  • Odporúčaný a nastavený prítlak (VTF) a udávaná schopnosť prenosky sledovať drážku @315 Hz (µm) -
+    na vyhodnotenie trackingu.
+  • Záťaž (kΩ / pF), názov ramena a prenosky a efektívna dĺžka ramena - zatiaľ sa len zapisujú do
+    reportu (žiadna z implementovaných analýz ich nevyžaduje; geometriu ramena tieto LP nemerajú).
+  • Podložka taniera (názov, hrúbka v mm), puk/svorka (názov, hmotnosť v g) a podstavec pod
+    gramofónom (názov) - od verzie 0.10.1. Zapisujú sa do reportov a do histórie meraní, takže pri
+    porovnaní meraní vidno, s akou podložkou či podstavcom sa merali. 3D simulácia (sim3d) ich
+    prečíta zo setup.json: hrúbka podložky určuje, o koľko je rameno voči platni vyššie alebo nižšie
+    než pri originálnej podložke; puk a podstavec nakreslí. Do analýz zvuku zatiaľ nevstupujú
+    (tlmenie vibrácií a vplyv puku na zvlnenú platňu bude neskôr).
+
+ANALOGUE PRODUCTIONS - ULTIMATE ANALOGUE TEST LP
+====================================================================================================
+
+Track 0 (začiatok každej strany) - Dosadnutie ihly (na začiatku strany)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Nie je v pokynoch LP. Okamih, keď prenoska dosadne na platňu, rozkmitá rameno s
+  prenoskou; z doznievania sa dá určiť rezonancia (f₀) a jej tlmenie (Q).
+  Čo vyhodnocujeme: Rezonancia ramena s prenoskou (f₀, Q), doznievanie, špička a RMS úderu v L a R
+  (rozdiel v dB), pomer bočného a vertikálneho pohybu, odskoky ihly; ak je pred úderom aspoň 1,5 s
+  ticha: brum siete (úroveň v dBFS), šum bez brumu a A-vážený šum reťazca, spektrum ticha.
+  EXTRA (nie je v pokynoch LP):
+      - Rezonancia rameno + prenoska z doznievania (f₀, Q)
+      - Rozdiel špičky a RMS úderu medzi kanálmi
+      - Odskoky pri dosadnutí
+      - Brum a šum reťazca z ticha pred dosadnutím
+
+Track 1 (strana 1) - 1 kHz referenčný tón, 7 cm/s, mono (lateral)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Základná referencia pre všetky ostatné merania. Slúži na vyváženie kanálov (balance)
+  a na kontrolu, že L a R signál sú presne vo fáze (podľa pokynov aj kontrola ofsetového uhla
+  prenosky na osciloskope).
+  Čo vyhodnocujeme: Úroveň a vyváženie L/R, fázový rozdiel L-R, frekvencia tónu, THD a THD+N,
+  kontrola klipovania a úrovne záznamu.
+  EXTRA (nie je v pokynoch LP):
+      - Rýchlosť otáčania z frekvencie tónu
+      - THD / THD+N
+
+Track 2 (strana 1) - 1 kHz - len ľavý kanál (azimut)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Azimut: pri hraní len ľavého kanála sa meria výstup pravého kanála (presluch).
+  Prenosku sa otáča okolo jej pozdĺžnej osi, kým nie sú presluchy z Tracku 2 a Tracku 3 rovnaké
+  alebo veľmi blízke.
+  Čo vyhodnocujeme: Presluch L→R, úroveň, THD. Ak načítate aj Track 3, vypočíta sa rozdiel
+  presluchov a odhad azimutovej chyby.
+  Doplnkový súbor: Track 3 (len pravý kanál) - pre výpočet azimutu (voliteľný)
+  EXTRA (nie je v pokynoch LP):
+      - Odhad azimutového uhla z fázy presluchov
+      - Rýchlosť otáčania z frekvencie tónu
+
+Track 3 (strana 1) - 1 kHz - len pravý kanál (azimut)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Azimut: pri hraní len pravého kanála sa meria výstup ľavého kanála (presluch).
+  Čo vyhodnocujeme: Presluch R→L, úroveň, THD. Ak načítate aj Track 2, vypočíta sa rozdiel
+  presluchov a odhad azimutovej chyby.
+  Doplnkový súbor: Track 2 (len ľavý kanál) - pre výpočet azimutu (voliteľný)
+  EXTRA (nie je v pokynoch LP):
+      - Odhad azimutového uhla z fázy presluchov
+      - Rýchlosť otáčania z frekvencie tónu
+
+Track 4 (strana 1) - 1 kHz, −20 dB (referencia pre HF test)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Referenčná úroveň pre vysokofrekvenčný test (Track 5).
+  Čo vyhodnocujeme: Úroveň a vyváženie L/R, THD+N. Slúži ako referencia pre Track 5.
+  EXTRA (nie je v pokynoch LP):
+      - Fázový rozdiel L-R
+      - Rýchlosť otáčania
+
+Track 5 (strana 1) - 10 kHz, −20 dB (nastavenie HF)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Kalibrácia RIAA korekcie na vysokých frekvenciách: úroveň 10 kHz má byť rovnaká ako
+  úroveň 1 kHz z Tracku 4. Po nastavení má AC milivoltmeter ukazovať rovnakú hodnotu.
+  Čo vyhodnocujeme: Rozdiel úrovne 10 kHz oproti 1 kHz (Track 4) pre každý kanál. Potrebný je
+  referenčný súbor z Tracku 4 (rovnaké zosilnenie).
+  Doplnkový súbor: Track 4 (1 kHz, −20 dB) - referencia, nahraná s rovnakým zosilnením (potrebný)
+  EXTRA (nie je v pokynoch LP):
+      - Odporúčania pre záťaž prenosky podľa typu (MM/MC)
+
+Track 6 (strana 1) - Sweep 1 → 20 kHz, −20 dB, mono
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Frekvenčná charakteristika v oblasti výšok. Úroveň má zostať konštantná v celom
+  rozsahu; vplyv majú kapacita kábla, záťaž prenosky, prítlak a opotrebovanie.
+  Čo vyhodnocujeme: Krivka odozvy pre L a R voči 1 kHz, odchýlky, −3 dB body, rezonančné vrcholy,
+  balans L/R v závislosti od frekvencie, tvar sweepu.
+  EXTRA (nie je v pokynoch LP):
+      - Balans L/R v závislosti od frekvencie
+      - Odporúčania pre záťaž prenosky
+
+Track 7 (strana 1) - Sweep 1 kHz → 20 Hz, 0 VU, mono
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Nastavenie/kontrola nízkofrekvenčnej korekcie RIAA. Výstup má byť v celom rozsahu
+  rovnaký. (Pozn.: v zozname trackov pôvodného textu je uvedené '1 kHz-20 kHz', popis trackov však
+  hovorí o zostupe na 20 Hz; aplikácia smer sweepu zisťuje automaticky.)
+  Čo vyhodnocujeme: Krivka odozvy v basoch, −3 dB bod, rezonančný vrchol rameno/prenoska (ak je
+  viditeľný), balans L/R.
+  EXTRA (nie je v pokynoch LP):
+      - Porovnanie rezonancie s vypočítanou z hmotnosti ramena a poddajnosti prenosky
+
+Track 8 (strana 1) - 100 Hz referenčný tón, 0 VU
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Nastavenie LF korekcie RIAA: úroveň 100 Hz sa porovná s referenciou z Tracku 1.
+  Čo vyhodnocujeme: Rozdiel úrovne 100 Hz oproti 1 kHz (Track 1) pre každý kanál. Potrebný je
+  referenčný súbor z Tracku 1 (rovnaké zosilnenie).
+  Doplnkový súbor: Track 1 (1 kHz, 7 cm/s) - referencia, nahraná s rovnakým zosilnením (potrebný)
+  EXTRA (nie je v pokynoch LP):
+      - Brumové zložky (mains) v okolí tónu
+
+Track 9 (strana 1) - VTA - IMD test 60 Hz + 4 kHz (4:1)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Nastavenie VTA/SRA: výškou ramena sa hľadá minimum intermodulačného skreslenia (IEC
+  IMD).
+  Čo vyhodnocujeme: IMD pre L, R, mono súčet a rozdiel (vertikálna zložka), úrovne postranných
+  pásiem, porovnanie s predchádzajúcim meraním.
+  EXTRA (nie je v pokynoch LP):
+      - Vertikálna (L−R) zložka lateral signálu
+      - Porovnanie s históriou meraní
+
+Track 10 (strana 1) - Wow & flutter, 3150 Hz
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Rýchlosť otáčania (frekvenčný čítač má ukazovať presne 3150 Hz pri 33⅓ ot./min, 4253
+  Hz pri 45) a kolísanie rýchlosti.
+  Čo vyhodnocujeme: Stredná rýchlosť, drift, wow (0,5-6 Hz) a flutter (6-200 Hz), nevážené RMS,
+  približné vážené WRMS, špičky, spektrum kolísania.
+  EXTRA (nie je v pokynoch LP):
+      - Spektrum kolísania s rozpoznaním otáčkových harmonických (excentricita, vyosenie LP)
+
+Track 11 (strana 2 (č. 1)) - Anti-skating: 315 Hz, nárast amplitúdy do +12 dB
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Anti-skating: signál má zostať čistý v oboch kanáloch až do najvyššej úrovne. Ľavý
+  kanál je na vnútornej a pravý na vonkajšej stene drážky. Skreslenie má nastúpiť v oboch kanáloch
+  rovnako.
+  Čo vyhodnocujeme: Skreslenie THD+N v závislosti od úrovne pre L a R, úroveň nástupu deformácie,
+  rozdiel medzi kanálmi, odporúčanie zmeny anti-skatingu.
+  EXTRA (nie je v pokynoch LP):
+      - Odporúčanie smeru zmeny anti-skatingu
+      - Porovnanie s históriou meraní
+
+Track 12 (strana 2 (č. 2)) - Ružový šum - lateral
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Určený na odmagnetizovanie prenosky a rozhýbanie zavesenia (5-10× po každých ~300
+  hodinách hrania). Nie je to merací track.
+  Čo vyhodnocujeme: (Všetko je EXTRA) 1/3-oktávové spektrum L/R, vyváženie, korelácia L/R, podiel
+  vertikálnej zložky.
+  EXTRA (nie je v pokynoch LP):
+      - Celá analýza je navyše - track je pôvodne určený na odmagnetizovanie
+
+Track 13 (strana 2 (č. 3)) - Ružový šum - vertical
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Určený na odmagnetizovanie prenosky a rozhýbanie zavesenia. Nie je to merací track.
+  Čo vyhodnocujeme: (Všetko je EXTRA) 1/3-oktávové spektrum L/R, vyváženie, korelácia L/R (má byť
+  záporná), podiel lateral zložky.
+  EXTRA (nie je v pokynoch LP):
+      - Celá analýza je navyše - track je pôvodne určený na odmagnetizovanie
+
+Track 14 (strana 2 (č. 4)) - 1 kHz vertikálny signál (protifáza)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Signál v protifáze sa pri sčítaní do mono má vyrušiť na nulu. Zvyšok je skreslenie,
+  nevyváženie kanálov alebo fázová anomália. Môže slúžiť ako druhé potvrdenie nastavenia anti-
+  skatingu.
+  Čo vyhodnocujeme: Hĺbka potlačenia súčtu L+R voči rozdielu L−R, nevyváženie kanálov, odchýlka fázy
+  od 180°, THD.
+  EXTRA (nie je v pokynoch LP):
+      - Rozklad zvyšku na amplitúdovú a fázovú chybu
+      - Rýchlosť otáčania
+
+Track 15 (strana 2 (č. 5)) - Sweep 1 kHz → 10 Hz, −20 dB, vertikálny
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Rezonančné anomálie v rozhraní rameno/prenoska sa prejavia ako vrcholy a prepady
+  amplitúdy pri zostupe frekvencie. (Pozn.: zoznam trackov v pôvodnom texte uvádza '1-10 kHz', popis
+  hovorí o 10 Hz; smer sa zisťuje automaticky.)
+  Čo vyhodnocujeme: Krivka odozvy vertikálnej zložky, frekvencia a výška rezonancie, porovnanie s
+  hodnotou vypočítanou z hmotnosti a poddajnosti, zvyšková lateral zložka.
+  EXTRA (nie je v pokynoch LP):
+      - Výpočet očakávanej rezonancie z hmotnosti ramena/prenosky a poddajnosti
+
+Track 16 (strana 2 (č. 6)) - Tichá drážka - rumble a izolácia gramofónu
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Počas prehrávania sa nemá z gramofónu prenášať nič. Pri poklepaní na stojan/podstavec
+  by sa mal preniesť len malý alebo žiadny úder.
+  Čo vyhodnocujeme: Úroveň šumu/rumble (lateral a vertikálne), spektrum s brumom siete a otáčkovými
+  harmonickými, detekcia úderov (poklepanie).
+  EXTRA (nie je v pokynoch LP):
+      - Spektrálna identifikácia brumu (50/100/150 Hz), rozklad na lateral/vertikálnu zložku
+      - Automatická detekcia úderov
+
+ORTOFON TEST RECORD
+====================================================================================================
+
+Track 0 (začiatok každej strany) - Dosadnutie ihly (na začiatku strany)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Nie je v pokynoch LP. Okamih, keď prenoska dosadne na platňu, rozkmitá rameno s
+  prenoskou; z doznievania sa dá určiť rezonancia (f₀) a jej tlmenie (Q).
+  Čo vyhodnocujeme: Rezonancia ramena s prenoskou (f₀, Q), doznievanie, špička a RMS úderu v L a R
+  (rozdiel v dB), pomer bočného a vertikálneho pohybu, odskoky ihly; ak je pred úderom aspoň 1,5 s
+  ticha: brum siete (úroveň v dBFS), šum bez brumu a A-vážený šum reťazca, spektrum ticha.
+  EXTRA (nie je v pokynoch LP):
+      - Rezonancia rameno + prenoska z doznievania (f₀, Q)
+      - Rozdiel špičky a RMS úderu medzi kanálmi
+      - Odskoky pri dosadnutí
+      - Brum a šum reťazca z ticha pred dosadnutím
+
+Track 1 (strana A/B) - Sweep 800 Hz - 50 kHz, ľavý kanál (log, 28 s)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Kontrola frekvenčnej odozvy (800-20 000 Hz ±1,5 dB podľa špecifikácie nahrávky).
+  Signál musí byť čistý v celom sweepe. Vplyv majú kapacita kábla, záťaž prenosky, prítlak a
+  opotrebované časti. Tracky 1-4 sa striedajú L, R, L, R.
+  Čo vyhodnocujeme: Krivka odozvy aktívneho kanála voči 1 kHz, odchýlky voči ±1,5 dB, −3 dB body,
+  vrcholy, presluch do druhého kanála v závislosti od frekvencie.
+  EXTRA (nie je v pokynoch LP):
+      - Presluch (channel separation) v závislosti od frekvencie
+      - Analýza nad 20 kHz (ak to dovoľuje vzorkovacia frekvencia)
+
+Track 2 (strana A/B) - Sweep 800 Hz - 50 kHz, pravý kanál (log, 28 s)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Kontrola frekvenčnej odozvy (800-20 000 Hz ±1,5 dB podľa špecifikácie nahrávky).
+  Signál musí byť čistý v celom sweepe. Vplyv majú kapacita kábla, záťaž prenosky, prítlak a
+  opotrebované časti. Tracky 1-4 sa striedajú L, R, L, R.
+  Čo vyhodnocujeme: Krivka odozvy aktívneho kanála voči 1 kHz, odchýlky voči ±1,5 dB, −3 dB body,
+  vrcholy, presluch do druhého kanála v závislosti od frekvencie.
+  EXTRA (nie je v pokynoch LP):
+      - Presluch (channel separation) v závislosti od frekvencie
+      - Analýza nad 20 kHz (ak to dovoľuje vzorkovacia frekvencia)
+
+Track 3 (strana A/B) - Sweep 800 Hz - 50 kHz, ľavý kanál (log, 28 s)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Kontrola frekvenčnej odozvy (800-20 000 Hz ±1,5 dB podľa špecifikácie nahrávky).
+  Signál musí byť čistý v celom sweepe. Vplyv majú kapacita kábla, záťaž prenosky, prítlak a
+  opotrebované časti. Tracky 1-4 sa striedajú L, R, L, R.
+  Čo vyhodnocujeme: Krivka odozvy aktívneho kanála voči 1 kHz, odchýlky voči ±1,5 dB, −3 dB body,
+  vrcholy, presluch do druhého kanála v závislosti od frekvencie.
+  EXTRA (nie je v pokynoch LP):
+      - Presluch (channel separation) v závislosti od frekvencie
+      - Analýza nad 20 kHz (ak to dovoľuje vzorkovacia frekvencia)
+
+Track 4 (strana A/B) - Sweep 800 Hz - 50 kHz, pravý kanál (log, 28 s)
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Kontrola frekvenčnej odozvy (800-20 000 Hz ±1,5 dB podľa špecifikácie nahrávky).
+  Signál musí byť čistý v celom sweepe. Vplyv majú kapacita kábla, záťaž prenosky, prítlak a
+  opotrebované časti. Tracky 1-4 sa striedajú L, R, L, R.
+  Čo vyhodnocujeme: Krivka odozvy aktívneho kanála voči 1 kHz, odchýlky voči ±1,5 dB, −3 dB body,
+  vrcholy, presluch do druhého kanála v závislosti od frekvencie.
+  EXTRA (nie je v pokynoch LP):
+      - Presluch (channel separation) v závislosti od frekvencie
+      - Analýza nad 20 kHz (ak to dovoľuje vzorkovacia frekvencia)
+
+Track 5 (strana A/B) - Referenčný tón 1 kHz, 5 cm/s RMS, ľavý kanál
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Kontrola správneho zapojenia kanálov, vyváženia kanálov a rýchlosti otáčania
+  gramofónu. Azimut prenosky sa podľa návodu kontroluje zrkadielkom; táto analýza ho dopĺňa meraním
+  presluchu.
+  Čo vyhodnocujeme: Úroveň, presluch do druhého kanála, rýchlosť otáčania, THD. Ak načítate aj druhý
+  kanál (L/R), vypočíta sa vyváženie a odhad azimutu.
+  Doplnkový súbor: Track 6 (opačný kanál) - pre vyváženie a azimut (voliteľný)
+  EXTRA (nie je v pokynoch LP):
+      - Odhad azimutového uhla z presluchov (pri načítaní páru L+R)
+      - THD / THD+N
+
+Track 6 (strana A/B) - Referenčný tón 1 kHz, 5 cm/s RMS, pravý kanál
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Kontrola správneho zapojenia kanálov, vyváženia kanálov a rýchlosti otáčania
+  gramofónu. Azimut prenosky sa podľa návodu kontroluje zrkadielkom; táto analýza ho dopĺňa meraním
+  presluchu.
+  Čo vyhodnocujeme: Úroveň, presluch do druhého kanála, rýchlosť otáčania, THD. Ak načítate aj druhý
+  kanál (L/R), vypočíta sa vyváženie a odhad azimutu.
+  Doplnkový súbor: Track 5 (opačný kanál) - pre vyváženie a azimut (voliteľný)
+  EXTRA (nie je v pokynoch LP):
+      - Odhad azimutového uhla z presluchov (pri načítaní páru L+R)
+      - THD / THD+N
+
+Track 7 (strana A/B) - Referenčný tón 1 kHz, 5 cm/s RMS, ľavý kanál
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Kontrola správneho zapojenia kanálov, vyváženia kanálov a rýchlosti otáčania
+  gramofónu. Azimut prenosky sa podľa návodu kontroluje zrkadielkom; táto analýza ho dopĺňa meraním
+  presluchu.
+  Čo vyhodnocujeme: Úroveň, presluch do druhého kanála, rýchlosť otáčania, THD. Ak načítate aj druhý
+  kanál (L/R), vypočíta sa vyváženie a odhad azimutu.
+  Doplnkový súbor: Track 8 (opačný kanál) - pre vyváženie a azimut (voliteľný)
+  EXTRA (nie je v pokynoch LP):
+      - Odhad azimutového uhla z presluchov (pri načítaní páru L+R)
+      - THD / THD+N
+
+Track 8 (strana A/B) - Referenčný tón 1 kHz, 5 cm/s RMS, pravý kanál
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Kontrola správneho zapojenia kanálov, vyváženia kanálov a rýchlosti otáčania
+  gramofónu. Azimut prenosky sa podľa návodu kontroluje zrkadielkom; táto analýza ho dopĺňa meraním
+  presluchu.
+  Čo vyhodnocujeme: Úroveň, presluch do druhého kanála, rýchlosť otáčania, THD. Ak načítate aj druhý
+  kanál (L/R), vypočíta sa vyváženie a odhad azimutu.
+  Doplnkový súbor: Track 7 (opačný kanál) - pre vyváženie a azimut (voliteľný)
+  EXTRA (nie je v pokynoch LP):
+      - Odhad azimutového uhla z presluchov (pri načítaní páru L+R)
+      - THD / THD+N
+
+Track 9 (strana A/B) - Schopnosť sledovať drážku (tracking), lateral 315 Hz, 50 µm
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Prenoska má sledovať danú úroveň bez počuteľného skreslenia (odchýlka od čistého
+  tónu, 'prskanie', prerušovaný tón). Ak sa kanály líšia, treba doladiť anti-skating; ak zlyhajú
+  oba, zvýšiť prítlak (VTF).
+  Čo vyhodnocujeme: Skreslenie THD+N v čase pre L a R, podiel rámcov s deformáciou, prepady
+  amplitúdy, vyhodnotenie voči udávanej schopnosti prenosky.
+  EXTRA (nie je v pokynoch LP):
+      - Súhrn doteraz zmeraných úrovní trackingu v relácii
+      - Výpočet špičkovej rýchlosti pre danú amplitúdu
+
+Track 10 (strana A/B) - Schopnosť sledovať drážku (tracking), lateral 315 Hz, 60 µm
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Prenoska má sledovať danú úroveň bez počuteľného skreslenia (odchýlka od čistého
+  tónu, 'prskanie', prerušovaný tón). Ak sa kanály líšia, treba doladiť anti-skating; ak zlyhajú
+  oba, zvýšiť prítlak (VTF).
+  Čo vyhodnocujeme: Skreslenie THD+N v čase pre L a R, podiel rámcov s deformáciou, prepady
+  amplitúdy, vyhodnotenie voči udávanej schopnosti prenosky.
+  EXTRA (nie je v pokynoch LP):
+      - Súhrn doteraz zmeraných úrovní trackingu v relácii
+      - Výpočet špičkovej rýchlosti pre danú amplitúdu
+
+Track 11 (strana A/B) - Schopnosť sledovať drážku (tracking), lateral 315 Hz, 70 µm
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Prenoska má sledovať danú úroveň bez počuteľného skreslenia (odchýlka od čistého
+  tónu, 'prskanie', prerušovaný tón). Ak sa kanály líšia, treba doladiť anti-skating; ak zlyhajú
+  oba, zvýšiť prítlak (VTF).
+  Čo vyhodnocujeme: Skreslenie THD+N v čase pre L a R, podiel rámcov s deformáciou, prepady
+  amplitúdy, vyhodnotenie voči udávanej schopnosti prenosky.
+  EXTRA (nie je v pokynoch LP):
+      - Súhrn doteraz zmeraných úrovní trackingu v relácii
+      - Výpočet špičkovej rýchlosti pre danú amplitúdu
+
+Track 12 (strana A/B) - Schopnosť sledovať drážku (tracking), lateral 315 Hz, 80 µm
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Prenoska má sledovať danú úroveň bez počuteľného skreslenia (odchýlka od čistého
+  tónu, 'prskanie', prerušovaný tón). Ak sa kanály líšia, treba doladiť anti-skating; ak zlyhajú
+  oba, zvýšiť prítlak (VTF).
+  Čo vyhodnocujeme: Skreslenie THD+N v čase pre L a R, podiel rámcov s deformáciou, prepady
+  amplitúdy, vyhodnotenie voči udávanej schopnosti prenosky.
+  EXTRA (nie je v pokynoch LP):
+      - Súhrn doteraz zmeraných úrovní trackingu v relácii
+      - Výpočet špičkovej rýchlosti pre danú amplitúdu
+
+Track 13 (strana A/B) - Schopnosť sledovať drážku (tracking), lateral 315 Hz, 90 µm
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Prenoska má sledovať danú úroveň bez počuteľného skreslenia (odchýlka od čistého
+  tónu, 'prskanie', prerušovaný tón). Ak sa kanály líšia, treba doladiť anti-skating; ak zlyhajú
+  oba, zvýšiť prítlak (VTF).
+  Čo vyhodnocujeme: Skreslenie THD+N v čase pre L a R, podiel rámcov s deformáciou, prepady
+  amplitúdy, vyhodnotenie voči udávanej schopnosti prenosky.
+  EXTRA (nie je v pokynoch LP):
+      - Súhrn doteraz zmeraných úrovní trackingu v relácii
+      - Výpočet špičkovej rýchlosti pre danú amplitúdu
+
+Track 14 (strana A/B) - Schopnosť sledovať drážku (tracking), lateral 315 Hz, 100 µm
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Prenoska má sledovať danú úroveň bez počuteľného skreslenia (odchýlka od čistého
+  tónu, 'prskanie', prerušovaný tón). Ak sa kanály líšia, treba doladiť anti-skating; ak zlyhajú
+  oba, zvýšiť prítlak (VTF).
+  Čo vyhodnocujeme: Skreslenie THD+N v čase pre L a R, podiel rámcov s deformáciou, prepady
+  amplitúdy, vyhodnotenie voči udávanej schopnosti prenosky.
+  EXTRA (nie je v pokynoch LP):
+      - Súhrn doteraz zmeraných úrovní trackingu v relácii
+      - Výpočet špičkovej rýchlosti pre danú amplitúdu
+
+Track 15 (strana A/B) - Obdĺžnikový signál 2,7 ms, 3:7
+----------------------------------------------------------------------------------------------------
+  Na čo slúži: Pri správnom zapojení prenosky sú obdĺžniky z oboch kanálov na osciloskope presne nad
+  sebou. Tvar hrán (preregulovanie, zvonenie) odráža elektromechanické vlastnosti prenosky a záťaž.
+  Čo vyhodnocujeme: Zhoda tvaru L a R, časový posun kanálov, doba nábehu, preregulovanie, frekvencia
+  a tlmenie zvonenia.
+  EXTRA (nie je v pokynoch LP):
+      - Zvonenie a doba nábehu (odhad rezonancie prenosky)
+
+METÓDY A OBMEDZENIA
+====================================================================================================
+  • Presluch (kanálový presluch, anglicky crosstalk) je pomer úrovne signálu v nehrajúcom kanáli k
+    hrajúcemu; väčšie číslo v dB = lepšia separácia (typicky 20-35 dB). Hodnoty sa uvádzajú ako
+    kladné dB separácie (napr. 30,3 dB).
+  • Úroveň, vyváženie, presluch a fáza: amplitúdy z analytického signálu pásmovo filtrovaného okolo
+    tónu (odolné voči kolísaniu rýchlosti); presluch sa počíta koherentne (šum sa nezapočíta).
+    Frekvencia tónu z lineárnej regresie fázy (presnosť rádovo ppm).
+  • THD: súčet harmonických 2-8 (Blackman-Harris, mediánom cez rámce) s odpočítaním šumového pozadia
+    (šum drážky/ADC a drobné nedokonalosti LP sa do THD nezapočítajú; ak je harmonická pod šumom,
+    uvádza sa len horná hranica '<'). THD+N (80 Hz-20 kHz) zahŕňa aj šum a slúži ako doplnok -
+    vysoké THD+N pri nízkom THD znamená najmä šum drážky, nie skreslenie prenosky.
+  • Azimut: odhad uhla z reálnych častí komplexných presluchov L→R (Track 2) a R→L (Track 3): θ ≈
+    ½·(Re c₃ − Re c₂). Predpokladá sa symetrický vlastný presluch prenosky; je to ORIENTAČNÝ odhad a
+    smer otáčania treba overiť prvým pokusom (aplikácia po zmene porovná meranie s predchádzajúcim).
+  • Sweepy: z hrebeňa v spektrograme (robustné priraďovanie RANSAC) sa určí zákon sweepu
+    (logaritmický/lineárny) a smer; trvanie sa neporovnáva so signálom, ak ho LP presne neudáva.
+    Amplitúda sa počíta v pásme okolo okamžitej frekvencie (okno ~8 periód, pre výšky min. 1024
+    vzoriek). Odozva je voči 1 kHz, vyhladenie 1/6 oktávy pre štatistiky.
+  • IMD: Welchova metóda, nosná 4 kHz a postranné pásma ± n·60 Hz (n = 1…3), RSS súčet voči nosnej,
+    so zohľadnením šumového pozadia.
+  • Wow & flutter: FM demodulácia tónu 3150 Hz. Wow = 0,5-6 Hz, flutter = 6-200 Hz, drift < 0,25 Hz.
+    Váhovaný WRMS je APROXIMÁCIA (pásmový filter s vrcholom 4 Hz), NIE kalibrovaný IEC 386 / DIN
+    45507 - hodí sa na porovnávanie medzi meraniami, nie na certifikáciu.
+  • Anti-skating a tracking: rámcová analýza 315 Hz (okno 0,1 s) - LS fit sínusovky, THD+N na rámec.
+    Prahy nástupu deformácie (2 % / 3× základ; tracking: 5 % / 4× medián alebo prepad amplitúdy > 3
+    dB) sú POČIATOČNÉ ODHADY a môžu vyžadovať doladenie na reálnych nahrávkach.
+  • Hodnotenia 'v norme / zvýšené' (napr. THD 2 %/5 %, IMD 2 %/5 %, separácia kanálov 22/15 dB, WRMS
+    0,15/0,30 %, rýchlosť 0,5/1,5 %, vyváženie 1,2/2,5 dB, azimút 1°/2°, vertikálny rumble nad
+    lateral 12 dB) sú ORIENTAČNÉ a zámerne mierne: bežný gramofón s dobrou prenoskou sa má dostať na
+    ~90-95 % optima, nie na laboratórnu dokonalosť. Pri ladení je dôležitejšie porovnanie dvoch
+    meraní než absolútna hodnota.
+  • Rýchlosť z frekvencie tónu zahŕňa presnosť lisovania LP a hodín audio rozhrania (typicky < 0,01
+    %).
+  • Všetky úrovne sú v dBFS (voči plnej stupnici WAV); absolútne kalibrované hodnoty (cm/s) bez
+    kalibrácie nie sú dostupné.
+  • Poznámka k textom pôvodného návodu Ultimate Analogue Test LP: zoznam trackov uvádza pri Track 7
+    '1 kHz-20 kHz' a pri Track 15 '1 kHz-10 kHz', kým popis uvádza zostup na 20 Hz, resp. 10 Hz.
+    Aplikácia smer a rozsah sweepu zisťuje z dát.
+
+SÚBORY
+====================================================================================================
+Nastavenie a história meraní sa ukladajú do priečinka ~/.vinyl-setup-analyzer/ (setup.json,
+history.json). História slúži na porovnanie s predchádzajúcim meraním toho istého tracku; pred
+úpravou poznámky sa uloží záloha history.json.bak, pred zmazaním merania samostatná záloha
+history.json.<čas>.before-deletion.bak; história uchová posledných 3000 záznamov (jeden záznam =
+jeden track jednej analýzy, celá strana AP ≈ 10-16 záznamov). Samotest: python3
+tests/run_selftest.py (generuje syntetické WAV so známymi nedokonalosťami a overuje, že ich
+analyzéry nájdu).
+
+BUDÚCI VÝVOJ (návrhy)
+====================================================================================================
+  • Prahy hodnotenia a nájdenie trackov v celej nahrávke sú overené na syntetických nahrávkach; na
+    reálnych nahrávkach ich bude treba doladiť (pošlite pár malých reálnych nahrávok, prípadne PDF
+    reporty).
+  • Kalibrácia prahov na reálnych nahrávkach; kalibrovaný váhový filter wow & flutter podľa IEC 386.
+  • Samostatné balíky (PyInstaller) pre macOS, Linux a Windows.
